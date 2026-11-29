@@ -315,7 +315,16 @@ class FutuLoader(BaseLoader):
         self.close()
 
     def is_available(self) -> bool:
-        """检查是否能连上 OpenD 并取到全局状态。"""
+        """检查是否能连上 OpenD 并取到全局状态；先端口探测避免长时间阻塞。"""
+        try:
+            import socket
+            sock = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+            sock.settimeout(1.0)
+            sock.connect((self.host, self.port))
+            sock.close()
+        except Exception as e:
+            logger.debug('futu loader port check failed: %s', e)
+            return False
         try:
             ctx = self._ensure_ctx()
             ret, _ = ctx.get_global_state()

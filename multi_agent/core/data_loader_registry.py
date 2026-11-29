@@ -1440,6 +1440,11 @@ def _auto_discover_data_sources() -> None:
     try:
         import importlib
         import pkgutil
+        import sys
+        # 关键修复：确保 multi_agent.core.* 与 core.* 使用同一个模块对象，
+        # 避免外部 loader 通过 from multi_agent.core.data_loader_registry 导入时注册到不同的 registry。
+        import core.data_loader_registry as _c_reg
+        sys.modules.setdefault('multi_agent.core.data_loader_registry', _c_reg)
         from multi_agent import data_sources
         pkg_path = os.path.dirname(data_sources.__file__)
         for _, name, is_pkg in pkgutil.iter_modules([pkg_path]):
