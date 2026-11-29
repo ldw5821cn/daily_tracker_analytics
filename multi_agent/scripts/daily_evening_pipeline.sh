@@ -75,6 +75,10 @@ echo "[$(date +'%Y-%m-%d %H:%M:%S')] 2/9 运行 analyze_prediction_errors.py"
 echo "[$(date +'%Y-%m-%d %H:%M:%S')] 3/9 运行 generate_prediction_reflection.py"
 "${PYTHON}" multi_agent/scripts/generate_prediction_reflection.py || echo "⚠️ generate_prediction_reflection.py 失败，继续执行"
 
+# 3.5 生成高级特征（游资追踪 / Bull-Bear 辩论 / 解禁监控）
+echo "[$(date +'%Y-%m-%d %H:%M:%S')] 3.5/9 生成高级特征"
+"${PYTHON}" multi_agent/scripts/generate_advanced_features.py --date $(date +%Y-%m-%d) || echo "⚠️ generate_advanced_features.py 失败，继续执行"
+
 # 4. 根据反思自动调整超参数（A/B 对比记录）
 echo "[$(date +'%Y-%m-%d %H:%M:%S')] 4/9 运行 auto_tune_from_reflection.py + A/B 测试"
 "${PYTHON}" multi_agent/scripts/auto_tune_from_reflection.py

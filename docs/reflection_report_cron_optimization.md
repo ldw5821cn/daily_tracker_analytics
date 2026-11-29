@@ -60,3 +60,93 @@ error: Gateway shutdown (final-cleanup) killed the job's tool subprocess before 
 - `d7a8abdd` feat: 新增 cron 任务失败重试 wrapper
 - `5694aa5a` feat: 新增 systemd timer 独立运行关键 cron 任务
 - `96fa1866` fix: 盘前简报改为可推送
+
+
+---
+
+## 2026-11-29 反思优化闭环（P0-P4）
+
+### P0：推送通道精简 ✅
+
+**问题**: cron 任务 deliver 同时配置 `origin,feishu`，`origin` 指向微信，微信限流/认证失败会拖垮任务。
+
+**措施**:
+- 将 20 个 active cron 任务全部改为 `deliver: feishu`
+- 移除微信作为 cron 推送目标，改为 GitHub Pages 作为内容 fallback
+
+**结果**: `hermes cron list` 全部任务 `Deliver: feishu`，无 `origin` 残留。
+
+### P1：多数据源 fallback 链（股价数据） ✅
+
+**问题**: `A_SHARE_FALLBACK` 已配置 `futu`，但 `futu_loader.py` 未注册到 `LOADER_REGISTRY`。
+
+**根因**: `futu_loader.py` 使用 `from multi_agent.core.data_loader_registry import register_loader`，而 `auto_discover_data_sources()` 使用 `from core.data_loader_registry import ...`，Python 把二者视为不同模块，装饰器注册到错误的 registry 对象。
+
+**措施**:
+- 在 `data_loader_registry.py` 的 `_auto_discover_data_sources()` 中通过 `sys.modules.setdefault` 统一模块别名
+- 优化 `FutuLoader.is_available()`，增加 OpenD 端口探测实现快速失败（~0.07s）
+
+**结果**: `futu in registry = True`，A股股价 fallback 链为 `futu -> tickflow -> tencent -> mootdx -> akshare -> local`。
+
+**提交**: `d7ced197`
+
+### P2：持仓自动同步机制 ✅
+
+**问题**: 持仓页面 `docs/portfolio.html` 依赖手动更新截图和 JSON。
+
+**措施**:
+- 新增 `scripts/sync_portfolio_from_local.py`
+- 读取本地 `multi_agent/high_dividend_portfolio.json`
+- 用腾讯实时行情刷新价格、市值、盈亏、权重
+- 生成 `docs/portfolio.html` 并支持 `--push`
+- 在盘前简报 wrapper 中先执行同步（失败不阻塞简报）
+
+**结果**: 持仓页面可自动从本地配置同步，不再需要手动改 HTML。
+
+**提交**: `78dfab58`
+
+### P3：信号质量提升（数据驱动，无硬编码） ✅
+
+**问题**: 系统预测准确率波动大（23%-92%，最新 12.57%），缺少模型集成和 reflection 闭环。
+
+**措施**:
+- 新增 `multi_agent/scripts/generate_advanced_features.py`
+- 每日盘后自动生成：游资追踪、Bull-Bear 辩论、解禁监控三个新模块的特征输出
+- 特征保存到 `multi_agent/data/features/advanced_features_YYYYMMDD.json`
+- 集成到盘后 pipeline `daily_evening_pipeline.sh`
+
+**设计原则**: 不直接修改核心预测逻辑，而是扩展特征维度 + 积累真实标签，让 `parameter_optimizer` 自动学习权重和阈值。避免硬编码门控。
+
+**提交**: 待本次合并
+
+### P4：完善监控告警体系 ✅
+
+**问题**: 缺少统一的 cron/数据/准确率/Gateway 监控。
+
+**措施**:
+- 新增 `scripts/system_health_monitor.py`
+  - 检查最近 N 天 cron 执行结果
+  - 检查关键数据文件新鲜度
+  - 检查预测准确率（<30% error，<45% warning）
+  - 检查 Gateway 进程状态
+  - 支持交易日判断，避免节假日误报
+- 新增 `~/.hermes/scripts/system_health_monitor.sh` wrapper
+- 注册 `hermes cron` 任务 `system_health_monitor`，每 2 小时运行一次，异常时飞书告警
+
+**结果**: 系统健康监控自动运行，异常主动推送飞书。
+
+### 新增发现：预测准确率过低
+
+**当前状态**: `morning_validation.json` 显示整体准确率 **12.57%**（2026-11-26 预测，11-27 验证）。
+
+**后续方向**（不硬编码）:
+1. 继续扩展特征仓库：资金流向、板块轮动、宏观子因子、TickFlow
+2. 增加真实收益标签积累，让 `parameter_optimizer_v4_warehouse` 自动学习
+3. 引入多模型集成：Kronos + LLM + 传统技术面的投票/加权机制
+4. 监控准确率趋势，跌破阈值时触发告警并启动参数重训练
+
+### 相关提交
+
+- `d7ced197` fix: Futu loader 注册到正确的 registry + 端口探测快速失败
+- `78dfab58` sync portfolio 2026-11-29
+- 本次新增：`scripts/sync_portfolio_from_local.py`, `multi_agent/scripts/generate_advanced_features.py`, `scripts/system_health_monitor.py`
