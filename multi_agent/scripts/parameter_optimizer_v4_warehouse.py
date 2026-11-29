@@ -238,12 +238,13 @@ def alpha_t(signal_score, random_score, n):
 
 def evaluate(rs, w, b, be, ff_strength):
     bull_rets, bear_rets = [], []
-    n_correct = n_total = 0
+    n_correct = n_total = n_neutral = 0
 
     for r in rs:
         score = cw(r["t"], r["f"], r["s"], r["dn"], r["ff"], w, ff_strength, pred_date=r["d"], regime=REGIME)
         sig = sg(score, b, be)
         if sig == "neutral":
+            n_neutral += 1
             continue
         ret = r["r"]
         if sig == "bullish":
@@ -261,14 +262,17 @@ def evaluate(rs, w, b, be, ff_strength):
     bear_mean = sum(bear_rets) / len(bear_rets) if bear_rets else 1.0
     direction_accuracy = n_correct / n_total * 100 if n_total else 0
     coverage = (len(bull_rets) + len(bear_rets)) / len(rs) if rs else 0
+    neutral_rate = n_neutral / len(rs) if rs else 0
 
     return {
         "bullish_mean": bull_mean,
         "bearish_mean": bear_mean,
         "direction_accuracy": direction_accuracy,
         "coverage": coverage,
+        "neutral_rate": neutral_rate,
         "n_bull": len(bull_rets),
         "n_bear": len(bear_rets),
+        "n_neutral": n_neutral,
     }
 
 
@@ -276,7 +280,12 @@ def score(ev):
     spread = ev["bullish_mean"] - ev["bearish_mean"]
     acc = ev["direction_accuracy"]
     cov = ev["coverage"] * 100
-    return 0.45 * spread + 0.30 * acc + 0.25 * cov
+    # 中性率惩罚：中性率 > 50% 开始惩罚，> 70% 重罚
+    nr = ev.get("neutral_rate", 0)
+    neutral_penalty = 0
+    if nr > 0.50:
+        neutral_penalty = (nr - 0.50) * 80  # 0.6 -> 8, 0.7 -> 16, 0.8 -> 24
+    return 0.45 * spread + 0.30 * acc + 0.25 * cov - neutral_penalty
 
 
 
@@ -333,8 +342,13 @@ def optimize_category(cat, label, ret_map):
                     # 训练集每侧至少 15 条，避免过拟合到少数样本
                     if te["n_bull"] < 15 or te["n_bear"] < 15 or te["coverage"] < 0.15:
                         continue
+                    # 信号分布多样性约束：训练集中性率不能过高（避免全输出中性）
+                    if te.get("neutral_rate", 0) > 0.65:
+                        continue
                     ve = evaluate(val_rs, w, b, be, ff_strength)
                     if ve["n_bull"] < 5 or ve["n_bear"] < 5 or ve["coverage"] < 0.10:
+                        continue
+                    if ve.get("neutral_rate", 0) > 0.65:
                         continue
                     # 验证集不能比训练集差太多（防止过拟合）
                     if ve["direction_accuracy"] < te["direction_accuracy"] * 0.6:

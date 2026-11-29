@@ -3,19 +3,19 @@
   "updated_at": "2026-11-27T15:38:08.617330",
   "个股": {
     "weights": {
-      "technical": 0.22,
-      "fundamental": 0.25,
-      "sentiment": 0.15,
-      "macro": 0.18,
-      "debate": 0.13
+      "technical": 0.3,
+      "fundamental": 0.3,
+      "sentiment": 0.05,
+      "macro": 0.0,
+      "debate": 0.35
     },
     "threshold": {
-      "strong_bull": 80,
-      "bull": 68,
+      "strong_bull": 63,
+      "bull": 58,
       "neutral_high": 55,
-      "neutral_low": 45,
-      "bear": 38,
-      "strong_bear": 20
+      "neutral_low": 46,
+      "bear": 44,
+      "strong_bear": 39
     },
     "fund_flow_strength": 0.0,
     "market_flow_strength": 0.0,
@@ -23,8 +23,8 @@
     "social_overlay_weight": 0.15,
     "use_ta_debate": false,
     "use_llm_debate": false,
-    "stats": "train=-11.71%/-12.05%/76.0% val=-5.71%/-7.10%/62.6% ff=0.0",
-    "score": 40.9,
+    "stats": "train=-1.09%/-1.44%/51.9% val=-2.61%/-1.46%/55.0% ff=3.0",
+    "score": 27.18,
     "debate_params": {
       "net_multiplier": 8.0,
       "quality_min": 2.0,
@@ -36,19 +36,19 @@
   },
   "ETF": {
     "weights": {
-      "technical": 0.22,
-      "fundamental": 0.25,
-      "sentiment": 0.15,
-      "macro": 0.18,
-      "debate": 0.25
+      "technical": 0.4,
+      "fundamental": 0.2,
+      "sentiment": 0.05,
+      "macro": 0.0,
+      "debate": 0.35
     },
     "threshold": {
-      "strong_bull": 75,
-      "bull": 68,
-      "neutral_high": 55,
-      "neutral_low": 45,
-      "bear": 38,
-      "strong_bear": 31
+      "strong_bull": 61,
+      "bull": 56,
+      "neutral_high": 53,
+      "neutral_low": 46,
+      "bear": 44,
+      "strong_bear": 39
     },
     "fund_flow_strength": 0.0,
     "market_flow_strength": 0.0,
@@ -56,8 +56,8 @@
     "social_overlay_weight": 0.15,
     "use_ta_debate": false,
     "use_llm_debate": false,
-    "stats": "train=-2.63%/-13.99%/86.1% val=1.03%/-8.81%/95.7% ff=0.0",
-    "score": 39.85,
+    "stats": "train=-1.13%/-0.91%/53.1% val=-1.50%/-0.14%/43.1% ff=0.0",
+    "score": 24.15,
     "debate_params": {
       "net_multiplier": 8.0,
       "quality_min": 2.0,
@@ -69,19 +69,19 @@
   },
   "期货": {
     "weights": {
-      "technical": 0.22,
-      "fundamental": 0.25,
-      "sentiment": 0.15,
-      "macro": 0.18,
-      "debate": 0.25
+      "technical": 0.4,
+      "fundamental": 0.2,
+      "sentiment": 0.05,
+      "macro": 0.0,
+      "debate": 0.35
     },
     "threshold": {
-      "strong_bull": 75,
-      "bull": 68,
-      "neutral_high": 55,
-      "neutral_low": 45,
-      "bear": 38,
-      "strong_bear": 31
+      "strong_bull": 61,
+      "bull": 56,
+      "neutral_high": 53,
+      "neutral_low": 46,
+      "bear": 44,
+      "strong_bear": 39
     },
     "fund_flow_strength": 0.0,
     "market_flow_strength": 0.0,
@@ -89,8 +89,8 @@
     "social_overlay_weight": 0.15,
     "use_ta_debate": false,
     "use_llm_debate": false,
-    "stats": "train=-1.19%/0.62%/34.4% val=0.22%/0.31%/53.8% ff=0.0",
-    "score": 23.36,
+    "stats": "train=0.54%/0.18%/56.3% val=-3.25%/-1.21%/61.2% ff=0.0",
+    "score": 27.61,
     "debate_params": {
       "net_multiplier": 8.0,
       "quality_min": 2.0,
@@ -102,19 +102,19 @@
   },
   "_default": {
     "weights": {
-      "technical": 0.22,
-      "fundamental": 0.25,
-      "sentiment": 0.15,
-      "macro": 0.18,
-      "debate": 0.25
+      "technical": 0.4,
+      "fundamental": 0.2,
+      "sentiment": 0.05,
+      "macro": 0.0,
+      "debate": 0.35
     },
     "threshold": {
-      "strong_bull": 75,
-      "bull": 68,
+      "strong_bull": 63,
+      "bull": 58,
       "neutral_high": 55,
-      "neutral_low": 45,
-      "bear": 38,
-      "strong_bear": 31
+      "neutral_low": 46,
+      "bear": 44,
+      "strong_bear": 39
     },
     "fund_flow_strength": 0.0,
     "market_flow_strength": 0.0,
@@ -122,8 +122,8 @@
     "social_overlay_weight": 0.15,
     "use_ta_debate": false,
     "use_llm_debate": false,
-    "stats": "train=-5.97%/-11.39%/75.4% val=-0.71%/-6.25%/61.1% ff=0.0",
-    "score": 36.85,
+    "stats": "train=-0.97%/-1.10%/53.1% val=-2.08%/-1.26%/54.3% ff=3.0",
+    "score": 26.7,
     "debate_params": {
       "net_multiplier": 8.0,
       "quality_min": 2.0,
@@ -149,5 +149,7 @@
     "strong_bear": 35
   },
   "reflection_reason": "个股低准确率收紧强信号(7%)",
-  "reflection_updated_at": "2026-11-27T15:38:08.617321"
+  "reflection_updated_at": "2026-11-27T15:38:08.617321",
+  "_updated_from_optimizer_v4": 4,
+  "_last_optimized_at": "2026-11-30T07:10:04"
 }
