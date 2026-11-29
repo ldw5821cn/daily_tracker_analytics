@@ -1,8 +1,8 @@
 {
   "name": "高股息实盘组合",
-  "total_value": 21204.0,
+  "total_value": 20912.95,
   "available_cash": 14.95,
-  "total_profit": 595.0,
+  "total_profit": 502.6,
   "positions": [
     {
       "code": "000001",
@@ -13,7 +13,8 @@
       "cost": 11.636,
       "market_value": 5815.0,
       "profit": -3.0,
-      "profit_pct": -0.052
+      "profit_pct": -0.052,
+      "chg_pct": 0
     },
     {
       "code": "000027",
@@ -23,9 +24,10 @@
       "price": 6.24,
       "cost": 0.0,
       "market_value": 0.0,
-      "profit": -0.26,
-      "profit_pct": 0.0,
-      "status": "已卖出"
+      "profit": 0.0,
+      "profit_pct": 0,
+      "status": "已卖出",
+      "chg_pct": 0
     },
     {
       "code": "000598",
@@ -35,8 +37,9 @@
       "price": 7.21,
       "cost": 7.177,
       "market_value": 5047.0,
-      "profit": 23.0,
-      "profit_pct": 0.46
+      "profit": 23.1,
+      "profit_pct": 0.46,
+      "chg_pct": 0
     },
     {
       "code": "600011",
@@ -46,8 +49,9 @@
       "price": 7.3,
       "cost": 7.03,
       "market_value": 2920.0,
-      "profit": 107.96,
-      "profit_pct": 3.841
+      "profit": 108.0,
+      "profit_pct": 3.841,
+      "chg_pct": 0
     },
     {
       "code": "600023",
@@ -57,8 +61,9 @@
       "price": 5.25,
       "cost": 5.038,
       "market_value": 2625.0,
-      "profit": 105.98,
-      "profit_pct": 4.208
+      "profit": 106.0,
+      "profit_pct": 4.208,
+      "chg_pct": 0
     },
     {
       "code": "600027",
@@ -68,8 +73,9 @@
       "price": 5.01,
       "cost": 4.725,
       "market_value": 2004.0,
-      "profit": 113.99,
-      "profit_pct": 6.032
+      "profit": 114.0,
+      "profit_pct": 6.032,
+      "chg_pct": 0
     },
     {
       "code": "600642",
@@ -79,9 +85,10 @@
       "price": 8.91,
       "cost": 0.0,
       "market_value": 0.0,
-      "profit": 87.6,
-      "profit_pct": 0.0,
-      "status": "已卖出"
+      "profit": 0.0,
+      "profit_pct": 0,
+      "status": "已卖出",
+      "chg_pct": 0
     },
     {
       "code": "601398",
@@ -91,8 +98,9 @@
       "price": 8.29,
       "cost": 7.775,
       "market_value": 2487.0,
-      "profit": 159.87,
-      "profit_pct": 6.871
+      "profit": 154.5,
+      "profit_pct": 6.624,
+      "chg_pct": 0
     }
   ],
   "funds": [
@@ -104,5 +112,7 @@
       "market_value": 900.0,
       "profit": 3.54
     }
-  ]
+  ],
+  "total_profit_pct": 2.462,
+  "updated_at": "2026-11-29 20:40"
 }
