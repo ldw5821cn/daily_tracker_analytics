@@ -1,6 +1,6 @@
 {
   "analyst": "宏观市场分析师",
-  "macro_score": 53.5,
+  "macro_score": 53.6,
   "macro_signal": "neutral",
   "risk_on_off": {
     "state": "neutral",
@@ -83,7 +83,7 @@
     "advances": 0,
     "declines": 0,
     "score": 50,
-    "limit_up": 417,
+    "limit_up": 226,
     "limit_down": 0
   },
   "us_macro": {
@@ -120,139 +120,139 @@
   },
   "china_macro_bias": 48.3,
   "macro_indicators": {
-    "date": "2026-11-27",
-    "fetched_at": "2026-11-27T15:37:43.162946",
+    "date": "2026-11-30",
+    "fetched_at": "2026-11-30T15:34:49.287198",
     "northbound": {
-      "date": "2026-11-26",
+      "date": "2026-11-27",
       "net_buy": null,
       "buy_amount": null,
       "sell_amount": null,
       "cumulative_net_buy": null,
-      "hs300": 3476.88
+      "hs300": 3606.49
     },
     "margin": {
-      "date": "2026-11-27",
-      "sh_balance": 11966.78971772,
-      "sz_balance": 10079.23,
-      "total_balance": 22046.01971772
+      "date": "2026-11-30",
+      "sh_balance": 11786.60245926,
+      "sz_balance": 10117.08,
+      "total_balance": 21903.682459260002
     },
     "option_pcr": {
-      "date": "2026-11-27",
+      "date": "2026-11-30",
       "pcr_records": [
         {
           "market": "SSE",
           "underlying_code": "510050",
           "underlying_name": "上证50ETF华夏",
-          "trade_date": "2026-11-26",
-          "call_volume": 311868,
-          "put_volume": 250730,
-          "pcr_volume": 80.4,
-          "call_oi": 609711,
-          "put_oi": 431806,
-          "total_oi": 1041517
+          "trade_date": "2026-11-27",
+          "call_volume": 799266,
+          "put_volume": 543753,
+          "pcr_volume": 68.03,
+          "call_oi": 548434,
+          "put_oi": 426810,
+          "total_oi": 975244
         },
         {
           "market": "SSE",
           "underlying_code": "510300",
           "underlying_name": "沪深300ETF华泰柏瑞",
-          "trade_date": "2026-11-26",
-          "call_volume": 323621,
-          "put_volume": 232922,
-          "pcr_volume": 71.97,
-          "call_oi": 677848,
-          "put_oi": 494295,
-          "total_oi": 1172143
+          "trade_date": "2026-11-27",
+          "call_volume": 974522,
+          "put_volume": 529767,
+          "pcr_volume": 54.36,
+          "call_oi": 620779,
+          "put_oi": 504480,
+          "total_oi": 1125259
         },
         {
           "market": "SSE",
           "underlying_code": "510500",
           "underlying_name": "中证500ETF南方",
-          "trade_date": "2026-11-26",
-          "call_volume": 842930,
-          "put_volume": 731799,
-          "pcr_volume": 86.82,
-          "call_oi": 851012,
-          "put_oi": 522252,
-          "total_oi": 1373264
+          "trade_date": "2026-11-27",
+          "call_volume": 1383132,
+          "put_volume": 970474,
+          "pcr_volume": 70.16,
+          "call_oi": 811002,
+          "put_oi": 580404,
+          "total_oi": 1391406
         },
         {
           "market": "SSE",
           "underlying_code": "588000",
           "underlying_name": "科创50ETF华夏",
-          "trade_date": "2026-11-26",
-          "call_volume": 1038088,
-          "put_volume": 952968,
-          "pcr_volume": 91.8,
-          "call_oi": 1473322,
-          "put_oi": 911819,
-          "total_oi": 2385141
+          "trade_date": "2026-11-27",
+          "call_volume": 2999012,
+          "put_volume": 1748107,
+          "pcr_volume": 58.29,
+          "call_oi": 1413514,
+          "put_oi": 1035688,
+          "total_oi": 2449202
         },
         {
           "market": "SSE",
           "underlying_code": "588080",
           "underlying_name": "科创50ETF易方达",
-          "trade_date": "2026-11-26",
-          "call_volume": 161455,
-          "put_volume": 120755,
-          "pcr_volume": 74.79,
-          "call_oi": 311733,
-          "put_oi": 174758,
-          "total_oi": 486491
+          "trade_date": "2026-11-27",
+          "call_volume": 484302,
+          "put_volume": 264449,
+          "pcr_volume": 54.6,
+          "call_oi": 306113,
+          "put_oi": 203564,
+          "total_oi": 509677
         },
         {
           "market": "SZSE",
           "underlying_code": "159901",
           "underlying_name": "深证100ETF",
-          "trade_date": "2026-11-26",
-          "call_volume": 106523,
-          "put_volume": 11427,
+          "trade_date": "2026-11-27",
+          "call_volume": 121018,
+          "put_volume": 25712,
           "pcr_volume": null,
-          "call_oi": 57989,
-          "put_oi": 20133,
-          "total_oi": 78122
+          "call_oi": 69116,
+          "put_oi": 21984,
+          "total_oi": 91100
         },
         {
           "market": "SZSE",
           "underlying_code": "159915",
           "underlying_name": "创业板ETF",
-          "trade_date": "2026-11-26",
-          "call_volume": 1584118,
-          "put_volume": 885976,
+          "trade_date": "2026-11-27",
+          "call_volume": 2446962,
+          "put_volume": 1443682,
           "pcr_volume": null,
-          "call_oi": 1179344,
-          "put_oi": 541980,
-          "total_oi": 1721324
+          "call_oi": 1100040,
+          "put_oi": 658723,
+          "total_oi": 1758763
         },
         {
           "market": "SZSE",
           "underlying_code": "159919",
           "underlying_name": "沪深300ETF",
-          "trade_date": "2026-11-26",
-          "call_volume": 138031,
-          "put_volume": 24544,
+          "trade_date": "2026-11-27",
+          "call_volume": 178898,
+          "put_volume": 82982,
           "pcr_volume": null,
-          "call_oi": 132383,
-          "put_oi": 80860,
-          "total_oi": 213243
+          "call_oi": 129849,
+          "put_oi": 82535,
+          "total_oi": 212384
         },
         {
           "market": "SZSE",
           "underlying_code": "159922",
           "underlying_name": "中证500ETF",
-          "trade_date": "2026-11-26",
-          "call_volume": 151314,
-          "put_volume": 89453,
+          "trade_date": "2026-11-27",
+          "call_volume": 280469,
+          "put_volume": 147249,
           "pcr_volume": null,
-          "call_oi": 246980,
-          "put_oi": 118526,
-          "total_oi": 365506
+          "call_oi": 232936,
+          "put_oi": 132461,
+          "total_oi": 365397
         }
       ]
     }
   },
-  "capital_flow_score": 52.1,
+  "capital_flow_score": 55.2,
   "fred_liquidity": {
-    "date": "2026-11-28",
+    "date": "2026-11-30",
     "walcl": 6732.0,
     "walcl_1w_change": -9.4,
     "sofr": 3.95,
@@ -280,55 +280,55 @@
   "sector_rotation": {
     "heat": [
       {
-        "ticker": "515790",
-        "name": "光伏ETF",
-        "ret_5d": 4.09,
-        "ret_20d": -1.2
-      },
-      {
-        "ticker": "512010",
-        "name": "医药ETF",
-        "ret_5d": 3.74,
-        "ret_20d": 2.92
+        "ticker": "512760",
+        "name": "芯片ETF",
+        "ret_5d": 12.75,
+        "ret_20d": 14.88
       },
       {
         "ticker": "512480",
         "name": "半导体ETF",
-        "ret_5d": 2.82,
-        "ret_20d": 6.39
+        "ret_5d": 12.7,
+        "ret_20d": 14.23
       },
       {
-        "ticker": "512760",
-        "name": "芯片ETF",
-        "ret_5d": 2.73,
-        "ret_20d": 7.12
+        "ticker": "515790",
+        "name": "光伏ETF",
+        "ret_5d": 5.44,
+        "ret_20d": -1.45
       },
       {
         "ticker": "512200",
         "name": "房地产ETF",
-        "ret_5d": 1.98,
-        "ret_20d": -7.28
+        "ret_5d": 3.14,
+        "ret_20d": -6.08
+      },
+      {
+        "ticker": "512010",
+        "name": "医药ETF",
+        "ret_5d": 2.11,
+        "ret_20d": 3.48
       },
       {
         "ticker": "515030",
         "name": "新能源车ETF",
-        "ret_5d": 1.73,
-        "ret_20d": -3.75
+        "ret_5d": 1.94,
+        "ret_20d": -2.93
       },
       {
         "ticker": "510880",
         "name": "红利ETF",
-        "ret_5d": -0.99,
-        "ret_20d": -1.88
+        "ret_5d": -0.62,
+        "ret_20d": -1.95
       },
       {
         "ticker": "512800",
         "name": "银行ETF",
-        "ret_5d": -1.4,
-        "ret_20d": 2.24
+        "ret_5d": -1.53,
+        "ret_20d": 1.92
       }
     ],
-    "top_sector": "光伏ETF"
+    "top_sector": "芯片ETF"
   },
   "global_semi": {
     "us": {
@@ -352,7 +352,7 @@
     "composite_score": 50,
     "composite_signal": "neutral",
     "details": {},
-    "updated_at": "2026-11-28 08:31:31"
+    "updated_at": "2026-11-30 15:36:52"
   },
-  "summary": "# 宏观市场分析报告 (2026-11-28)\n\n综合宏观评分: 53.5/100 | 信号: neutral | 状态: 中性（风险/避险平衡）\n\n## 大盘指数\n- 上证指数(000001.SH): 评分69, 趋势bullish, 1日+3.73%, 5日+2.06%, 20日+0.21%\n- 沪深300(000300.SH): 评分69, 趋势bullish, 1日+4.17%, 5日+2.74%, 20日+1.95%\n- 中证500(000905.SH): 评分59, 趋势neutral, 1日+7.68%, 5日+5.12%, 20日+0.76%\n- 创业板指(399006.SZ): 评分67, 趋势bullish, 1日+11.61%, 5日+10.48%, 20日+1.26%\n- 创业板50(399673.SZ): 评分67, 趋势bullish, 1日+12.33%, 5日+11.84%, 20日+0.60%\n\n## 市场广度\n- 指数上涨: 0 / 下跌: 0\n- 广度得分: 50\n- 涨停家数: 417\n\n## 中国宏观（akshare）\n- LPR 1Y: 3.0%, 5Y: 3.5% (日期: 2026-11-20)\n- 存款准备金率: 大型9.0%, 中小6.0% (日期: 2025年05月15日)\n- Shibor 1W: 1.381%, 3M: 1.4% (日期: 2026-11-13)\n- M2同比: 7.1%, M1同比: 4.4% (日期: 2026年10月份)\n- PMI: 49.4 (日期: 2025-08-31)\n- CPI同比: 0.0%, PPI同比: -3.6% (日期: 2025-08-09)\n- GDP同比: 5.2% (日期: 2025-07-15)\n\n## 美国宏观（akshare）\n- 联邦利率: 4.5% (日期: 2025-07-31)\n- CPI 同比: 3.7% (日期: 2026-10-14)\n- 失业率: 4.2% (日期: 2025-08-01)\n- 初请失业金: 23.7万 (日期: 2025-09-04)\n\n## 收益率曲线与波动率\n- 中国10Y: 1.5972%, 2Y: 1.2094%, 利差: 0.39\n- 美国10Y代理: 4.94%\n- VIX 代理(A股波动率): 20.19, 状态: normal\n\n## 资金面指标（akshare）\n- 北向资金净买入: None 亿元 (日期: 2026-11-26)\n- 融资融券余额: 沪市 11966.78971772 亿元, 深市 10079.23 亿元, 合计 22046.01971772 亿元\n- 期权 PCR（上交所）: 上证50ETF华夏(510050) PCR=80.4, 沪深300ETF华泰柏瑞(510300) PCR=71.97, 中证500ETF南方(510500) PCR=86.82, 科创50ETF华夏(588000) PCR=91.8, 科创50ETF易方达(588080) PCR=74.79\n- 资金面情绪分: 52.1\n\n## 全球宏观流动性（FRED）\n- WALCL: 6732.0 十亿美元，周变化 -9.4B\n- SOFR: 3.95%, 10Y美债: 4.85%, 期限利差: 0.25%\n- DXY: 123.5978, VIX: 26.8\n- FRED流动性评分: 47.9/100 (WALCL周变化-9B 修正-0.1; DXY强123.5978 修正-2)\n\n## 全球半导体动量（美日韩）\n- 综合得分: 50 / 信号: neutral\n- 美股: 50 (5日 +0.00%, 20日 +0.00%)\n- 日本: 50 (5日 +0.00%, 20日 +0.00%)\n- 韩国: 50 (5日 +0.00%, 20日 +0.00%)\n\n## 板块轮动\n- 领涨板块: 光伏ETF\n  - 光伏ETF: 5日+4.09%, 20日-1.20%\n  - 医药ETF: 5日+3.74%, 20日+2.92%\n  - 半导体ETF: 5日+2.82%, 20日+6.39%\n  - 芯片ETF: 5日+2.73%, 20日+7.12%\n  - 房地产ETF: 5日+1.98%, 20日-7.28%"
+  "summary": "# 宏观市场分析报告 (2026-11-30)\n\n综合宏观评分: 53.6/100 | 信号: neutral | 状态: 中性（风险/避险平衡）\n\n## 大盘指数\n- 上证指数(000001.SH): 评分69, 趋势bullish, 1日+3.73%, 5日+2.06%, 20日+0.21%\n- 沪深300(000300.SH): 评分69, 趋势bullish, 1日+4.17%, 5日+2.74%, 20日+1.95%\n- 中证500(000905.SH): 评分59, 趋势neutral, 1日+7.68%, 5日+5.12%, 20日+0.76%\n- 创业板指(399006.SZ): 评分67, 趋势bullish, 1日+11.61%, 5日+10.48%, 20日+1.26%\n- 创业板50(399673.SZ): 评分67, 趋势bullish, 1日+12.33%, 5日+11.84%, 20日+0.60%\n\n## 市场广度\n- 指数上涨: 0 / 下跌: 0\n- 广度得分: 50\n- 涨停家数: 226\n\n## 中国宏观（akshare）\n- LPR 1Y: 3.0%, 5Y: 3.5% (日期: 2026-11-20)\n- 存款准备金率: 大型9.0%, 中小6.0% (日期: 2025年05月15日)\n- Shibor 1W: 1.381%, 3M: 1.4% (日期: 2026-11-13)\n- M2同比: 7.1%, M1同比: 4.4% (日期: 2026年10月份)\n- PMI: 49.4 (日期: 2025-08-31)\n- CPI同比: 0.0%, PPI同比: -3.6% (日期: 2025-08-09)\n- GDP同比: 5.2% (日期: 2025-07-15)\n\n## 美国宏观（akshare）\n- 联邦利率: 4.5% (日期: 2025-07-31)\n- CPI 同比: 3.7% (日期: 2026-10-14)\n- 失业率: 4.2% (日期: 2025-08-01)\n- 初请失业金: 23.7万 (日期: 2025-09-04)\n\n## 收益率曲线与波动率\n- 中国10Y: 1.5972%, 2Y: 1.2094%, 利差: 0.39\n- 美国10Y代理: 4.94%\n- VIX 代理(A股波动率): 20.19, 状态: normal\n\n## 资金面指标（akshare）\n- 北向资金净买入: None 亿元 (日期: 2026-11-27)\n- 融资融券余额: 沪市 11786.60245926 亿元, 深市 10117.08 亿元, 合计 21903.682459260002 亿元\n- 期权 PCR（上交所）: 上证50ETF华夏(510050) PCR=68.03, 沪深300ETF华泰柏瑞(510300) PCR=54.36, 中证500ETF南方(510500) PCR=70.16, 科创50ETF华夏(588000) PCR=58.29, 科创50ETF易方达(588080) PCR=54.6\n- 资金面情绪分: 55.2\n\n## 全球宏观流动性（FRED）\n- WALCL: 6732.0 十亿美元，周变化 -9.4B\n- SOFR: 3.95%, 10Y美债: 4.85%, 期限利差: 0.25%\n- DXY: 123.5978, VIX: 26.8\n- FRED流动性评分: 47.9/100 (WALCL周变化-9B 修正-0.1; DXY强123.5978 修正-2)\n\n## 全球半导体动量（美日韩）\n- 综合得分: 50 / 信号: neutral\n- 美股: 50 (5日 +0.00%, 20日 +0.00%)\n- 日本: 50 (5日 +0.00%, 20日 +0.00%)\n- 韩国: 50 (5日 +0.00%, 20日 +0.00%)\n\n## 板块轮动\n- 领涨板块: 芯片ETF\n  - 芯片ETF: 5日+12.75%, 20日+14.88%\n  - 半导体ETF: 5日+12.70%, 20日+14.23%\n  - 光伏ETF: 5日+5.44%, 20日-1.45%\n  - 房地产ETF: 5日+3.14%, 20日-6.08%\n  - 医药ETF: 5日+2.11%, 20日+3.48%"
 }
