@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-30T15:37:07",
+  "generated_at": "2026-11-30T17:10:18",
   "today": "2026-11-30",
   "warehouse": {
     "daily_bar": {
-      "count": 119854,
+      "count": 119875,
       "min_date": "1990-12-19",
       "max_date": "2026-11-30",
       "up_to_date": true,
@@ -17,11 +17,11 @@
       "lag_days": 0
     },
     "sentiment": {
-      "count": 22248,
+      "count": 22539,
       "min_date": "2024-08-16",
-      "max_date": "2026-11-27",
-      "up_to_date": false,
-      "lag_days": 3
+      "max_date": "2026-11-30",
+      "up_to_date": true,
+      "lag_days": 0
     },
     "macro": {
       "count": 357,
@@ -56,9 +56,9 @@
         "lag_days": 0
       },
       "期货": {
-        "max_date": "2026-11-27",
-        "count": 20209,
-        "lag_days": 3
+        "max_date": "2026-11-30",
+        "count": 20230,
+        "lag_days": 0
       },
       "US": {
         "max_date": "2026-11-27",
@@ -95,7 +95,7 @@
       "note": "可训练"
     },
     "期货": {
-      "evaluable_days": 69,
+      "evaluable_days": 70,
       "trainable": true,
       "note": "可训练"
     },

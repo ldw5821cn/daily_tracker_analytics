@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-11-27T17:21:56",
+  "generated_at": "2026-11-30T17:18:36",
   "pred_date_range": [
     "2026-08-03",
-    "2026-11-20"
+    "2026-11-23"
   ],
-  "n_days": 70,
-  "n_predictions": 11012,
+  "n_days": 71,
+  "n_predictions": 11177,
   "warehouse_max_dates": {
-    "个股": "2026-11-27",
-    "指数": "2026-11-26",
-    "ETF": "2026-11-27",
-    "US": "2026-11-25",
-    "futures": "2026-11-27",
-    "index": "2026-11-26",
-    "期货": "2026-11-27"
+    "个股": "2026-11-30",
+    "指数": "2026-11-27",
+    "ETF": "2026-11-30",
+    "US": "2026-11-27",
+    "futures": "2026-11-30",
+    "index": "2026-11-27",
+    "期货": "2026-11-30"
   },
   "categories": {
     "个股": {
@@ -27,50 +27,50 @@
           ],
           "n": 2488,
           "n_evaluable": 2488,
-          "coverage": 0.09967845659163987,
-          "n_bull": 0,
-          "n_bear": 248,
-          "accuracy": 21.774193548387096,
-          "bull_mean": null,
-          "bear_mean": 8.73
+          "coverage": 0.5558681672025724,
+          "n_bull": 1216,
+          "n_bear": 167,
+          "accuracy": 41.14244396240058,
+          "bull_mean": -0.34,
+          "bear_mean": 10.87
         },
         {
           "name": "第二段",
           "dates": [
             "2026-09-08",
-            "2026-10-16"
+            "2026-10-19"
           ],
-          "n": 2618,
-          "n_evaluable": 2618,
-          "coverage": 0.7425515660809778,
-          "n_bull": 35,
-          "n_bear": 1909,
-          "accuracy": 66.10082304526749,
-          "bull_mean": -3.86,
-          "bear_mean": -2.79
+          "n": 2737,
+          "n_evaluable": 2737,
+          "coverage": 0.598100109609061,
+          "n_bull": 315,
+          "n_bear": 1322,
+          "accuracy": 57.78863775198534,
+          "bull_mean": -3.1,
+          "bear_mean": -2.14
         },
         {
           "name": "第三段",
           "dates": [
-            "2026-10-19",
-            "2026-11-20"
+            "2026-10-20",
+            "2026-11-23"
           ],
-          "n": 2854,
-          "n_evaluable": 2854,
-          "coverage": 0.8283111422564822,
-          "n_bull": 26,
-          "n_bear": 2338,
-          "accuracy": 63.1979695431472,
-          "bull_mean": -3.51,
-          "bear_mean": -2.27
+          "n": 2856,
+          "n_evaluable": 2856,
+          "coverage": 0.540266106442577,
+          "n_bull": 186,
+          "n_bear": 1357,
+          "accuracy": 54.69863901490603,
+          "bull_mean": -2.05,
+          "bear_mean": -1.29
         }
       ],
-      "mean_accuracy": 50.4,
-      "accuracy_cv": 0.4,
-      "mean_coverage": 55.7,
-      "coverage_cv": 0.58,
-      "trainable": false,
-      "note": "数据不足或跨窗口不稳定，暂不训练"
+      "mean_accuracy": 51.2,
+      "accuracy_cv": 0.14,
+      "mean_coverage": 56.5,
+      "coverage_cv": 0.04,
+      "trainable": true,
+      "note": "数据量足够且跨窗口稳定"
     },
     "ETF": {
       "status": "ok",
@@ -83,50 +83,50 @@
           ],
           "n": 529,
           "n_evaluable": 529,
-          "coverage": 0.06427221172022685,
-          "n_bull": 0,
-          "n_bear": 34,
-          "accuracy": 26.47058823529412,
-          "bull_mean": null,
-          "bear_mean": 5.09
+          "coverage": 0.4215500945179584,
+          "n_bull": 144,
+          "n_bear": 79,
+          "accuracy": 42.152466367713004,
+          "bull_mean": -0.53,
+          "bear_mean": 2.51
         },
         {
           "name": "第二段",
           "dates": [
             "2026-09-08",
-            "2026-10-16"
+            "2026-10-19"
           ],
-          "n": 522,
-          "n_evaluable": 522,
-          "coverage": 0.19923371647509577,
-          "n_bull": 22,
-          "n_bear": 82,
-          "accuracy": 68.26923076923077,
-          "bull_mean": -1.23,
-          "bear_mean": -1.97
+          "n": 545,
+          "n_evaluable": 545,
+          "coverage": 0.5486238532110091,
+          "n_bull": 54,
+          "n_bear": 245,
+          "accuracy": 57.52508361204013,
+          "bull_mean": -1.94,
+          "bear_mean": -1.58
         },
         {
           "name": "第三段",
           "dates": [
-            "2026-10-19",
-            "2026-11-20"
+            "2026-10-20",
+            "2026-11-23"
           ],
           "n": 552,
           "n_evaluable": 552,
-          "coverage": 0.34782608695652173,
-          "n_bull": 38,
-          "n_bear": 154,
-          "accuracy": 45.83333333333333,
-          "bull_mean": -2.18,
-          "bear_mean": -0.45
+          "coverage": 0.572463768115942,
+          "n_bull": 99,
+          "n_bear": 217,
+          "accuracy": 45.56962025316456,
+          "bull_mean": -1.38,
+          "bear_mean": -0.27
         }
       ],
-      "mean_accuracy": 46.9,
-      "accuracy_cv": 0.36,
-      "mean_coverage": 20.4,
-      "coverage_cv": 0.57,
-      "trainable": false,
-      "note": "数据不足或跨窗口不稳定，暂不训练"
+      "mean_accuracy": 48.4,
+      "accuracy_cv": 0.14,
+      "mean_coverage": 51.4,
+      "coverage_cv": 0.13,
+      "trainable": true,
+      "note": "数据量足够且跨窗口稳定"
     },
     "期货": {
       "status": "ok",
@@ -139,50 +139,50 @@
           ],
           "n": 483,
           "n_evaluable": 483,
-          "coverage": 0.060041407867494824,
-          "n_bull": 0,
-          "n_bear": 29,
-          "accuracy": 3.4482758620689653,
-          "bull_mean": null,
-          "bear_mean": 3.45
+          "coverage": 0.6418219461697723,
+          "n_bull": 236,
+          "n_bear": 74,
+          "accuracy": 56.774193548387096,
+          "bull_mean": 1.35,
+          "bear_mean": 3.05
         },
         {
           "name": "第二段",
           "dates": [
             "2026-09-08",
-            "2026-10-16"
+            "2026-10-19"
           ],
-          "n": 462,
-          "n_evaluable": 462,
-          "coverage": 0.05844155844155844,
-          "n_bull": 8,
-          "n_bear": 19,
-          "accuracy": 66.66666666666666,
-          "bull_mean": -0.69,
-          "bear_mean": -1.95
+          "n": 483,
+          "n_evaluable": 483,
+          "coverage": 0.44306418219461696,
+          "n_bull": 72,
+          "n_bear": 142,
+          "accuracy": 51.86915887850467,
+          "bull_mean": -1.86,
+          "bear_mean": -0.68
         },
         {
           "name": "第三段",
           "dates": [
-            "2026-10-19",
-            "2026-11-20"
+            "2026-10-20",
+            "2026-11-23"
           ],
           "n": 504,
           "n_evaluable": 504,
-          "coverage": 0.06746031746031746,
-          "n_bull": 1,
-          "n_bear": 33,
-          "accuracy": 73.52941176470588,
-          "bull_mean": 5.64,
-          "bear_mean": -2.93
+          "coverage": 0.6051587301587301,
+          "n_bull": 23,
+          "n_bear": 282,
+          "accuracy": 58.032786885245905,
+          "bull_mean": -1.99,
+          "bear_mean": -0.87
         }
       ],
-      "mean_accuracy": 47.9,
-      "accuracy_cv": 0.66,
-      "mean_coverage": 6.2,
-      "coverage_cv": 0.06,
-      "trainable": false,
-      "note": "数据不足或跨窗口不稳定，暂不训练"
+      "mean_accuracy": 55.6,
+      "accuracy_cv": 0.05,
+      "mean_coverage": 56.3,
+      "coverage_cv": 0.15,
+      "trainable": true,
+      "note": "数据量足够且跨窗口稳定"
     },
     "US": {
       "status": "insufficient_data"
