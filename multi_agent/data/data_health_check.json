@@ -1,96 +1,96 @@
 {
-  "generated_at": "2026-11-27T17:15:37",
-  "today": "2026-11-27",
+  "generated_at": "2026-11-30T15:37:07",
+  "today": "2026-11-30",
   "warehouse": {
     "daily_bar": {
-      "count": 119699,
+      "count": 119854,
       "min_date": "1990-12-19",
-      "max_date": "2026-11-27",
+      "max_date": "2026-11-30",
       "up_to_date": true,
       "lag_days": 0
     },
     "feature_snapshot": {
-      "count": 44444,
+      "count": 44648,
       "min_date": "2025-09-22",
-      "max_date": "2026-11-27",
+      "max_date": "2026-11-30",
       "up_to_date": true,
       "lag_days": 0
     },
     "sentiment": {
-      "count": 22195,
+      "count": 22248,
       "min_date": "2024-08-16",
       "max_date": "2026-11-27",
-      "up_to_date": true,
-      "lag_days": 0
+      "up_to_date": false,
+      "lag_days": 3
     },
     "macro": {
-      "count": 354,
+      "count": 357,
       "min_date": "2015-12-01",
-      "max_date": "2026-11-27",
+      "max_date": "2026-11-30",
       "up_to_date": true,
       "lag_days": 0
     },
     "fund_flow": {
-      "count": 11659,
+      "count": 11801,
       "min_date": "2026-07-23",
-      "max_date": "2026-11-27",
+      "max_date": "2026-11-30",
       "up_to_date": true,
       "lag_days": 0
     },
     "market_regime_features": {
-      "count": 99,
+      "count": 100,
       "min_date": "2026-07-14",
-      "max_date": "2026-11-27",
+      "max_date": "2026-11-30",
       "up_to_date": true,
       "lag_days": 0
     },
     "daily_bar_by_category": {
       "个股": {
-        "max_date": "2026-11-27",
-        "count": 36096,
+        "max_date": "2026-11-30",
+        "count": 36217,
         "lag_days": 0
       },
       "ETF": {
-        "max_date": "2026-11-27",
-        "count": 7784,
+        "max_date": "2026-11-30",
+        "count": 7807,
         "lag_days": 0
       },
       "期货": {
         "max_date": "2026-11-27",
         "count": 20209,
-        "lag_days": 0
+        "lag_days": 3
       },
       "US": {
-        "max_date": "2026-11-25",
-        "count": 21220,
-        "lag_days": 2
+        "max_date": "2026-11-27",
+        "count": 21223,
+        "lag_days": 3
       },
       "index": {
-        "max_date": "2026-11-26",
-        "count": 34387,
-        "lag_days": 1
+        "max_date": "2026-11-27",
+        "count": 34395,
+        "lag_days": 3
       }
     }
   },
   "predictions": {
-    "latest_pred_date": "2026-11-27",
-    "total_predictions": 18246,
+    "latest_pred_date": "2026-11-30",
+    "total_predictions": 18545,
     "pred_lag_days": 0,
     "latest_by_category": {
       "个股": 119,
       "ETF": 23,
       "期货": 49,
-      "US": 55
+      "US": 53
     }
   },
   "trainable_status": {
     "个股": {
-      "evaluable_days": 69,
+      "evaluable_days": 70,
       "trainable": true,
       "note": "可训练"
     },
     "ETF": {
-      "evaluable_days": 70,
+      "evaluable_days": 71,
       "trainable": true,
       "note": "可训练"
     },
@@ -105,8 +105,6 @@
       "note": "需继续积累 20 天"
     }
   },
-  "status": "warning",
-  "issues": [
-    "daily_bar.指数 最新日期 2026-11-26，滞后 1 天"
-  ]
+  "status": "ok",
+  "issues": []
 }

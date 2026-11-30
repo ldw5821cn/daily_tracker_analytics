@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-27T17:11:53",
-  "today": "2026-11-27",
+  "generated_at": "2026-11-30T15:34:16",
+  "today": "2026-11-30",
   "records": [
     {
       "date": "2024-08-16",
@@ -15,51 +15,6 @@
         "inflow": -53.2235000000001
       },
       "source": "akshare_northbound"
-    },
-    {
-      "date": "2026-10-28",
-      "ticker": "",
-      "metric": "margin_sse_total_balance",
-      "value": 1248864418075.0,
-      "detail": {
-        "date": "2026-10-28",
-        "fin_balance": 1230308094566.0,
-        "fin_buy": 76424250285.0,
-        "sec_balance": 18556323509.0,
-        "sec_sell": 60020464.0,
-        "total_balance": 1248864418075.0
-      },
-      "source": "akshare_margin_sse"
-    },
-    {
-      "date": "2026-10-29",
-      "ticker": "",
-      "metric": "margin_sse_total_balance",
-      "value": 1236396519294.0,
-      "detail": {
-        "date": "2026-10-29",
-        "fin_balance": 1218188975869.0,
-        "fin_buy": 64500582578.0,
-        "sec_balance": 18207543425.0,
-        "sec_sell": 114779422.0,
-        "total_balance": 1236396519294.0
-      },
-      "source": "akshare_margin_sse"
-    },
-    {
-      "date": "2026-10-30",
-      "ticker": "",
-      "metric": "margin_sse_total_balance",
-      "value": 1216866940862.0,
-      "detail": {
-        "date": "2026-10-30",
-        "fin_balance": 1198901601739.0,
-        "fin_buy": 68982976464.0,
-        "sec_balance": 17965339123.0,
-        "sec_sell": 88254933.0,
-        "total_balance": 1216866940862.0
-      },
-      "source": "akshare_margin_sse"
     },
     {
       "date": "2026-11-02",
@@ -343,6 +298,21 @@
         "sec_balance": 18661553539.0,
         "sec_sell": 83886794.0,
         "total_balance": 1119731973861.0
+      },
+      "source": "akshare_margin_sse"
+    },
+    {
+      "date": "2026-11-27",
+      "ticker": "",
+      "metric": "margin_sse_total_balance",
+      "value": 1124886425399.0,
+      "detail": {
+        "date": "2026-11-27",
+        "fin_balance": 1106187770027.0,
+        "fin_buy": 100065891407.0,
+        "sec_balance": 18698655372.0,
+        "sec_sell": 74349044.0,
+        "total_balance": 1124886425399.0
       },
       "source": "akshare_margin_sse"
     },
@@ -795,6 +765,81 @@
         "vix_close": null
       },
       "source": "akshare_option_vix"
+    },
+    {
+      "date": "2026-11-27",
+      "ticker": "sse_510050",
+      "metric": "option_pcr",
+      "value": 68.03,
+      "detail": {
+        "date": "2026-11-27",
+        "symbol": "sse_510050",
+        "pcr": 68.03,
+        "call_volume": 799266.0,
+        "put_volume": 543753.0,
+        "total_open_interest": 975244.0
+      },
+      "source": "akshare_option_stats"
+    },
+    {
+      "date": "2026-11-27",
+      "ticker": "sse_510300",
+      "metric": "option_pcr",
+      "value": 54.36,
+      "detail": {
+        "date": "2026-11-27",
+        "symbol": "sse_510300",
+        "pcr": 54.36,
+        "call_volume": 974522.0,
+        "put_volume": 529767.0,
+        "total_open_interest": 1125259.0
+      },
+      "source": "akshare_option_stats"
+    },
+    {
+      "date": "2026-11-27",
+      "ticker": "sse_510500",
+      "metric": "option_pcr",
+      "value": 70.16,
+      "detail": {
+        "date": "2026-11-27",
+        "symbol": "sse_510500",
+        "pcr": 70.16,
+        "call_volume": 1383132.0,
+        "put_volume": 970474.0,
+        "total_open_interest": 1391406.0
+      },
+      "source": "akshare_option_stats"
+    },
+    {
+      "date": "2026-11-27",
+      "ticker": "sse_588000",
+      "metric": "option_pcr",
+      "value": 58.29,
+      "detail": {
+        "date": "2026-11-27",
+        "symbol": "sse_588000",
+        "pcr": 58.29,
+        "call_volume": 2999012.0,
+        "put_volume": 1748107.0,
+        "total_open_interest": 2449202.0
+      },
+      "source": "akshare_option_stats"
+    },
+    {
+      "date": "2026-11-27",
+      "ticker": "sse_588080",
+      "metric": "option_pcr",
+      "value": 54.6,
+      "detail": {
+        "date": "2026-11-27",
+        "symbol": "sse_588080",
+        "pcr": 54.6,
+        "call_volume": 484302.0,
+        "put_volume": 264449.0,
+        "total_open_interest": 509677.0
+      },
+      "source": "akshare_option_stats"
     },
     {
       "date": "2026-11-26",
@@ -1472,77 +1517,62 @@
       "source": "akshare_option_stats"
     },
     {
-      "date": "2026-11-13",
-      "ticker": "sse_510050",
+      "date": "2026-11-27",
+      "ticker": "szse_159901",
       "metric": "option_pcr",
-      "value": 77.15,
+      "value": 31.81,
       "detail": {
-        "date": "2026-11-13",
-        "symbol": "sse_510050",
-        "pcr": 77.15,
-        "call_volume": 306767.0,
-        "put_volume": 236663.0,
-        "total_open_interest": 1286666.0
+        "date": "2026-11-27",
+        "symbol": "szse_159901",
+        "pcr": 31.81,
+        "call_volume": 121018.0,
+        "put_volume": 25712.0,
+        "total_open_interest": 91100.0
       },
       "source": "akshare_option_stats"
     },
     {
-      "date": "2026-11-13",
-      "ticker": "sse_510300",
+      "date": "2026-11-27",
+      "ticker": "szse_159915",
       "metric": "option_pcr",
-      "value": 80.13,
+      "value": 59.88,
       "detail": {
-        "date": "2026-11-13",
-        "symbol": "sse_510300",
-        "pcr": 80.13,
-        "call_volume": 382860.0,
-        "put_volume": 306780.0,
-        "total_open_interest": 1244534.0
+        "date": "2026-11-27",
+        "symbol": "szse_159915",
+        "pcr": 59.88,
+        "call_volume": 2446962.0,
+        "put_volume": 1443682.0,
+        "total_open_interest": 1758763.0
       },
       "source": "akshare_option_stats"
     },
     {
-      "date": "2026-11-13",
-      "ticker": "sse_510500",
+      "date": "2026-11-27",
+      "ticker": "szse_159919",
       "metric": "option_pcr",
-      "value": 92.24,
+      "value": 63.56,
       "detail": {
-        "date": "2026-11-13",
-        "symbol": "sse_510500",
-        "pcr": 92.24,
-        "call_volume": 931387.0,
-        "put_volume": 859097.0,
-        "total_open_interest": 1563487.0
+        "date": "2026-11-27",
+        "symbol": "szse_159919",
+        "pcr": 63.56,
+        "call_volume": 178898.0,
+        "put_volume": 82982.0,
+        "total_open_interest": 212384.0
       },
       "source": "akshare_option_stats"
     },
     {
-      "date": "2026-11-13",
-      "ticker": "sse_588000",
+      "date": "2026-11-27",
+      "ticker": "szse_159922",
       "metric": "option_pcr",
-      "value": 67.18,
+      "value": 56.87,
       "detail": {
-        "date": "2026-11-13",
-        "symbol": "sse_588000",
-        "pcr": 67.18,
-        "call_volume": 2087521.0,
-        "put_volume": 1402412.0,
-        "total_open_interest": 2972105.0
-      },
-      "source": "akshare_option_stats"
-    },
-    {
-      "date": "2026-11-13",
-      "ticker": "sse_588080",
-      "metric": "option_pcr",
-      "value": 39.6,
-      "detail": {
-        "date": "2026-11-13",
-        "symbol": "sse_588080",
-        "pcr": 39.6,
-        "call_volume": 428331.0,
-        "put_volume": 169607.0,
-        "total_open_interest": 602534.0
+        "date": "2026-11-27",
+        "symbol": "szse_159922",
+        "pcr": 56.87,
+        "call_volume": 280469.0,
+        "put_volume": 147249.0,
+        "total_open_interest": 365397.0
       },
       "source": "akshare_option_stats"
     },
@@ -2085,70 +2115,10 @@
         "total_open_interest": 442127.0
       },
       "source": "akshare_option_stats"
-    },
-    {
-      "date": "2026-11-13",
-      "ticker": "szse_159901",
-      "metric": "option_pcr",
-      "value": 35.64,
-      "detail": {
-        "date": "2026-11-13",
-        "symbol": "szse_159901",
-        "pcr": 35.64,
-        "call_volume": 53561.0,
-        "put_volume": 9461.0,
-        "total_open_interest": 95279.0
-      },
-      "source": "akshare_option_stats"
-    },
-    {
-      "date": "2026-11-13",
-      "ticker": "szse_159915",
-      "metric": "option_pcr",
-      "value": 50.01,
-      "detail": {
-        "date": "2026-11-13",
-        "symbol": "szse_159915",
-        "pcr": 50.01,
-        "call_volume": 1458306.0,
-        "put_volume": 1230639.0,
-        "total_open_interest": 2188799.0
-      },
-      "source": "akshare_option_stats"
-    },
-    {
-      "date": "2026-11-13",
-      "ticker": "szse_159919",
-      "metric": "option_pcr",
-      "value": 62.61,
-      "detail": {
-        "date": "2026-11-13",
-        "symbol": "szse_159919",
-        "pcr": 62.61,
-        "call_volume": 58869.0,
-        "put_volume": 35049.0,
-        "total_open_interest": 250587.0
-      },
-      "source": "akshare_option_stats"
-    },
-    {
-      "date": "2026-11-13",
-      "ticker": "szse_159922",
-      "metric": "option_pcr",
-      "value": 50.43,
-      "detail": {
-        "date": "2026-11-13",
-        "symbol": "szse_159922",
-        "pcr": 50.43,
-        "call_volume": 117754.0,
-        "put_volume": 102890.0,
-        "total_open_interest": 412955.0
-      },
-      "source": "akshare_option_stats"
     }
   ],
   "stats": {
-    "saved": 143,
+    "saved": 141,
     "errors": 0
   }
 }

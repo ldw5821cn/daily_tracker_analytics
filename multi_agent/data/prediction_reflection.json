@@ -1,87 +1,105 @@
 {
-  "pred_date": "2026-11-26",
+  "pred_date": "2026-11-27",
   "validation_date": null,
-  "accuracy": 12.57,
+  "accuracy": 39.79,
   "total": 191,
-  "correct": 24,
-  "wrong": 167,
+  "correct": 76,
+  "wrong": 115,
   "by_signal": {
     "中性": {
-      "total": 173,
-      "wrong": 158,
-      "error_rate": 91.33
+      "total": 132,
+      "wrong": 83,
+      "error_rate": 62.88
+    },
+    "看多": {
+      "total": 9,
+      "wrong": 2,
+      "error_rate": 22.22
+    },
+    "看空": {
+      "total": 5,
+      "wrong": 3,
+      "error_rate": 60.0
     },
     "观望": {
-      "total": 18,
-      "wrong": 9,
-      "error_rate": 50.0
+      "total": 45,
+      "wrong": 27,
+      "error_rate": 60.0
     }
   },
   "by_category": {
     "ETF": {
       "total": 23,
-      "wrong": 20,
-      "error_rate": 86.96
+      "wrong": 9,
+      "error_rate": 39.13
     },
     "个股": {
       "total": 119,
-      "wrong": 111,
-      "error_rate": 93.28
+      "wrong": 84,
+      "error_rate": 70.59
     },
     "期货": {
       "total": 49,
-      "wrong": 36,
-      "error_rate": 73.47
+      "wrong": 22,
+      "error_rate": 44.9
     }
   },
   "feature_compare": {
     "weighted_score": {
-      "correct_avg": 47.5,
-      "wrong_avg": 45.61
+      "correct_avg": 51.11,
+      "wrong_avg": 46.71
     },
     "confidence": {
-      "correct_avg": 0.64,
-      "wrong_avg": 0.74
+      "correct_avg": 0.69,
+      "wrong_avg": 0.7
     }
   },
   "component_compare": {
     "技术面": {
-      "correct_avg": 51.67,
-      "wrong_avg": 47.47
+      "correct_avg": 52.83,
+      "wrong_avg": 48.97
     },
     "新闻情绪": {
-      "correct_avg": 50.0,
-      "wrong_avg": 50.0
+      "correct_avg": 50.54,
+      "wrong_avg": 50.52
     },
     "基本面": {
-      "correct_avg": 50.0,
-      "wrong_avg": 50.0
+      "correct_avg": 51.12,
+      "wrong_avg": 51.67
     },
     "多空辩论净得分": {
-      "correct_avg": -1.03,
-      "wrong_avg": -2.24
+      "correct_avg": 0.38,
+      "wrong_avg": -1.98
     }
   },
   "divergence_analysis": {
     "fundamental_technical_divergence": {
-      "correct_avg": -1.67,
-      "wrong_avg": 2.53,
+      "correct_avg": -1.7,
+      "wrong_avg": 2.7,
       "by_wrong_signal": {
+        "看多": {
+          "avg": -0.15,
+          "n": 2
+        },
+        "看空": {
+          "avg": 10.97,
+          "n": 3
+        },
         "中性": {
-          "avg": 2.87,
-          "n": 158
+          "avg": 2.9,
+          "n": 83
         },
         "观望": {
-          "avg": -3.33,
-          "n": 9
+          "avg": 1.37,
+          "n": 27
         }
       }
     }
   },
-  "llm_reflection": "# 最终复盘报告（CSO 综合版）| 2026-11-26\n\n> **数据完整性说明**：本期 data_factor_agent 与 model_optimizer_agent 均未返回观点，以下结论主要基于市场/情绪分析师归因 + 我方推断。推断部分已标注，建议下期补齐两位分析师输出后再校准。\n\n---\n\n## 1. 一句话总结\n题材主升浪加速期，模型Regime识别失效、以震荡市中性格局打分，系统性错过半导体/光模块涨停潮（173条中性信号错158条，失败率91.3%）。\n\n## 2. 主要错误模式\n\n**模式一：Regime 错配（核心）**\n模型在情绪加速期仍输出\"中性钝化\"信号。失败样本 Top5 全部为 +20% 涨停标的（仕佳光子、新易盛、江丰电子等科创芯片/光模块/半导体设备股），说明模型缺乏\"趋势加速\"这一状态维度，把主升浪误判为均值回复区间。\n\n**模式二：单标的打分，缺失板块共振视角**（推断）\n涨停潮本质是产业链级行情（算力→光模块/CPO→半导体设备材料），孤立打分无法捕捉\"龙头连板→梯队跟风\"的传导结构。\n\n**模式三：对A股微观结构不敏感**（推断）\n+20% 涨跌停制度下，涨停本身即强信息（封板时间、封单强度、炸板率），模型未消费此类信号，导致对最强动量形态\"视而不见\"。\n\n## 3. 成功信号特征（推断，待验证）\n正确样本大概率集中在：**无题材催化的低波动/缩量标的**——即\"正确的中性\"仅发生在冷门股上。这进一步印证：模型的中性判断在震荡regime下有效，在趋势regime下系统性失效。需回测验证正确样本的板块分布与波动率分位。\n\n## 4. 数据驱动改进建议（喂给 parameter_optimizer 学习，不设任何硬编码规则）\n\n**扩展历史数据：**\n- 补齐多轮题材主升浪样本（2015杠杆牛、2019半导体周期、2023 AI、2024-25算力行情），让 optimizer 学到\"加速期\"与\"震荡期\"的权重差异，而非人工切档；\n- 将本次 158 条错配样本标记回灌训练集。\n\n**新增因子方向：**\n- **情绪强度因子**：全市场涨停家数、连板高度、封板成功率/炸板率、昨日涨停今日溢价；\n- **资金流因子**：两融余额变化率、北向持股变动、龙虎榜净买入、主力资金净流入强度；\n- **板块结构因子**：个股在板块内的涨停梯队位置、产业链关联度加权动量；\n- **Regime 特征**：指数波动率分位、板块轮动速度、市场宽度——作为条件变量供 optimizer 学习权重切换，而非人工 if-else。\n\n## 5. 策略回测建议\n当前处于题材主升浪加速期，**右侧动量/趋势跟随策略**优先级高于均值回复。回测要求：\n- 分 regime 分段回测，单独检验主升浪期 alpha；\n- 必须建模 A 股微观约束：T+1 隔夜跳空、涨停无法买入/跌停无法卖出的成交可行性、+20% 板的滑点放大；\n- 对照组加入\"龙头+梯队\"板块策略，验证板块共振因子的增量贡献。\n\n## 6. 今日操作建议（对明日预测）\n\n**建议一**：对半导体/光模块/CPO 产业链高动量标的，明日预测前先检查模型输出的 regime 特征输入是否已包含最新情绪数据（涨停梯队、两融、封板率）。若",
+  "llm_reflection": "data_factor_agent 未返回观点。",
   "agent_views": {
     "data_factor_agent": "data_factor_agent 未返回观点。",
-    "market_regime_agent": "# 复盘报告（宏观/市场情绪视角）| 2026-11-26\n\n## 1. 一句话总结\n市场处于题材主升浪加速期，模型以震荡市\"中性钝化\"打分，系统性错过半导体/光模块涨停潮。\n\n## 2. 主要错误模式（市场/情绪归因）\n\n**模式一：Regime 错配——情绪加速期输出\"无观点\"信号**\n173 条中性信号错 158 条（91.33%），失败样本 Top5 全部是 +20% 涨停的科创芯片、光模块、半导体设备标的（仕佳光子、新易盛、江丰电子、中",
+    "market_regime_agent": "market_regime_agent 未返回观点。",
     "model_optimizer_agent": "model_optimizer_agent 未返回观点。"
   },
   "key_suggestions": [
@@ -89,5 +107,5 @@
     "建议增加日内 TickFlow 数据作为校验，减少滞后技术面影响",
     "建议继续扩展宏观/资金面 Agent 数据维度，让优化器自动判断各周期下的权重"
   ],
-  "generated_at": "2026-11-27T17:21:05.571232"
+  "generated_at": "2026-11-30T15:35:25.771355"
 }

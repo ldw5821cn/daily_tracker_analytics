@@ -1,301 +1,311 @@
 {
-  "pred_date": "2026-11-26",
+  "pred_date": "2026-11-27",
   "validation_date": null,
   "summary": {
     "total": 191,
-    "correct": 24,
-    "wrong": 167,
-    "accuracy": 12.57
+    "correct": 79,
+    "wrong": 112,
+    "accuracy": 41.36
   },
   "by_category": {
     "ETF": {
       "total": 23,
-      "wrong": 20,
-      "error_rate": 86.96
+      "wrong": 9,
+      "error_rate": 39.13
     },
     "个股": {
       "total": 119,
-      "wrong": 111,
-      "error_rate": 93.28
+      "wrong": 84,
+      "error_rate": 70.59
     },
     "期货": {
       "total": 49,
-      "wrong": 36,
-      "error_rate": 73.47
+      "wrong": 19,
+      "error_rate": 38.78
     }
   },
   "by_signal": {
     "中性": {
-      "total": 173,
-      "wrong": 158,
-      "error_rate": 91.33
+      "total": 132,
+      "wrong": 79,
+      "error_rate": 59.85
+    },
+    "看多": {
+      "total": 9,
+      "wrong": 2,
+      "error_rate": 22.22
+    },
+    "看空": {
+      "total": 5,
+      "wrong": 4,
+      "error_rate": 80.0
     },
     "观望": {
-      "total": 18,
-      "wrong": 9,
-      "error_rate": 50.0
+      "total": 45,
+      "wrong": 27,
+      "error_rate": 60.0
     }
   },
   "feature_compare": {
     "weighted_score": {
-      "correct_avg": 47.5,
-      "wrong_avg": 45.61
+      "correct_avg": 50.93,
+      "wrong_avg": 46.72
     },
     "confidence": {
-      "correct_avg": 0.64,
-      "wrong_avg": 0.74
+      "correct_avg": 0.68,
+      "wrong_avg": 0.7
     }
   },
   "component_compare": {
     "技术面": {
-      "correct_avg": 51.67,
-      "wrong_avg": 47.47
+      "correct_avg": 52.62,
+      "wrong_avg": 49.01
     },
     "新闻情绪": {
-      "correct_avg": 50.0,
-      "wrong_avg": 50.0
+      "correct_avg": 50.46,
+      "wrong_avg": 50.58
     },
     "基本面": {
-      "correct_avg": 50.0,
-      "wrong_avg": 50.0
+      "correct_avg": 51.11,
+      "wrong_avg": 51.69
     },
     "多空辩论净得分": {
-      "correct_avg": -1.03,
-      "wrong_avg": -2.24
+      "correct_avg": 0.39,
+      "wrong_avg": -2.05
     }
   },
   "wrong_top10": [
     {
-      "ticker": "588200",
-      "name": "科创芯片ETF嘉实",
-      "category": "ETF",
+      "ticker": "688017",
+      "name": "绿的谐波",
+      "category": "个股",
       "signal": "中性",
-      "return_pct": 20.26,
-      "pred_price": 0.77,
-      "today_price": 0.926,
-      "weighted_score": 47.8,
-      "confidence": 0.67,
-      "reasoning": "技术面中性(52/100) | 基本面N/A(50/100) | 新闻情绪+0.00 | 多空辩论 看涨0.2 vs 看跌2 | 宏观中性(48.2/100) | 市场上下文neutral(50.0/100)上限100%"
+      "return_pct": 18.321,
+      "pred_price": 262.0,
+      "today_price": 310.0,
+      "weighted_score": 43.4,
+      "confidence": 0.81,
+      "reasoning": "技术面中性(42/100) | 基本面N/A(50/100) | 新闻情绪+0.00 | 多空辩论 看涨0 vs 看跌3 | 宏观中性(49.4/100) | 市场上下文neutral(50.0/100)上限100%"
+    },
+    {
+      "ticker": "688082",
+      "name": "盛美上海",
+      "category": "个股",
+      "signal": "观望",
+      "return_pct": 13.517,
+      "pred_price": 244.8,
+      "today_price": 277.89,
+      "weighted_score": 47.7,
+      "confidence": 0.59,
+      "reasoning": "技术面中性(52/100) | 基本面N/A(50/100) | 新闻情绪+0.00 | 多空辩论 看涨0.2 vs 看跌1 | 宏观中性(49.4/100) | 市场上下文neutral(50.0/100)上限100%"
     },
     {
       "ticker": "688313",
       "name": "仕佳光子",
       "category": "个股",
-      "signal": "中性",
-      "return_pct": 20.006,
-      "pred_price": 72.68,
-      "today_price": 87.22,
-      "weighted_score": 48.8,
-      "confidence": 0.66,
-      "reasoning": "技术面中性(52/100) | 基本面N/A(50/100) | 新闻情绪+0.00 | 多空辩论 看涨0.2 vs 看跌2 | 宏观中性(48.2/100) | 市场上下文neutral(50.0/100)上限100%"
-    },
-    {
-      "ticker": "300502",
-      "name": "新易盛",
-      "category": "个股",
       "signal": "观望",
-      "return_pct": 20.002,
-      "pred_price": 189.03,
-      "today_price": 226.84,
-      "weighted_score": 47.5,
+      "return_pct": 13.483,
+      "pred_price": 87.22,
+      "today_price": 98.98,
+      "weighted_score": 47.7,
       "confidence": 0.59,
-      "reasoning": "技术面中性(52/100) | 基本面N/A(50/100) | 新闻情绪+0.00 | 多空辩论 看涨0.2 vs 看跌1 | 宏观中性(48.2/100) | 市场上下文neutral(50.0/100)上限100%"
+      "reasoning": "技术面中性(52/100) | 基本面N/A(50/100) | 新闻情绪+0.00 | 多空辩论 看涨0.2 vs 看跌1 | 宏观中性(49.4/100) | 市场上下文neutral(50.0/100)上限100%"
     },
     {
       "ticker": "300666",
       "name": "江丰电子",
       "category": "个股",
       "signal": "中性",
-      "return_pct": 20.001,
-      "pred_price": 174.19,
-      "today_price": 209.03,
-      "weighted_score": 43.1,
-      "confidence": 0.81,
-      "reasoning": "技术面中性(42/100) | 基本面N/A(50/100) | 新闻情绪+0.00 | 多空辩论 看涨0 vs 看跌3 | 宏观中性(48.2/100) | 市场上下文neutral(50.0/100)上限100%"
+      "return_pct": 13.065,
+      "pred_price": 209.03,
+      "today_price": 236.34,
+      "weighted_score": 57.1,
+      "confidence": 0.61,
+      "reasoning": "技术面中性偏多(65/100) | 基本面N/A(50/100) | 新闻情绪+0.00 | 多空辩论 看涨1.5 vs 看跌1 | 宏观中性(49.4/100) | 市场上下文neutral(50.0/100)上限100%"
     },
     {
-      "ticker": "688012",
-      "name": "中微公司",
+      "ticker": "688525",
+      "name": "佰维存储",
       "category": "个股",
-      "signal": "中性",
-      "return_pct": 20.0,
-      "pred_price": 224.25,
-      "today_price": 269.1,
-      "weighted_score": 48.8,
-      "confidence": 0.66,
-      "reasoning": "技术面中性(52/100) | 基本面N/A(50/100) | 新闻情绪+0.00 | 多空辩论 看涨0.2 vs 看跌2 | 宏观中性(48.2/100) | 市场上下文neutral(50.0/100)上限100%"
+      "signal": "观望",
+      "return_pct": 12.653,
+      "pred_price": 130.96,
+      "today_price": 147.53,
+      "weighted_score": 47.7,
+      "confidence": 0.59,
+      "reasoning": "技术面中性(52/100) | 基本面N/A(50/100) | 新闻情绪+0.00 | 多空辩论 看涨0.2 vs 看跌1 | 宏观中性(49.4/100) | 市场上下文neutral(50.0/100)上限100%"
     },
     {
       "ticker": "688072",
       "name": "拓荆科技",
       "category": "个股",
-      "signal": "中性",
-      "return_pct": 20.0,
-      "pred_price": 456.14,
-      "today_price": 547.37,
-      "weighted_score": 48.8,
-      "confidence": 0.66,
-      "reasoning": "技术面中性(52/100) | 基本面N/A(50/100) | 新闻情绪+0.00 | 多空辩论 看涨0.2 vs 看跌2 | 宏观中性(48.2/100) | 市场上下文neutral(50.0/100)上限100%"
+      "signal": "观望",
+      "return_pct": 10.711,
+      "pred_price": 547.37,
+      "today_price": 606.0,
+      "weighted_score": 47.7,
+      "confidence": 0.59,
+      "reasoning": "技术面中性(52/100) | 基本面N/A(50/100) | 新闻情绪+0.00 | 多空辩论 看涨0.2 vs 看跌1 | 宏观中性(49.4/100) | 市场上下文neutral(50.0/100)上限100%"
     },
     {
-      "ticker": "688082",
-      "name": "盛美上海",
+      "ticker": "002281",
+      "name": "光迅科技",
       "category": "个股",
       "signal": "中性",
-      "return_pct": 20.0,
-      "pred_price": 204.0,
-      "today_price": 244.8,
-      "weighted_score": 48.8,
-      "confidence": 0.66,
-      "reasoning": "技术面中性(52/100) | 基本面N/A(50/100) | 新闻情绪+0.00 | 多空辩论 看涨0.2 vs 看跌2 | 宏观中性(48.2/100) | 市场上下文neutral(50.0/100)上限100%"
+      "return_pct": 10.006,
+      "pred_price": 87.05,
+      "today_price": 95.76,
+      "weighted_score": 49.0,
+      "confidence": 0.65,
+      "reasoning": "技术面中性(52/100) | 基本面N/A(50/100) | 新闻情绪+0.00 | 多空辩论 看涨0.2 vs 看跌2 | 宏观中性(49.4/100) | 市场上下文neutral(50.0/100)上限100%"
     },
     {
-      "ticker": "688019",
-      "name": "安集科技",
+      "ticker": "600584",
+      "name": "长电科技",
       "category": "个股",
-      "signal": "中性",
-      "return_pct": 19.999,
-      "pred_price": 190.71,
-      "today_price": 228.85,
-      "weighted_score": 43.1,
-      "confidence": 0.81,
-      "reasoning": "技术面中性(42/100) | 基本面N/A(50/100) | 新闻情绪+0.00 | 多空辩论 看涨0 vs 看跌3 | 宏观中性(48.2/100) | 市场上下文neutral(50.0/100)上限100%"
+      "signal": "观望",
+      "return_pct": 10.004,
+      "pred_price": 52.58,
+      "today_price": 57.84,
+      "weighted_score": 47.7,
+      "confidence": 0.59,
+      "reasoning": "技术面中性(52/100) | 基本面N/A(50/100) | 新闻情绪+0.00 | 多空辩论 看涨0.2 vs 看跌1 | 宏观中性(49.4/100) | 市场上下文neutral(50.0/100)上限100%"
     },
     {
-      "ticker": "688530",
-      "name": "欧莱新材",
+      "ticker": "603986",
+      "name": "兆易创新",
       "category": "个股",
       "signal": "中性",
-      "return_pct": 19.994,
-      "pred_price": 36.21,
-      "today_price": 43.45,
-      "weighted_score": 43.6,
-      "confidence": 0.8,
-      "reasoning": "技术面中性(43/100) | 基本面N/A(50/100) | 新闻情绪+0.00 | 多空辩论 看涨0 vs 看跌3 | 宏观中性(48.2/100) | 市场上下文neutral(50.0/100)上限100%"
+      "return_pct": 9.998,
+      "pred_price": 217.34,
+      "today_price": 239.07,
+      "weighted_score": 49.0,
+      "confidence": 0.65,
+      "reasoning": "技术面中性(52/100) | 基本面N/A(50/100) | 新闻情绪+0.00 | 多空辩论 看涨0.2 vs 看跌2 | 宏观中性(49.4/100) | 市场上下文neutral(50.0/100)上限100%"
     },
     {
-      "ticker": "300308",
-      "name": "中际旭创",
+      "ticker": "001309",
+      "name": "德明利",
       "category": "个股",
       "signal": "中性",
-      "return_pct": 19.985,
-      "pred_price": 430.18,
-      "today_price": 516.15,
-      "weighted_score": 48.8,
-      "confidence": 0.66,
-      "reasoning": "技术面中性(52/100) | 基本面N/A(50/100) | 新闻情绪+0.00 | 多空辩论 看涨0.2 vs 看跌2 | 宏观中性(48.2/100) | 市场上下文neutral(50.0/100)上限100%"
+      "return_pct": 9.998,
+      "pred_price": 173.43,
+      "today_price": 190.77,
+      "weighted_score": 49.0,
+      "confidence": 0.65,
+      "reasoning": "技术面中性(52/100) | 基本面N/A(50/100) | 新闻情绪+0.00 | 多空辩论 看涨0.2 vs 看跌2 | 宏观中性(49.4/100) | 市场上下文neutral(50.0/100)上限100%"
     }
   ],
   "correct_top10": [
     {
-      "ticker": "CY0",
-      "name": "棉纱",
-      "category": "期货",
-      "signal": "中性",
-      "return_pct": 1.473,
-      "pred_price": 20700.0,
-      "today_price": 21005.0,
-      "weighted_score": 45.4,
-      "confidence": 0.71
+      "ticker": "002371",
+      "name": "北方华创",
+      "category": "个股",
+      "signal": "看多",
+      "return_pct": 10.0,
+      "pred_price": 527.38,
+      "today_price": 580.12,
+      "weighted_score": 70.9,
+      "confidence": 0.95
     },
     {
-      "ticker": "002385",
-      "name": "大北农",
+      "ticker": "512760",
+      "name": "芯片ETF",
+      "category": "ETF",
+      "signal": "看多",
+      "return_pct": 9.759,
+      "pred_price": 0.83,
+      "today_price": 0.911,
+      "weighted_score": 67.9,
+      "confidence": 0.95
+    },
+    {
+      "ticker": "512480",
+      "name": "半导体ETF",
+      "category": "ETF",
+      "signal": "看多",
+      "return_pct": 9.481,
+      "pred_price": 0.77,
+      "today_price": 0.843,
+      "weighted_score": 100.0,
+      "confidence": 0.95
+    },
+    {
+      "ticker": "159516",
+      "name": "半导体设备ETF国泰",
+      "category": "ETF",
+      "signal": "看多",
+      "return_pct": 9.02,
+      "pred_price": 0.51,
+      "today_price": 0.556,
+      "weighted_score": 78.9,
+      "confidence": 0.95
+    },
+    {
+      "ticker": "159755",
+      "name": "电池ETF广发",
+      "category": "ETF",
+      "signal": "看多",
+      "return_pct": 2.0,
+      "pred_price": 0.7,
+      "today_price": 0.714,
+      "weighted_score": 73.7,
+      "confidence": 0.95
+    },
+    {
+      "ticker": "513120",
+      "name": "港股创新药ETF广发",
+      "category": "ETF",
+      "signal": "看多",
+      "return_pct": 1.695,
+      "pred_price": 1.18,
+      "today_price": 1.2,
+      "weighted_score": 73.6,
+      "confidence": 0.95
+    },
+    {
+      "ticker": "000807",
+      "name": "云铝股份",
       "category": "个股",
-      "signal": "观望",
-      "return_pct": 1.379,
-      "pred_price": 2.9,
-      "today_price": 2.94,
-      "weighted_score": 51.5,
-      "confidence": 0.54
+      "signal": "中性",
+      "return_pct": -1.498,
+      "pred_price": 21.36,
+      "today_price": 21.04,
+      "weighted_score": 44.7,
+      "confidence": 0.79
+    },
+    {
+      "ticker": "600362",
+      "name": "江西铜业",
+      "category": "个股",
+      "signal": "中性",
+      "return_pct": 1.411,
+      "pred_price": 29.76,
+      "today_price": 30.18,
+      "weighted_score": 50.1,
+      "confidence": 0.63
     },
     {
       "ticker": "601808",
       "name": "中海油服",
       "category": "个股",
       "signal": "中性",
-      "return_pct": 1.323,
-      "pred_price": 12.09,
-      "today_price": 12.25,
-      "weighted_score": 46.4,
-      "confidence": 0.7
+      "return_pct": -1.388,
+      "pred_price": 12.25,
+      "today_price": 12.08,
+      "weighted_score": 46.6,
+      "confidence": 0.69
     },
     {
-      "ticker": "LH0",
-      "name": "生猪",
+      "ticker": "NR0",
+      "name": "20号胶",
       "category": "期货",
       "signal": "中性",
-      "return_pct": 1.271,
-      "pred_price": 9440.0,
-      "today_price": 9560.0,
-      "weighted_score": 43.1,
-      "confidence": 0.6
-    },
-    {
-      "ticker": "CF0",
-      "name": "棉花",
-      "category": "期货",
-      "signal": "观望",
-      "return_pct": 1.204,
-      "pred_price": 15370.0,
-      "today_price": 15555.0,
-      "weighted_score": 51.2,
-      "confidence": 0.54
-    },
-    {
-      "ticker": "SP0",
-      "name": "纸浆",
-      "category": "期货",
-      "signal": "观望",
-      "return_pct": 1.2,
-      "pred_price": 4666.0,
-      "today_price": 4722.0,
-      "weighted_score": 46.2,
-      "confidence": 0.59
-    },
-    {
-      "ticker": "000876",
-      "name": "新希望",
-      "category": "个股",
-      "signal": "中性",
-      "return_pct": 1.056,
-      "pred_price": 6.63,
-      "today_price": 6.7,
-      "weighted_score": 45.0,
+      "return_pct": 1.23,
+      "pred_price": 15860.0,
+      "today_price": 16055.0,
+      "weighted_score": 45.1,
       "confidence": 0.71
-    },
-    {
-      "ticker": "512890",
-      "name": "红利低波ETF华泰柏瑞",
-      "category": "ETF",
-      "signal": "观望",
-      "return_pct": -1.032,
-      "pred_price": 1.26,
-      "today_price": 1.247,
-      "weighted_score": 55.0,
-      "confidence": 0.55
-    },
-    {
-      "ticker": "002493",
-      "name": "荣盛石化",
-      "category": "个股",
-      "signal": "中性",
-      "return_pct": 0.945,
-      "pred_price": 10.58,
-      "today_price": 10.68,
-      "weighted_score": 45.5,
-      "confidence": 0.71
-    },
-    {
-      "ticker": "V0",
-      "name": "PVC",
-      "category": "期货",
-      "signal": "观望",
-      "return_pct": 0.839,
-      "pred_price": 5007.0,
-      "today_price": 5049.0,
-      "weighted_score": 55.0,
-      "confidence": 0.55
     }
   ],
   "suggestions": [
@@ -305,16 +315,24 @@
   ],
   "divergence_analysis": {
     "fundamental_technical_divergence": {
-      "correct_avg": -1.67,
-      "wrong_avg": 2.53,
+      "correct_avg": -1.51,
+      "wrong_avg": 2.68,
       "by_wrong_signal": {
+        "看多": {
+          "avg": -0.15,
+          "n": 2
+        },
+        "看空": {
+          "avg": 9.6,
+          "n": 4
+        },
         "中性": {
-          "avg": 2.87,
-          "n": 158
+          "avg": 2.85,
+          "n": 79
         },
         "观望": {
-          "avg": -3.33,
-          "n": 9
+          "avg": 1.37,
+          "n": 27
         }
       }
     }
