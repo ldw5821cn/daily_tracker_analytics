@@ -1,30 +1,30 @@
 {
   "pred_date": "2026-11-30",
   "validation_date": null,
-  "accuracy": 46.07,
+  "accuracy": 46.6,
   "total": 191,
-  "correct": 88,
-  "wrong": 103,
+  "correct": 89,
+  "wrong": 102,
   "by_signal": {
     "中性": {
       "total": 93,
-      "wrong": 45,
-      "error_rate": 48.39
+      "wrong": 46,
+      "error_rate": 49.46
     },
     "看多": {
       "total": 26,
-      "wrong": 21,
-      "error_rate": 80.77
+      "wrong": 20,
+      "error_rate": 76.92
     },
     "看空": {
       "total": 52,
-      "wrong": 29,
-      "error_rate": 55.77
+      "wrong": 27,
+      "error_rate": 51.92
     },
     "观望": {
       "total": 20,
-      "wrong": 8,
-      "error_rate": 40.0
+      "wrong": 9,
+      "error_rate": 45.0
     }
   },
   "by_category": {
@@ -40,24 +40,24 @@
     },
     "期货": {
       "total": 49,
-      "wrong": 23,
-      "error_rate": 46.94
+      "wrong": 22,
+      "error_rate": 44.9
     }
   },
   "feature_compare": {
     "weighted_score": {
-      "correct_avg": 47.21,
-      "wrong_avg": 48.35
+      "correct_avg": 47.29,
+      "wrong_avg": 48.28
     },
     "confidence": {
       "correct_avg": 0.67,
-      "wrong_avg": 0.68
+      "wrong_avg": 0.67
     }
   },
   "component_compare": {
     "技术面": {
-      "correct_avg": 53.32,
-      "wrong_avg": 53.83
+      "correct_avg": 53.25,
+      "wrong_avg": 53.9
     },
     "新闻情绪": {
       "correct_avg": 50.0,
@@ -68,30 +68,30 @@
       "wrong_avg": 50.0
     },
     "多空辩论净得分": {
-      "correct_avg": -1.08,
-      "wrong_avg": -0.81
+      "correct_avg": -1.09,
+      "wrong_avg": -0.8
     }
   },
   "divergence_analysis": {
     "fundamental_technical_divergence": {
-      "correct_avg": -3.32,
-      "wrong_avg": -3.83,
+      "correct_avg": -3.25,
+      "wrong_avg": -3.9,
       "by_wrong_signal": {
         "看多": {
-          "avg": -15.71,
-          "n": 21
+          "avg": -15.65,
+          "n": 20
         },
         "看空": {
-          "avg": 4.21,
-          "n": 29
+          "avg": 4.19,
+          "n": 27
         },
         "中性": {
-          "avg": -2.93,
-          "n": 45
+          "avg": -3.02,
+          "n": 46
         },
         "观望": {
-          "avg": -6.88,
-          "n": 8
+          "avg": -6.56,
+          "n": 9
         }
       }
     }
@@ -107,5 +107,5 @@
     "建议增加日内 TickFlow 数据作为校验，减少滞后技术面影响",
     "建议继续扩展宏观/资金面 Agent 数据维度，让优化器自动判断各周期下的权重"
   ],
-  "generated_at": "2026-12-01T15:39:25.690213"
+  "generated_at": "2026-12-01T17:13:45.281671"
 }
