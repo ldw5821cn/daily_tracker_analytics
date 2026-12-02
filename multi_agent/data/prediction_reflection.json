@@ -1,63 +1,63 @@
 {
-  "pred_date": "2026-11-30",
+  "pred_date": "2026-12-01",
   "validation_date": null,
-  "accuracy": 46.6,
+  "accuracy": 54.97,
   "total": 191,
-  "correct": 89,
-  "wrong": 102,
+  "correct": 105,
+  "wrong": 86,
   "by_signal": {
     "中性": {
-      "total": 93,
-      "wrong": 46,
-      "error_rate": 49.46
+      "total": 98,
+      "wrong": 47,
+      "error_rate": 47.96
     },
     "看多": {
-      "total": 26,
-      "wrong": 20,
-      "error_rate": 76.92
+      "total": 30,
+      "wrong": 9,
+      "error_rate": 30.0
     },
     "看空": {
-      "total": 52,
-      "wrong": 27,
-      "error_rate": 51.92
+      "total": 40,
+      "wrong": 22,
+      "error_rate": 55.0
     },
     "观望": {
-      "total": 20,
-      "wrong": 9,
-      "error_rate": 45.0
+      "total": 23,
+      "wrong": 8,
+      "error_rate": 34.78
     }
   },
   "by_category": {
     "ETF": {
       "total": 23,
-      "wrong": 11,
-      "error_rate": 47.83
+      "wrong": 12,
+      "error_rate": 52.17
     },
     "个股": {
       "total": 119,
-      "wrong": 69,
-      "error_rate": 57.98
+      "wrong": 57,
+      "error_rate": 47.9
     },
     "期货": {
       "total": 49,
-      "wrong": 22,
-      "error_rate": 44.9
+      "wrong": 17,
+      "error_rate": 34.69
     }
   },
   "feature_compare": {
     "weighted_score": {
-      "correct_avg": 47.29,
-      "wrong_avg": 48.28
+      "correct_avg": 50.05,
+      "wrong_avg": 46.21
     },
     "confidence": {
-      "correct_avg": 0.67,
+      "correct_avg": 0.65,
       "wrong_avg": 0.67
     }
   },
   "component_compare": {
     "技术面": {
-      "correct_avg": 53.25,
-      "wrong_avg": 53.9
+      "correct_avg": 56.1,
+      "wrong_avg": 52.81
     },
     "新闻情绪": {
       "correct_avg": 50.0,
@@ -68,44 +68,43 @@
       "wrong_avg": 50.0
     },
     "多空辩论净得分": {
-      "correct_avg": -1.09,
-      "wrong_avg": -0.8
+      "correct_avg": -0.57,
+      "wrong_avg": -0.87
     }
   },
   "divergence_analysis": {
     "fundamental_technical_divergence": {
-      "correct_avg": -3.25,
-      "wrong_avg": -3.9,
+      "correct_avg": -6.1,
+      "wrong_avg": -2.81,
       "by_wrong_signal": {
         "看多": {
-          "avg": -15.65,
-          "n": 20
+          "avg": -17.11,
+          "n": 9
         },
         "看空": {
-          "avg": 4.19,
-          "n": 27
+          "avg": 3.14,
+          "n": 22
         },
         "中性": {
-          "avg": -3.02,
-          "n": 46
+          "avg": -2.6,
+          "n": 47
         },
         "观望": {
-          "avg": -6.56,
-          "n": 9
+          "avg": -4.38,
+          "n": 8
         }
       }
     }
   },
-  "llm_reflection": "data_factor_agent 未返回观点。",
+  "llm_reflection": "# 首席策略官复盘报告\n\n**⚠️ 前置说明**：三位分析师（data_factor / market_regime / model_optimizer）均未返回观点，今日预测链路数据断供。本次复盘无法对具体预测逐条归因，以下为流程级复盘 + 数据修复与因子体系改进清单。**无数据支撑处不做编造。**\n\n---\n\n## 1. 一句话总结\n三Agent全部缺席、预测链路数据断供，复盘结论为\"不可评估\"；修复管道优先",
   "agent_views": {
     "data_factor_agent": "data_factor_agent 未返回观点。",
     "market_regime_agent": "market_regime_agent 未返回观点。",
     "model_optimizer_agent": "model_optimizer_agent 未返回观点。"
   },
   "key_suggestions": [
-    "整体胜率不足 50%，当前处于学习期，应继续积累真实标签并扩展数据仓库，由 parameter_optimizer 自动学习权重/阈值映射",
     "建议增加日内 TickFlow 数据作为校验，减少滞后技术面影响",
     "建议继续扩展宏观/资金面 Agent 数据维度，让优化器自动判断各周期下的权重"
   ],
-  "generated_at": "2026-12-01T17:13:45.281671"
+  "generated_at": "2026-12-02T15:42:38.617082"
 }

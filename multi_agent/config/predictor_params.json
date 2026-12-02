@@ -1,21 +1,21 @@
 {
   "_version": 5,
-  "updated_at": "2026-11-27T15:38:08.617330",
+  "updated_at": "2026-12-01T15:39:30.874932",
   "个股": {
     "weights": {
       "technical": 0.3,
       "fundamental": 0.3,
       "sentiment": 0.05,
       "macro": 0.0,
-      "debate": 0.35
+      "debate": 0.32
     },
     "threshold": {
-      "strong_bull": 63,
-      "bull": 58,
+      "strong_bull": 67,
+      "bull": 60,
       "neutral_high": 55,
       "neutral_low": 46,
       "bear": 44,
-      "strong_bear": 39
+      "strong_bear": 37
     },
     "fund_flow_strength": 0.0,
     "market_flow_strength": 0.0,
@@ -43,8 +43,8 @@
       "debate": 0.35
     },
     "threshold": {
-      "strong_bull": 61,
-      "bull": 56,
+      "strong_bull": 63,
+      "bull": 58,
       "neutral_high": 53,
       "neutral_low": 46,
       "bear": 44,
@@ -76,8 +76,8 @@
       "debate": 0.35
     },
     "threshold": {
-      "strong_bull": 61,
-      "bull": 56,
+      "strong_bull": 63,
+      "bull": 58,
       "neutral_high": 53,
       "neutral_low": 46,
       "bear": 44,
@@ -109,8 +109,8 @@
       "debate": 0.35
     },
     "threshold": {
-      "strong_bull": 63,
-      "bull": 58,
+      "strong_bull": 65,
+      "bull": 60,
       "neutral_high": 55,
       "neutral_low": 46,
       "bear": 44,
@@ -148,8 +148,8 @@
     "bear": 42,
     "strong_bear": 35
   },
-  "reflection_reason": "个股低准确率收紧强信号(7%)",
-  "reflection_updated_at": "2026-11-27T15:38:08.617321",
+  "reflection_reason": "个股低准确率收紧强信号(42%) | 看多反向提门槛(bull_acc=19%)",
+  "reflection_updated_at": "2026-12-01T15:39:30.874922",
   "_updated_from_optimizer_v4": 4,
   "_last_optimized_at": "2026-11-30T07:10:04"
 }

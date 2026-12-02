@@ -1,48 +1,48 @@
 {
-  "generated_at": "2026-12-01T17:14:43",
-  "pred_date": "2026-12-01",
-  "ret_map_count": 118527,
+  "generated_at": "2026-12-02T15:43:37",
+  "pred_date": "2026-12-02",
+  "ret_map_count": 118677,
   "warehouse_max_dates": {
-    "个股": "2026-12-01",
-    "指数": "2026-11-30",
-    "ETF": "2026-12-01",
-    "US": "2026-11-30",
+    "个股": "2026-12-02",
+    "指数": "2026-12-01",
+    "ETF": "2026-12-02",
+    "US": "2026-12-01",
     "futures": "2026-12-01",
-    "index": "2026-11-30",
+    "index": "2026-12-01",
     "期货": "2026-12-01"
   },
   "categories": {
     "个股": {
       "status": "ok",
-      "n": 9146,
-      "n_evaluable": 8200,
+      "n": 9265,
+      "n_evaluable": 8319,
       "skipped_no_forward": 946,
-      "n_bull": 1135,
-      "n_bear": 2947,
-      "bullish_mean": -0.78,
-      "bearish_mean": -0.81,
-      "direction_accuracy": 53.0,
-      "coverage": 49.8,
-      "warehouse_max_date": "2026-12-01"
+      "n_bull": 1141,
+      "n_bear": 3021,
+      "bullish_mean": -0.69,
+      "bearish_mean": -0.51,
+      "direction_accuracy": 52.2,
+      "coverage": 50.0,
+      "warehouse_max_date": "2026-12-02"
     },
     "ETF": {
       "status": "ok",
-      "n": 1833,
-      "n_evaluable": 1649,
+      "n": 1856,
+      "n_evaluable": 1672,
       "skipped_no_forward": 184,
-      "n_bull": 267,
-      "n_bear": 554,
-      "bullish_mean": -1.06,
-      "bearish_mean": -0.34,
-      "direction_accuracy": 48.8,
-      "coverage": 49.8,
-      "warehouse_max_date": "2026-12-01"
+      "n_bull": 270,
+      "n_bear": 564,
+      "bullish_mean": -0.95,
+      "bearish_mean": -0.21,
+      "direction_accuracy": 48.3,
+      "coverage": 49.9,
+      "warehouse_max_date": "2026-12-02"
     },
     "期货": {
       "status": "ok",
-      "n": 3843,
+      "n": 3892,
       "n_evaluable": 1491,
-      "skipped_no_forward": 2352,
+      "skipped_no_forward": 2401,
       "n_bull": 266,
       "n_bear": 515,
       "bullish_mean": 0.51,
@@ -53,16 +53,16 @@
     },
     "US": {
       "status": "ok",
-      "n": 3969,
+      "n": 4024,
       "n_evaluable": 0,
-      "skipped_no_forward": 3969,
+      "skipped_no_forward": 4024,
       "n_bull": 0,
       "n_bear": 0,
       "bullish_mean": null,
       "bearish_mean": null,
       "direction_accuracy": 0,
       "coverage": 0,
-      "warehouse_max_date": "2026-11-30"
+      "warehouse_max_date": "2026-12-01"
     }
   }
 }

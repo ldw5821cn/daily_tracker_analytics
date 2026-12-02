@@ -1,0 +1,136 @@
+{
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T15:42:41.517856",
+  "hot_money": {
+    "000001": {
+      "net_inflow": 0,
+      "lhb_count": 0,
+      "hot_money_score": 0,
+      "signal": "neutral"
+    },
+    "000598": {
+      "net_inflow": 0,
+      "lhb_count": 0,
+      "hot_money_score": 0,
+      "signal": "neutral"
+    },
+    "600011": {
+      "net_inflow": 0,
+      "lhb_count": 0,
+      "hot_money_score": 0,
+      "signal": "neutral"
+    },
+    "600023": {
+      "net_inflow": 0,
+      "lhb_count": 0,
+      "hot_money_score": 0,
+      "signal": "neutral"
+    },
+    "600027": {
+      "net_inflow": 0,
+      "lhb_count": 0,
+      "hot_money_score": 0,
+      "signal": "neutral"
+    },
+    "601398": {
+      "net_inflow": 0,
+      "lhb_count": 0,
+      "hot_money_score": 25,
+      "signal": "neutral"
+    }
+  },
+  "bull_bear_debate": {
+    "000001": {
+      "bull_score": 50,
+      "bear_score": 50,
+      "net_score": 0,
+      "verdict": "neutral",
+      "confidence": 0.5
+    },
+    "000598": {
+      "bull_score": 50,
+      "bear_score": 50,
+      "net_score": 0,
+      "verdict": "neutral",
+      "confidence": 0.5
+    },
+    "600011": {
+      "bull_score": 50,
+      "bear_score": 50,
+      "net_score": 0,
+      "verdict": "neutral",
+      "confidence": 0.5
+    },
+    "600023": {
+      "bull_score": 50,
+      "bear_score": 50,
+      "net_score": 0,
+      "verdict": "neutral",
+      "confidence": 0.5
+    },
+    "600027": {
+      "bull_score": 50,
+      "bear_score": 50,
+      "net_score": 0,
+      "verdict": "neutral",
+      "confidence": 0.5
+    },
+    "601398": {
+      "bull_score": 50,
+      "bear_score": 50,
+      "net_score": 0,
+      "verdict": "neutral",
+      "confidence": 0.5
+    }
+  },
+  "lockup": {
+    "000001": {
+      "has_unlock": false,
+      "unlock_shares": 0,
+      "unlock_pressure": 0,
+      "block_trade_alert": false,
+      "holder_change_alert": false,
+      "risk_score": 0
+    },
+    "000598": {
+      "has_unlock": false,
+      "unlock_shares": 0,
+      "unlock_pressure": 0,
+      "block_trade_alert": false,
+      "holder_change_alert": false,
+      "risk_score": 0
+    },
+    "600011": {
+      "has_unlock": false,
+      "unlock_shares": 0,
+      "unlock_pressure": 0,
+      "block_trade_alert": false,
+      "holder_change_alert": false,
+      "risk_score": 0
+    },
+    "600023": {
+      "has_unlock": false,
+      "unlock_shares": 0,
+      "unlock_pressure": 0,
+      "block_trade_alert": false,
+      "holder_change_alert": false,
+      "risk_score": 0
+    },
+    "600027": {
+      "has_unlock": false,
+      "unlock_shares": 0,
+      "unlock_pressure": 0,
+      "block_trade_alert": false,
+      "holder_change_alert": false,
+      "risk_score": 0
+    },
+    "601398": {
+      "has_unlock": false,
+      "unlock_shares": 0,
+      "unlock_pressure": 0,
+      "block_trade_alert": false,
+      "holder_change_alert": false,
+      "risk_score": 0
+    }
+  }
+}
