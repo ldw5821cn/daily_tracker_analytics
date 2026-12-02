@@ -3,9 +3,9 @@
   "validation_date": null,
   "summary": {
     "total": 191,
-    "correct": 105,
-    "wrong": 86,
-    "accuracy": 54.97
+    "correct": 94,
+    "wrong": 97,
+    "accuracy": 49.21
   },
   "by_category": {
     "ETF": {
@@ -20,15 +20,15 @@
     },
     "期货": {
       "total": 49,
-      "wrong": 17,
-      "error_rate": 34.69
+      "wrong": 28,
+      "error_rate": 57.14
     }
   },
   "by_signal": {
     "中性": {
       "total": 98,
-      "wrong": 47,
-      "error_rate": 47.96
+      "wrong": 52,
+      "error_rate": 53.06
     },
     "看多": {
       "total": 30,
@@ -37,19 +37,19 @@
     },
     "看空": {
       "total": 40,
-      "wrong": 22,
-      "error_rate": 55.0
+      "wrong": 26,
+      "error_rate": 65.0
     },
     "观望": {
       "total": 23,
-      "wrong": 8,
-      "error_rate": 34.78
+      "wrong": 10,
+      "error_rate": 43.48
     }
   },
   "feature_compare": {
     "weighted_score": {
-      "correct_avg": 50.05,
-      "wrong_avg": 46.21
+      "correct_avg": 50.58,
+      "wrong_avg": 46.13
     },
     "confidence": {
       "correct_avg": 0.65,
@@ -58,8 +58,8 @@
   },
   "component_compare": {
     "技术面": {
-      "correct_avg": 56.1,
-      "wrong_avg": 52.81
+      "correct_avg": 56.46,
+      "wrong_avg": 52.84
     },
     "新闻情绪": {
       "correct_avg": 50.0,
@@ -70,8 +70,8 @@
       "wrong_avg": 50.0
     },
     "多空辩论净得分": {
-      "correct_avg": -0.57,
-      "wrong_avg": -0.87
+      "correct_avg": -0.55,
+      "wrong_avg": -0.86
     }
   },
   "wrong_top10": [
@@ -80,9 +80,9 @@
       "name": "苹果",
       "category": "期货",
       "signal": "中性",
-      "return_pct": -12.054,
+      "return_pct": -12.526,
       "pred_price": 6139.0,
-      "today_price": 5399.0,
+      "today_price": 5370.0,
       "weighted_score": 46.5,
       "confidence": 0.62,
       "reasoning": "技术面中性(54/100) | 基本面N/A(50/100) | 新闻情绪+0.00 | 多空辩论 看涨1 vs 看跌0 | 宏观中性(54.3/100) | 市场上下文neutral(50.0/100)上限100%"
@@ -112,6 +112,18 @@
       "reasoning": "技术面中性(52/100) | 基本面N/A(50/100) | 新闻情绪+0.00 | 多空辩论 看涨0.2 vs 看跌1 | 宏观中性(54.3/100) | 市场上下文neutral(50.0/100)上限100%"
     },
     {
+      "ticker": "LU0",
+      "name": "低硫燃油",
+      "category": "期货",
+      "signal": "看空",
+      "return_pct": 6.304,
+      "pred_price": 4600.0,
+      "today_price": 4890.0,
+      "weighted_score": 36.7,
+      "confidence": 0.87,
+      "reasoning": "技术面中性(42/100) | 基本面N/A(50/100) | 新闻情绪+0.00 | 多空辩论 看涨0 vs 看跌3 | 宏观中性(54.3/100) | 市场上下文neutral(50.0/100)上限100%"
+    },
+    {
       "ticker": "300474",
       "name": "景嘉微",
       "category": "个股",
@@ -122,6 +134,18 @@
       "weighted_score": 44.0,
       "confidence": 0.62,
       "reasoning": "技术面中性(52/100) | 基本面N/A(50/100) | 新闻情绪+0.00 | 多空辩论 看涨0.2 vs 看跌1 | 宏观中性(54.3/100) | 市场上下文neutral(50.0/100)上限100%"
+    },
+    {
+      "ticker": "PG0",
+      "name": "LPG",
+      "category": "期货",
+      "signal": "看空",
+      "return_pct": 5.738,
+      "pred_price": 5559.0,
+      "today_price": 5878.0,
+      "weighted_score": 38.3,
+      "confidence": 0.86,
+      "reasoning": "技术面中性(44/100) | 基本面N/A(50/100) | 新闻情绪+0.00 | 多空辩论 看涨0 vs 看跌3 | 宏观中性(54.3/100) | 市场上下文neutral(50.0/100)上限100%"
     },
     {
       "ticker": "002378",
@@ -170,30 +194,6 @@
       "weighted_score": 44.0,
       "confidence": 0.62,
       "reasoning": "技术面中性(52/100) | 基本面N/A(50/100) | 新闻情绪+0.00 | 多空辩论 看涨0.2 vs 看跌1 | 宏观中性(54.3/100) | 市场上下文neutral(50.0/100)上限100%"
-    },
-    {
-      "ticker": "300618",
-      "name": "寒锐钴业",
-      "category": "个股",
-      "signal": "中性",
-      "return_pct": -4.294,
-      "pred_price": 26.55,
-      "today_price": 25.41,
-      "weighted_score": 44.0,
-      "confidence": 0.62,
-      "reasoning": "技术面中性(52/100) | 基本面N/A(50/100) | 新闻情绪+0.00 | 多空辩论 看涨0.2 vs 看跌1 | 宏观中性(54.3/100) | 市场上下文neutral(50.0/100)上限100%"
-    },
-    {
-      "ticker": "002156",
-      "name": "通富微电",
-      "category": "个股",
-      "signal": "中性",
-      "return_pct": 4.083,
-      "pred_price": 43.84,
-      "today_price": 45.63,
-      "weighted_score": 44.0,
-      "confidence": 0.62,
-      "reasoning": "技术面中性(52/100) | 基本面N/A(50/100) | 新闻情绪+0.00 | 多空辩论 看涨0.2 vs 看跌1 | 宏观中性(54.3/100) | 市场上下文neutral(50.0/100)上限100%"
     }
   ],
   "correct_top10": [
@@ -235,22 +235,22 @@
       "name": "甲醇",
       "category": "期货",
       "signal": "看多",
-      "return_pct": 3.048,
+      "return_pct": 2.802,
       "pred_price": 3248.0,
-      "today_price": 3347.0,
+      "today_price": 3339.0,
       "weighted_score": 65.1,
       "confidence": 0.71
     },
     {
-      "ticker": "L0",
-      "name": "塑料",
+      "ticker": "AG0",
+      "name": "白银",
       "category": "期货",
-      "signal": "看多",
-      "return_pct": 3.02,
-      "pred_price": 8576.0,
-      "today_price": 8835.0,
-      "weighted_score": 65.1,
-      "confidence": 0.71
+      "signal": "看空",
+      "return_pct": -2.551,
+      "pred_price": 10546.0,
+      "today_price": 10277.0,
+      "weighted_score": 37.5,
+      "confidence": 0.87
     },
     {
       "ticker": "300054",
@@ -264,6 +264,17 @@
       "confidence": 0.66
     },
     {
+      "ticker": "L0",
+      "name": "塑料",
+      "category": "期货",
+      "signal": "看多",
+      "return_pct": 2.239,
+      "pred_price": 8576.0,
+      "today_price": 8768.0,
+      "weighted_score": 65.1,
+      "confidence": 0.71
+    },
+    {
       "ticker": "688256",
       "name": "寒武纪",
       "category": "个股",
@@ -275,63 +286,53 @@
       "confidence": 0.66
     },
     {
-      "ticker": "JM0",
-      "name": "焦煤",
+      "ticker": "V0",
+      "name": "PVC",
       "category": "期货",
       "signal": "看多",
-      "return_pct": 2.133,
-      "pred_price": 1500.5,
-      "today_price": 1532.5,
-      "weighted_score": 63.9,
-      "confidence": 0.77
+      "return_pct": 1.92,
+      "pred_price": 5052.0,
+      "today_price": 5149.0,
+      "weighted_score": 70.5,
+      "confidence": 0.86
     },
     {
       "ticker": "JD0",
       "name": "鸡蛋",
       "category": "期货",
       "signal": "看空",
-      "return_pct": -2.063,
+      "return_pct": -1.876,
       "pred_price": 3199.0,
-      "today_price": 3133.0,
+      "today_price": 3139.0,
       "weighted_score": 41.4,
       "confidence": 0.75
-    },
-    {
-      "ticker": "300666",
-      "name": "江丰电子",
-      "category": "个股",
-      "signal": "看多",
-      "return_pct": 1.831,
-      "pred_price": 224.44,
-      "today_price": 228.55,
-      "weighted_score": 61.7,
-      "confidence": 0.66
     }
   ],
   "suggestions": [
+    "整体胜率不足 50%，当前处于学习期，应继续积累真实标签并扩展数据仓库，由 parameter_optimizer 自动学习权重/阈值映射",
     "建议增加日内 TickFlow 数据作为校验，减少滞后技术面影响",
     "建议继续扩展宏观/资金面 Agent 数据维度，让优化器自动判断各周期下的权重"
   ],
   "divergence_analysis": {
     "fundamental_technical_divergence": {
-      "correct_avg": -6.1,
-      "wrong_avg": -2.81,
+      "correct_avg": -6.46,
+      "wrong_avg": -2.84,
       "by_wrong_signal": {
         "看多": {
           "avg": -17.11,
           "n": 9
         },
         "看空": {
-          "avg": 3.14,
-          "n": 22
+          "avg": 2.92,
+          "n": 26
         },
         "中性": {
-          "avg": -2.6,
-          "n": 47
+          "avg": -2.9,
+          "n": 52
         },
         "观望": {
-          "avg": -4.38,
-          "n": 8
+          "avg": -4.6,
+          "n": 10
         }
       }
     }

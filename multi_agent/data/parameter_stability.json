@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-02T15:43:38",
+  "generated_at": "2026-12-02T17:18:02",
   "pred_date_range": [
     "2026-08-03",
     "2026-11-25"
   ],
   "n_days": 73,
-  "n_predictions": 11482,
+  "n_predictions": 11503,
   "warehouse_max_dates": {
     "个股": "2026-12-02",
     "指数": "2026-12-01",
     "ETF": "2026-12-02",
     "US": "2026-12-01",
-    "futures": "2026-12-01",
+    "futures": "2026-12-02",
     "index": "2026-12-01",
-    "期货": "2026-12-01"
+    "期货": "2026-12-02"
   },
   "categories": {
     "个股": {
@@ -167,20 +167,20 @@
             "2026-10-21",
             "2026-11-25"
           ],
-          "n": 504,
-          "n_evaluable": 504,
-          "coverage": 0.6091269841269841,
+          "n": 525,
+          "n_evaluable": 525,
+          "coverage": 0.6133333333333333,
           "n_bull": 19,
-          "n_bear": 288,
-          "accuracy": 54.72312703583062,
+          "n_bear": 303,
+          "accuracy": 52.484472049689444,
           "bull_mean": -2.73,
-          "bear_mean": -0.63
+          "bear_mean": -0.37
         }
       ],
-      "mean_accuracy": 55.5,
-      "accuracy_cv": 0.01,
-      "mean_coverage": 52.4,
-      "coverage_cv": 0.16,
+      "mean_accuracy": 54.8,
+      "accuracy_cv": 0.03,
+      "mean_coverage": 52.6,
+      "coverage_cv": 0.17,
       "trainable": true,
       "note": "数据量足够且跨窗口稳定"
     },

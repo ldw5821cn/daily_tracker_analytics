@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-02T15:50:08",
+  "generated_at": "2026-12-02T17:18:02",
   "pred_date": "2026-12-02",
-  "ret_map_count": 118677,
+  "ret_map_count": 118698,
   "warehouse_max_dates": {
     "个股": "2026-12-02",
     "指数": "2026-12-01",
     "ETF": "2026-12-02",
     "US": "2026-12-01",
-    "futures": "2026-12-01",
+    "futures": "2026-12-02",
     "index": "2026-12-01",
-    "期货": "2026-12-01"
+    "期货": "2026-12-02"
   },
   "categories": {
     "个股": {
@@ -41,15 +41,15 @@
     "期货": {
       "status": "ok",
       "n": 3892,
-      "n_evaluable": 1491,
-      "skipped_no_forward": 2401,
+      "n_evaluable": 1512,
+      "skipped_no_forward": 2380,
       "n_bull": 266,
-      "n_bear": 515,
+      "n_bear": 530,
       "bullish_mean": 0.51,
-      "bearish_mean": -0.14,
-      "direction_accuracy": 55.4,
-      "coverage": 52.4,
-      "warehouse_max_date": "2026-12-01"
+      "bearish_mean": -0.01,
+      "direction_accuracy": 54.5,
+      "coverage": 52.6,
+      "warehouse_max_date": "2026-12-02"
     },
     "US": {
       "status": "ok",

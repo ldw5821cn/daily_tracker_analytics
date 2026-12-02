@@ -4,8 +4,8 @@
   "direction_threshold": 1.5,
   "overall": {
     "total": 191,
-    "correct": 105,
-    "accuracy": 54.97
+    "correct": 94,
+    "accuracy": 49.21
   },
   "by_category": {
     "ETF": {
@@ -20,15 +20,15 @@
     },
     "期货": {
       "total": 49,
-      "correct": 32,
-      "accuracy": 65.31
+      "correct": 21,
+      "accuracy": 42.86
     }
   },
   "by_signal": {
     "中性": {
       "total": 98,
-      "correct": 51,
-      "accuracy": 52.04
+      "correct": 46,
+      "accuracy": 46.94
     },
     "看多": {
       "total": 30,
@@ -37,13 +37,13 @@
     },
     "看空": {
       "total": 40,
-      "correct": 18,
-      "accuracy": 45.0
+      "correct": 14,
+      "accuracy": 35.0
     },
     "观望": {
       "total": 23,
-      "correct": 15,
-      "accuracy": 65.22
+      "correct": 13,
+      "accuracy": 56.52
     }
   },
   "items": [
@@ -966,8 +966,8 @@
       "category": "期货",
       "signal": "中性",
       "pred_price": 3191.0,
-      "today_price": 3198.0,
-      "return_pct": 0.219,
+      "today_price": 3197.0,
+      "return_pct": 0.188,
       "direction_correct": true,
       "note": "ok"
     },
@@ -977,9 +977,9 @@
       "category": "期货",
       "signal": "中性",
       "pred_price": 598.1,
-      "today_price": 605.2,
-      "return_pct": 1.187,
-      "direction_correct": true,
+      "today_price": 625.8,
+      "return_pct": 4.631,
+      "direction_correct": false,
       "note": "ok"
     },
     {
@@ -988,8 +988,8 @@
       "category": "期货",
       "signal": "中性",
       "pred_price": 15610.0,
-      "today_price": 15690.0,
-      "return_pct": 0.512,
+      "today_price": 15725.0,
+      "return_pct": 0.737,
       "direction_correct": true,
       "note": "ok"
     },
@@ -999,8 +999,8 @@
       "category": "期货",
       "signal": "中性",
       "pred_price": 5212.0,
-      "today_price": 5196.0,
-      "return_pct": -0.307,
+      "today_price": 5172.0,
+      "return_pct": -0.767,
       "direction_correct": true,
       "note": "ok"
     },
@@ -1010,9 +1010,9 @@
       "category": "期货",
       "signal": "中性",
       "pred_price": 10131.0,
-      "today_price": 10226.0,
-      "return_pct": 0.938,
-      "direction_correct": true,
+      "today_price": 10337.0,
+      "return_pct": 2.033,
+      "direction_correct": false,
       "note": "ok"
     },
     {
@@ -1021,9 +1021,9 @@
       "category": "期货",
       "signal": "中性",
       "pred_price": 980.0,
-      "today_price": 988.0,
-      "return_pct": 0.816,
-      "direction_correct": true,
+      "today_price": 1009.0,
+      "return_pct": 2.959,
+      "direction_correct": false,
       "note": "ok"
     },
     {
@@ -1032,9 +1032,9 @@
       "category": "期货",
       "signal": "中性",
       "pred_price": 16225.0,
-      "today_price": 16250.0,
-      "return_pct": 0.154,
-      "direction_correct": true,
+      "today_price": 16665.0,
+      "return_pct": 2.712,
+      "direction_correct": false,
       "note": "ok"
     },
     {
@@ -1043,8 +1043,8 @@
       "category": "期货",
       "signal": "中性",
       "pred_price": 4704.0,
-      "today_price": 4724.0,
-      "return_pct": 0.425,
+      "today_price": 4772.0,
+      "return_pct": 1.446,
       "direction_correct": true,
       "note": "ok"
     },
@@ -1054,8 +1054,8 @@
       "category": "期货",
       "signal": "中性",
       "pred_price": 6139.0,
-      "today_price": 5399.0,
-      "return_pct": -12.054,
+      "today_price": 5370.0,
+      "return_pct": -12.526,
       "direction_correct": false,
       "note": "ok"
     },
@@ -1065,8 +1065,8 @@
       "category": "期货",
       "signal": "中性",
       "pred_price": 2636.0,
-      "today_price": 2628.0,
-      "return_pct": -0.303,
+      "today_price": 2630.0,
+      "return_pct": -0.228,
       "direction_correct": true,
       "note": "ok"
     },
@@ -1076,8 +1076,8 @@
       "category": "期货",
       "signal": "中性",
       "pred_price": 13805.0,
-      "today_price": 13900.0,
-      "return_pct": 0.688,
+      "today_price": 13995.0,
+      "return_pct": 1.376,
       "direction_correct": true,
       "note": "ok"
     },
@@ -1087,9 +1087,9 @@
       "category": "期货",
       "signal": "中性",
       "pred_price": 83560.0,
-      "today_price": 84480.0,
-      "return_pct": 1.101,
-      "direction_correct": true,
+      "today_price": 85880.0,
+      "return_pct": 2.776,
+      "direction_correct": false,
       "note": "ok"
     },
     {
@@ -1494,8 +1494,8 @@
       "category": "期货",
       "signal": "看多",
       "pred_price": 1500.5,
-      "today_price": 1532.5,
-      "return_pct": 2.133,
+      "today_price": 1526.5,
+      "return_pct": 1.733,
       "direction_correct": true,
       "note": "ok"
     },
@@ -1505,8 +1505,8 @@
       "category": "期货",
       "signal": "看多",
       "pred_price": 2085.5,
-      "today_price": 2102.5,
-      "return_pct": 0.815,
+      "today_price": 2116.0,
+      "return_pct": 1.462,
       "direction_correct": true,
       "note": "ok"
     },
@@ -1516,8 +1516,8 @@
       "category": "期货",
       "signal": "看多",
       "pred_price": 5918.0,
-      "today_price": 5884.0,
-      "return_pct": -0.575,
+      "today_price": 5900.0,
+      "return_pct": -0.304,
       "direction_correct": false,
       "note": "ok"
     },
@@ -1527,8 +1527,8 @@
       "category": "期货",
       "signal": "看多",
       "pred_price": 3248.0,
-      "today_price": 3347.0,
-      "return_pct": 3.048,
+      "today_price": 3339.0,
+      "return_pct": 2.802,
       "direction_correct": true,
       "note": "ok"
     },
@@ -1538,8 +1538,8 @@
       "category": "期货",
       "signal": "看多",
       "pred_price": 5052.0,
-      "today_price": 5137.0,
-      "return_pct": 1.683,
+      "today_price": 5149.0,
+      "return_pct": 1.92,
       "direction_correct": true,
       "note": "ok"
     },
@@ -1549,8 +1549,8 @@
       "category": "期货",
       "signal": "看多",
       "pred_price": 2327.0,
-      "today_price": 2297.0,
-      "return_pct": -1.289,
+      "today_price": 2303.0,
+      "return_pct": -1.031,
       "direction_correct": false,
       "note": "ok"
     },
@@ -1560,8 +1560,8 @@
       "category": "期货",
       "signal": "看多",
       "pred_price": 8576.0,
-      "today_price": 8835.0,
-      "return_pct": 3.02,
+      "today_price": 8768.0,
+      "return_pct": 2.239,
       "direction_correct": true,
       "note": "ok"
     },
@@ -1571,8 +1571,8 @@
       "category": "期货",
       "signal": "看多",
       "pred_price": 1743.0,
-      "today_price": 1738.0,
-      "return_pct": -0.287,
+      "today_price": 1725.0,
+      "return_pct": -1.033,
       "direction_correct": false,
       "note": "ok"
     },
@@ -2077,9 +2077,9 @@
       "category": "期货",
       "signal": "看空",
       "pred_price": 92620.0,
-      "today_price": 92590.0,
-      "return_pct": -0.032,
-      "direction_correct": true,
+      "today_price": 93470.0,
+      "return_pct": 0.918,
+      "direction_correct": false,
       "note": "ok"
     },
     {
@@ -2088,8 +2088,8 @@
       "category": "期货",
       "signal": "看空",
       "pred_price": 21175.0,
-      "today_price": 21220.0,
-      "return_pct": 0.213,
+      "today_price": 21485.0,
+      "return_pct": 1.464,
       "direction_correct": false,
       "note": "ok"
     },
@@ -2099,9 +2099,9 @@
       "category": "期货",
       "signal": "看空",
       "pred_price": 24040.0,
-      "today_price": 23995.0,
-      "return_pct": -0.187,
-      "direction_correct": true,
+      "today_price": 24230.0,
+      "return_pct": 0.79,
+      "direction_correct": false,
       "note": "ok"
     },
     {
@@ -2110,8 +2110,8 @@
       "category": "期货",
       "signal": "看空",
       "pred_price": 785.7,
-      "today_price": 782.68,
-      "return_pct": -0.384,
+      "today_price": 775.36,
+      "return_pct": -1.316,
       "direction_correct": true,
       "note": "ok"
     },
@@ -2121,8 +2121,8 @@
       "category": "期货",
       "signal": "看空",
       "pred_price": 10546.0,
-      "today_price": 10378.0,
-      "return_pct": -1.593,
+      "today_price": 10277.0,
+      "return_pct": -2.551,
       "direction_correct": true,
       "note": "ok"
     },
@@ -2132,9 +2132,9 @@
       "category": "期货",
       "signal": "看空",
       "pred_price": 6064.0,
-      "today_price": 6060.0,
-      "return_pct": -0.066,
-      "direction_correct": true,
+      "today_price": 6170.0,
+      "return_pct": 1.748,
+      "direction_correct": false,
       "note": "ok"
     },
     {
@@ -2143,9 +2143,9 @@
       "category": "期货",
       "signal": "看空",
       "pred_price": 2167.0,
-      "today_price": 2160.0,
-      "return_pct": -0.323,
-      "direction_correct": true,
+      "today_price": 2169.0,
+      "return_pct": 0.092,
+      "direction_correct": false,
       "note": "ok"
     },
     {
@@ -2154,9 +2154,9 @@
       "category": "期货",
       "signal": "看空",
       "pred_price": 8900.0,
-      "today_price": 8818.0,
-      "return_pct": -0.921,
-      "direction_correct": true,
+      "today_price": 9089.0,
+      "return_pct": 2.124,
+      "direction_correct": false,
       "note": "ok"
     },
     {
@@ -2165,8 +2165,8 @@
       "category": "期货",
       "signal": "看空",
       "pred_price": 888.0,
-      "today_price": 883.0,
-      "return_pct": -0.563,
+      "today_price": 876.0,
+      "return_pct": -1.351,
       "direction_correct": true,
       "note": "ok"
     },
@@ -2176,8 +2176,8 @@
       "category": "期货",
       "signal": "看空",
       "pred_price": 8453.0,
-      "today_price": 8637.0,
-      "return_pct": 2.177,
+      "today_price": 8747.0,
+      "return_pct": 3.478,
       "direction_correct": false,
       "note": "ok"
     },
@@ -2187,8 +2187,8 @@
       "category": "期货",
       "signal": "看空",
       "pred_price": 4600.0,
-      "today_price": 4712.0,
-      "return_pct": 2.435,
+      "today_price": 4890.0,
+      "return_pct": 6.304,
       "direction_correct": false,
       "note": "ok"
     },
@@ -2198,9 +2198,9 @@
       "category": "期货",
       "signal": "看空",
       "pred_price": 5293.0,
-      "today_price": 5344.0,
-      "return_pct": 0.964,
-      "direction_correct": false,
+      "today_price": 5292.0,
+      "return_pct": -0.019,
+      "direction_correct": true,
       "note": "ok"
     },
     {
@@ -2209,8 +2209,8 @@
       "category": "期货",
       "signal": "看空",
       "pred_price": 5559.0,
-      "today_price": 5720.0,
-      "return_pct": 2.896,
+      "today_price": 5878.0,
+      "return_pct": 5.738,
       "direction_correct": false,
       "note": "ok"
     },
@@ -2220,8 +2220,8 @@
       "category": "期货",
       "signal": "看空",
       "pred_price": 9049.0,
-      "today_price": 9305.0,
-      "return_pct": 2.829,
+      "today_price": 9311.0,
+      "return_pct": 2.895,
       "direction_correct": false,
       "note": "ok"
     },
@@ -2231,8 +2231,8 @@
       "category": "期货",
       "signal": "看空",
       "pred_price": 7892.0,
-      "today_price": 7894.0,
-      "return_pct": 0.025,
+      "today_price": 7964.0,
+      "return_pct": 0.912,
       "direction_correct": false,
       "note": "ok"
     },
@@ -2242,8 +2242,8 @@
       "category": "期货",
       "signal": "看空",
       "pred_price": 19085.0,
-      "today_price": 19110.0,
-      "return_pct": 0.131,
+      "today_price": 19555.0,
+      "return_pct": 2.463,
       "direction_correct": false,
       "note": "ok"
     },
@@ -2253,8 +2253,8 @@
       "category": "期货",
       "signal": "看空",
       "pred_price": 9550.0,
-      "today_price": 9435.0,
-      "return_pct": -1.204,
+      "today_price": 9465.0,
+      "return_pct": -0.89,
       "direction_correct": true,
       "note": "ok"
     },
@@ -2264,8 +2264,8 @@
       "category": "期货",
       "signal": "看空",
       "pred_price": 3199.0,
-      "today_price": 3133.0,
-      "return_pct": -2.063,
+      "today_price": 3139.0,
+      "return_pct": -1.876,
       "direction_correct": true,
       "note": "ok"
     },
@@ -2275,8 +2275,8 @@
       "category": "期货",
       "signal": "看空",
       "pred_price": 15470.0,
-      "today_price": 15410.0,
-      "return_pct": -0.388,
+      "today_price": 15435.0,
+      "return_pct": -0.226,
       "direction_correct": true,
       "note": "ok"
     },
@@ -2286,8 +2286,8 @@
       "category": "期货",
       "signal": "看空",
       "pred_price": 118920.0,
-      "today_price": 119730.0,
-      "return_pct": 0.681,
+      "today_price": 121500.0,
+      "return_pct": 2.17,
       "direction_correct": false,
       "note": "ok"
     },
@@ -2297,8 +2297,8 @@
       "category": "期货",
       "signal": "看空",
       "pred_price": 313360.0,
-      "today_price": 315050.0,
-      "return_pct": 0.539,
+      "today_price": 324010.0,
+      "return_pct": 3.399,
       "direction_correct": false,
       "note": "ok"
     },
@@ -2308,8 +2308,8 @@
       "category": "期货",
       "signal": "看空",
       "pred_price": 82750.0,
-      "today_price": 82800.0,
-      "return_pct": 0.06,
+      "today_price": 83570.0,
+      "return_pct": 0.991,
       "direction_correct": false,
       "note": "ok"
     },
@@ -2319,8 +2319,8 @@
       "category": "期货",
       "signal": "看空",
       "pred_price": 8480.0,
-      "today_price": 8525.0,
-      "return_pct": 0.531,
+      "today_price": 8535.0,
+      "return_pct": 0.649,
       "direction_correct": false,
       "note": "ok"
     },
@@ -2682,8 +2682,8 @@
       "category": "期货",
       "signal": "观望",
       "pred_price": 3046.0,
-      "today_price": 3052.0,
-      "return_pct": 0.197,
+      "today_price": 3053.0,
+      "return_pct": 0.23,
       "direction_correct": true,
       "note": "ok"
     },
@@ -2693,9 +2693,9 @@
       "category": "期货",
       "signal": "观望",
       "pred_price": 665.5,
-      "today_price": 664.5,
-      "return_pct": -0.15,
-      "direction_correct": true,
+      "today_price": 653.5,
+      "return_pct": -1.803,
+      "direction_correct": false,
       "note": "ok"
     },
     {
@@ -2704,8 +2704,8 @@
       "category": "期货",
       "signal": "观望",
       "pred_price": 4049.0,
-      "today_price": 4057.0,
-      "return_pct": 0.198,
+      "today_price": 4093.0,
+      "return_pct": 1.087,
       "direction_correct": true,
       "note": "ok"
     },
@@ -2715,9 +2715,9 @@
       "category": "期货",
       "signal": "观望",
       "pred_price": 4400.0,
-      "today_price": 4395.0,
-      "return_pct": -0.114,
-      "direction_correct": true,
+      "today_price": 4511.0,
+      "return_pct": 2.523,
+      "direction_correct": false,
       "note": "ok"
     },
     {
@@ -2726,8 +2726,8 @@
       "category": "期货",
       "signal": "观望",
       "pred_price": 5995.0,
-      "today_price": 5810.0,
-      "return_pct": -3.086,
+      "today_price": 5735.0,
+      "return_pct": -4.337,
       "direction_correct": false,
       "note": "ok"
     },
@@ -2737,8 +2737,8 @@
       "category": "期货",
       "signal": "观望",
       "pred_price": 20990.0,
-      "today_price": 21120.0,
-      "return_pct": 0.619,
+      "today_price": 21190.0,
+      "return_pct": 0.953,
       "direction_correct": true,
       "note": "ok"
     },

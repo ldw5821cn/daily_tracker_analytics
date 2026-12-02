@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-02T15:35:11",
+  "generated_at": "2026-12-02T17:09:42",
   "today": "2026-12-02",
   "warehouse": {
     "daily_bar": {
-      "count": 120202,
+      "count": 120223,
       "min_date": "1990-12-19",
       "max_date": "2026-12-02",
       "up_to_date": true,
       "lag_days": 0
     },
     "feature_snapshot": {
-      "count": 45007,
+      "count": 45050,
       "min_date": "2025-09-22",
       "max_date": "2026-12-02",
       "up_to_date": true,
       "lag_days": 0
     },
     "sentiment": {
-      "count": 22626,
+      "count": 22960,
       "min_date": "2024-08-16",
-      "max_date": "2026-12-01",
-      "up_to_date": false,
-      "lag_days": 1
+      "max_date": "2026-12-02",
+      "up_to_date": true,
+      "lag_days": 0
     },
     "macro": {
       "count": 363,
@@ -56,9 +56,9 @@
         "lag_days": 0
       },
       "期货": {
-        "max_date": "2026-12-01",
-        "count": 20251,
-        "lag_days": 1
+        "max_date": "2026-12-02",
+        "count": 20272,
+        "lag_days": 0
       },
       "US": {
         "max_date": "2026-12-01",
@@ -74,12 +74,12 @@
   },
   "predictions": {
     "latest_pred_date": "2026-12-02",
-    "total_predictions": 18846,
+    "total_predictions": 19037,
     "pred_lag_days": 0,
     "latest_by_category": {
-      "个股": 0,
-      "ETF": 0,
-      "期货": 0,
+      "个股": 119,
+      "ETF": 23,
+      "期货": 49,
       "US": 55
     }
   },
@@ -95,7 +95,7 @@
       "note": "可训练"
     },
     "期货": {
-      "evaluable_days": 71,
+      "evaluable_days": 72,
       "trainable": true,
       "note": "可训练"
     },
@@ -107,7 +107,6 @@
   },
   "status": "warning",
   "issues": [
-    "sentiment 最新日期 2026-12-01，滞后 1 天，预期滞后 <= 0 天",
     "daily_bar.指数 最新日期 2026-12-01，滞后 1 天"
   ]
 }
