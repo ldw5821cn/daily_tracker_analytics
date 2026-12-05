@@ -2,12 +2,17 @@
   "pred_date": "2026-12-01",
   "validation_date": null,
   "summary": {
-    "total": 191,
-    "correct": 94,
-    "wrong": 97,
-    "accuracy": 49.21
+    "total": 246,
+    "correct": 124,
+    "wrong": 122,
+    "accuracy": 50.41
   },
   "by_category": {
+    "US": {
+      "total": 55,
+      "wrong": 27,
+      "error_rate": 49.09
+    },
     "ETF": {
       "total": 23,
       "wrong": 12,
@@ -20,69 +25,81 @@
     },
     "期货": {
       "total": 49,
-      "wrong": 28,
-      "error_rate": 57.14
+      "wrong": 26,
+      "error_rate": 53.06
     }
   },
   "by_signal": {
     "中性": {
-      "total": 98,
-      "wrong": 52,
-      "error_rate": 53.06
+      "total": 109,
+      "wrong": 55,
+      "error_rate": 50.46
     },
     "看多": {
-      "total": 30,
-      "wrong": 9,
-      "error_rate": 30.0
+      "total": 39,
+      "wrong": 13,
+      "error_rate": 33.33
     },
     "看空": {
-      "total": 40,
-      "wrong": 26,
-      "error_rate": 65.0
+      "total": 65,
+      "wrong": 40,
+      "error_rate": 61.54
     },
     "观望": {
-      "total": 23,
-      "wrong": 10,
-      "error_rate": 43.48
+      "total": 33,
+      "wrong": 14,
+      "error_rate": 42.42
     }
   },
   "feature_compare": {
     "weighted_score": {
-      "correct_avg": 50.58,
-      "wrong_avg": 46.13
+      "correct_avg": 50.32,
+      "wrong_avg": 46.43
     },
     "confidence": {
-      "correct_avg": 0.65,
-      "wrong_avg": 0.67
+      "correct_avg": 0.67,
+      "wrong_avg": 0.68
     }
   },
   "component_compare": {
     "技术面": {
-      "correct_avg": 56.46,
-      "wrong_avg": 52.84
+      "correct_avg": 55.85,
+      "wrong_avg": 52.72
     },
     "新闻情绪": {
-      "correct_avg": 50.0,
-      "wrong_avg": 50.0
+      "correct_avg": 51.05,
+      "wrong_avg": 51.07
     },
     "基本面": {
-      "correct_avg": 50.0,
-      "wrong_avg": 50.0
+      "correct_avg": 51.27,
+      "wrong_avg": 49.65
     },
     "多空辩论净得分": {
-      "correct_avg": -0.55,
-      "wrong_avg": -0.86
+      "correct_avg": -0.69,
+      "wrong_avg": -0.9
     }
   },
   "wrong_top10": [
+    {
+      "ticker": "000009",
+      "name": "中国宝安",
+      "category": "个股",
+      "signal": "观望",
+      "return_pct": 93930.267,
+      "pred_price": 6.36,
+      "today_price": 5980.325,
+      "weighted_score": 46.9,
+      "confidence": 0.58,
+      "reasoning": "技术面中性(54/100) | 基本面N/A(50/100) | 新闻情绪+0.00 | 多空辩论 看涨0.4 vs 看跌1 | 宏观中性(54.3/100) | 市场上下文neutral(50.0/100)上限100%"
+    },
     {
       "ticker": "AP0",
       "name": "苹果",
       "category": "期货",
       "signal": "中性",
-      "return_pct": -12.526,
+      "return_pct": -15.866,
       "pred_price": 6139.0,
-      "today_price": 5370.0,
+      "today_price": 5165.0,
       "weighted_score": 46.5,
       "confidence": 0.62,
       "reasoning": "技术面中性(54/100) | 基本面N/A(50/100) | 新闻情绪+0.00 | 多空辩论 看涨1 vs 看跌0 | 宏观中性(54.3/100) | 市场上下文neutral(50.0/100)上限100%"
@@ -112,16 +129,28 @@
       "reasoning": "技术面中性(52/100) | 基本面N/A(50/100) | 新闻情绪+0.00 | 多空辩论 看涨0.2 vs 看跌1 | 宏观中性(54.3/100) | 市场上下文neutral(50.0/100)上限100%"
     },
     {
-      "ticker": "LU0",
-      "name": "低硫燃油",
-      "category": "期货",
+      "ticker": "AMD",
+      "name": "AMD",
+      "category": "US",
       "signal": "看空",
-      "return_pct": 6.304,
-      "pred_price": 4600.0,
-      "today_price": 4890.0,
-      "weighted_score": 36.7,
-      "confidence": 0.87,
-      "reasoning": "技术面中性(42/100) | 基本面N/A(50/100) | 新闻情绪+0.00 | 多空辩论 看涨0 vs 看跌3 | 宏观中性(54.3/100) | 市场上下文neutral(50.0/100)上限100%"
+      "return_pct": 7.006,
+      "pred_price": 427.78,
+      "today_price": 457.75,
+      "weighted_score": 35.9,
+      "confidence": 0.88,
+      "reasoning": "技术面中性(42/100) | 基本面高质量价值股(50/100) | 新闻情绪+0.10 | 多空辩论 看涨0 vs 看跌3 | 宏观中性(54.2/100)"
+    },
+    {
+      "ticker": "CJ0",
+      "name": "红枣",
+      "category": "期货",
+      "signal": "观望",
+      "return_pct": -5.922,
+      "pred_price": 5995.0,
+      "today_price": 5640.0,
+      "weighted_score": 47.5,
+      "confidence": 0.57,
+      "reasoning": "技术面中性(54/100) | 基本面N/A(50/100) | 新闻情绪+0.00 | 多空辩论 看涨0.4 vs 看跌1 | 宏观中性(54.3/100) | 市场上下文neutral(50.0/100)上限100%"
     },
     {
       "ticker": "300474",
@@ -134,18 +163,6 @@
       "weighted_score": 44.0,
       "confidence": 0.62,
       "reasoning": "技术面中性(52/100) | 基本面N/A(50/100) | 新闻情绪+0.00 | 多空辩论 看涨0.2 vs 看跌1 | 宏观中性(54.3/100) | 市场上下文neutral(50.0/100)上限100%"
-    },
-    {
-      "ticker": "PG0",
-      "name": "LPG",
-      "category": "期货",
-      "signal": "看空",
-      "return_pct": 5.738,
-      "pred_price": 5559.0,
-      "today_price": 5878.0,
-      "weighted_score": 38.3,
-      "confidence": 0.86,
-      "reasoning": "技术面中性(44/100) | 基本面N/A(50/100) | 新闻情绪+0.00 | 多空辩论 看涨0 vs 看跌3 | 宏观中性(54.3/100) | 市场上下文neutral(50.0/100)上限100%"
     },
     {
       "ticker": "002378",
@@ -182,18 +199,6 @@
       "weighted_score": 44.0,
       "confidence": 0.62,
       "reasoning": "技术面中性(52/100) | 基本面N/A(50/100) | 新闻情绪+0.00 | 多空辩论 看涨0.2 vs 看跌1 | 宏观中性(54.3/100) | 市场上下文neutral(50.0/100)上限100%"
-    },
-    {
-      "ticker": "600584",
-      "name": "长电科技",
-      "category": "个股",
-      "signal": "中性",
-      "return_pct": 4.704,
-      "pred_price": 59.52,
-      "today_price": 62.32,
-      "weighted_score": 44.0,
-      "confidence": 0.62,
-      "reasoning": "技术面中性(52/100) | 基本面N/A(50/100) | 新闻情绪+0.00 | 多空辩论 看涨0.2 vs 看跌1 | 宏观中性(54.3/100) | 市场上下文neutral(50.0/100)上限100%"
     }
   ],
   "correct_top10": [
@@ -207,6 +212,17 @@
       "today_price": 1.96,
       "weighted_score": 40.0,
       "confidence": 0.63
+    },
+    {
+      "ticker": "JD",
+      "name": "京东",
+      "category": "US",
+      "signal": "看空",
+      "return_pct": -3.872,
+      "pred_price": 26.6,
+      "today_price": 25.57,
+      "weighted_score": 40.1,
+      "confidence": 0.76
     },
     {
       "ticker": "301269",
@@ -231,6 +247,39 @@
       "confidence": 0.72
     },
     {
+      "ticker": "LH0",
+      "name": "生猪",
+      "category": "期货",
+      "signal": "看空",
+      "return_pct": -3.455,
+      "pred_price": 9550.0,
+      "today_price": 9220.0,
+      "weighted_score": 40.8,
+      "confidence": 0.62
+    },
+    {
+      "ticker": "IBM",
+      "name": "IBM",
+      "category": "US",
+      "signal": "看多",
+      "return_pct": 3.026,
+      "pred_price": 245.24,
+      "today_price": 252.66,
+      "weighted_score": 63.5,
+      "confidence": 0.77
+    },
+    {
+      "ticker": "ORCL",
+      "name": "甲骨文",
+      "category": "US",
+      "signal": "看空",
+      "return_pct": -2.943,
+      "pred_price": 110.44,
+      "today_price": 107.19,
+      "weighted_score": 35.9,
+      "confidence": 0.88
+    },
+    {
       "ticker": "MA0",
       "name": "甲醇",
       "category": "期货",
@@ -242,97 +291,52 @@
       "confidence": 0.71
     },
     {
-      "ticker": "AG0",
-      "name": "白银",
+      "ticker": "SN0",
+      "name": "沪锡",
       "category": "期货",
       "signal": "看空",
-      "return_pct": -2.551,
-      "pred_price": 10546.0,
-      "today_price": 10277.0,
-      "weighted_score": 37.5,
-      "confidence": 0.87
-    },
-    {
-      "ticker": "300054",
-      "name": "鼎龙股份",
-      "category": "个股",
-      "signal": "看多",
-      "return_pct": 2.433,
-      "pred_price": 64.93,
-      "today_price": 66.51,
-      "weighted_score": 61.7,
-      "confidence": 0.66
-    },
-    {
-      "ticker": "L0",
-      "name": "塑料",
-      "category": "期货",
-      "signal": "看多",
-      "return_pct": 2.239,
-      "pred_price": 8576.0,
-      "today_price": 8768.0,
-      "weighted_score": 65.1,
-      "confidence": 0.71
-    },
-    {
-      "ticker": "688256",
-      "name": "寒武纪",
-      "category": "个股",
-      "signal": "看多",
-      "return_pct": 2.136,
-      "pred_price": 1067.2,
-      "today_price": 1090.0,
-      "weighted_score": 61.7,
-      "confidence": 0.66
-    },
-    {
-      "ticker": "V0",
-      "name": "PVC",
-      "category": "期货",
-      "signal": "看多",
-      "return_pct": 1.92,
-      "pred_price": 5052.0,
-      "today_price": 5149.0,
-      "weighted_score": 70.5,
+      "return_pct": -2.681,
+      "pred_price": 313360.0,
+      "today_price": 304960.0,
+      "weighted_score": 38.3,
       "confidence": 0.86
     },
     {
-      "ticker": "JD0",
-      "name": "鸡蛋",
-      "category": "期货",
-      "signal": "看空",
-      "return_pct": -1.876,
-      "pred_price": 3199.0,
-      "today_price": 3139.0,
-      "weighted_score": 41.4,
-      "confidence": 0.75
+      "ticker": "TSLA",
+      "name": "特斯拉",
+      "category": "US",
+      "signal": "看多",
+      "return_pct": 2.625,
+      "pred_price": 413.73,
+      "today_price": 424.59,
+      "weighted_score": 64.3,
+      "confidence": 0.72
     }
   ],
   "suggestions": [
-    "整体胜率不足 50%，当前处于学习期，应继续积累真实标签并扩展数据仓库，由 parameter_optimizer 自动学习权重/阈值映射",
     "建议增加日内 TickFlow 数据作为校验，减少滞后技术面影响",
     "建议继续扩展宏观/资金面 Agent 数据维度，让优化器自动判断各周期下的权重"
   ],
   "divergence_analysis": {
     "fundamental_technical_divergence": {
-      "correct_avg": -6.46,
-      "wrong_avg": -2.84,
+      "correct_avg": -4.58,
+      "wrong_avg": -3.07,
       "by_wrong_signal": {
         "看多": {
-          "avg": -17.11,
-          "n": 9
+          "avg": -14.46,
+          "n": 13
         },
         "看空": {
-          "avg": 2.92,
-          "n": 26
+          "avg": 0.36,
+          "n": 40
         },
         "中性": {
-          "avg": -2.9,
-          "n": 52
+          "avg": -2.82,
+          "n": 55
         },
         "观望": {
-          "avg": -4.6,
-          "n": 10
+          "avg": -3.32,
+          "n": 14
         }
       }
     }

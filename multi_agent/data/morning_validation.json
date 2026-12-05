@@ -1,13 +1,18 @@
 {
   "pred_date": "2026-12-01",
-  "validate_date": "2026-12-02",
+  "validate_date": "2026-12-05",
   "direction_threshold": 1.5,
   "overall": {
-    "total": 191,
-    "correct": 94,
-    "accuracy": 49.21
+    "total": 246,
+    "correct": 124,
+    "accuracy": 50.41
   },
   "by_category": {
+    "US": {
+      "total": 55,
+      "correct": 28,
+      "accuracy": 50.91
+    },
     "ETF": {
       "total": 23,
       "correct": 11,
@@ -20,30 +25,30 @@
     },
     "期货": {
       "total": 49,
-      "correct": 21,
-      "accuracy": 42.86
+      "correct": 23,
+      "accuracy": 46.94
     }
   },
   "by_signal": {
     "中性": {
-      "total": 98,
-      "correct": 46,
-      "accuracy": 46.94
+      "total": 109,
+      "correct": 54,
+      "accuracy": 49.54
     },
     "看多": {
-      "total": 30,
-      "correct": 21,
-      "accuracy": 70.0
+      "total": 39,
+      "correct": 26,
+      "accuracy": 66.67
     },
     "看空": {
-      "total": 40,
-      "correct": 14,
-      "accuracy": 35.0
+      "total": 65,
+      "correct": 25,
+      "accuracy": 38.46
     },
     "观望": {
-      "total": 23,
-      "correct": 13,
-      "accuracy": 56.52
+      "total": 33,
+      "correct": 19,
+      "accuracy": 57.58
     }
   },
   "items": [
@@ -53,10 +58,10 @@
       "category": "US",
       "signal": "中性",
       "pred_price": 449.22,
-      "today_price": null,
-      "return_pct": null,
-      "direction_correct": null,
-      "note": "no_data"
+      "today_price": 455.42,
+      "return_pct": 1.38,
+      "direction_correct": true,
+      "note": "ok"
     },
     {
       "ticker": "QQQ",
@@ -64,10 +69,10 @@
       "category": "US",
       "signal": "中性",
       "pred_price": 658.15,
-      "today_price": null,
-      "return_pct": null,
-      "direction_correct": null,
-      "note": "no_data"
+      "today_price": 666.26,
+      "return_pct": 1.232,
+      "direction_correct": true,
+      "note": "ok"
     },
     {
       "ticker": "SOXX",
@@ -75,10 +80,10 @@
       "category": "US",
       "signal": "中性",
       "pred_price": 137.91,
-      "today_price": null,
-      "return_pct": null,
-      "direction_correct": null,
-      "note": "no_data"
+      "today_price": 141.16,
+      "return_pct": 2.357,
+      "direction_correct": false,
+      "note": "ok"
     },
     {
       "ticker": "NVDA",
@@ -86,10 +91,10 @@
       "category": "US",
       "signal": "中性",
       "pred_price": 152.55,
-      "today_price": null,
-      "return_pct": null,
-      "direction_correct": null,
-      "note": "no_data"
+      "today_price": 151.72,
+      "return_pct": -0.544,
+      "direction_correct": true,
+      "note": "ok"
     },
     {
       "ticker": "NFLX",
@@ -97,10 +102,10 @@
       "category": "US",
       "signal": "中性",
       "pred_price": 61.58,
-      "today_price": null,
-      "return_pct": null,
-      "direction_correct": null,
-      "note": "no_data"
+      "today_price": 60.2,
+      "return_pct": -2.241,
+      "direction_correct": false,
+      "note": "ok"
     },
     {
       "ticker": "PFE",
@@ -108,10 +113,10 @@
       "category": "US",
       "signal": "中性",
       "pred_price": 28.59,
-      "today_price": null,
-      "return_pct": null,
-      "direction_correct": null,
-      "note": "no_data"
+      "today_price": 28.61,
+      "return_pct": 0.07,
+      "direction_correct": true,
+      "note": "ok"
     },
     {
       "ticker": "JNJ",
@@ -119,10 +124,10 @@
       "category": "US",
       "signal": "中性",
       "pred_price": 270.96,
-      "today_price": null,
-      "return_pct": null,
-      "direction_correct": null,
-      "note": "no_data"
+      "today_price": 267.53,
+      "return_pct": -1.266,
+      "direction_correct": true,
+      "note": "ok"
     },
     {
       "ticker": "ABBV",
@@ -130,10 +135,10 @@
       "category": "US",
       "signal": "中性",
       "pred_price": 291.1,
-      "today_price": null,
-      "return_pct": null,
-      "direction_correct": null,
-      "note": "no_data"
+      "today_price": 286.2,
+      "return_pct": -1.683,
+      "direction_correct": false,
+      "note": "ok"
     },
     {
       "ticker": "KO",
@@ -141,10 +146,10 @@
       "category": "US",
       "signal": "中性",
       "pred_price": 95.94,
-      "today_price": null,
-      "return_pct": null,
-      "direction_correct": null,
-      "note": "no_data"
+      "today_price": 94.58,
+      "return_pct": -1.418,
+      "direction_correct": true,
+      "note": "ok"
     },
     {
       "ticker": "PEP",
@@ -152,10 +157,10 @@
       "category": "US",
       "signal": "中性",
       "pred_price": 142.19,
-      "today_price": null,
-      "return_pct": null,
-      "direction_correct": null,
-      "note": "no_data"
+      "today_price": 141.37,
+      "return_pct": -0.577,
+      "direction_correct": true,
+      "note": "ok"
     },
     {
       "ticker": "AMT",
@@ -163,10 +168,10 @@
       "category": "US",
       "signal": "中性",
       "pred_price": 184.57,
-      "today_price": null,
-      "return_pct": null,
-      "direction_correct": null,
-      "note": "no_data"
+      "today_price": 182.89,
+      "return_pct": -0.91,
+      "direction_correct": true,
+      "note": "ok"
     },
     {
       "ticker": "159819",
@@ -1021,8 +1026,8 @@
       "category": "期货",
       "signal": "中性",
       "pred_price": 980.0,
-      "today_price": 1009.0,
-      "return_pct": 2.959,
+      "today_price": 998.0,
+      "return_pct": 1.837,
       "direction_correct": false,
       "note": "ok"
     },
@@ -1032,9 +1037,9 @@
       "category": "期货",
       "signal": "中性",
       "pred_price": 16225.0,
-      "today_price": 16665.0,
-      "return_pct": 2.712,
-      "direction_correct": false,
+      "today_price": 16370.0,
+      "return_pct": 0.894,
+      "direction_correct": true,
       "note": "ok"
     },
     {
@@ -1043,9 +1048,9 @@
       "category": "期货",
       "signal": "中性",
       "pred_price": 4704.0,
-      "today_price": 4772.0,
-      "return_pct": 1.446,
-      "direction_correct": true,
+      "today_price": 4620.0,
+      "return_pct": -1.786,
+      "direction_correct": false,
       "note": "ok"
     },
     {
@@ -1054,8 +1059,8 @@
       "category": "期货",
       "signal": "中性",
       "pred_price": 6139.0,
-      "today_price": 5370.0,
-      "return_pct": -12.526,
+      "today_price": 5165.0,
+      "return_pct": -15.866,
       "direction_correct": false,
       "note": "ok"
     },
@@ -1065,8 +1070,8 @@
       "category": "期货",
       "signal": "中性",
       "pred_price": 2636.0,
-      "today_price": 2630.0,
-      "return_pct": -0.228,
+      "today_price": 2622.0,
+      "return_pct": -0.531,
       "direction_correct": true,
       "note": "ok"
     },
@@ -1076,8 +1081,8 @@
       "category": "期货",
       "signal": "中性",
       "pred_price": 13805.0,
-      "today_price": 13995.0,
-      "return_pct": 1.376,
+      "today_price": 13830.0,
+      "return_pct": 0.181,
       "direction_correct": true,
       "note": "ok"
     },
@@ -1087,8 +1092,8 @@
       "category": "期货",
       "signal": "中性",
       "pred_price": 83560.0,
-      "today_price": 85880.0,
-      "return_pct": 2.776,
+      "today_price": 85340.0,
+      "return_pct": 2.13,
       "direction_correct": false,
       "note": "ok"
     },
@@ -1252,10 +1257,10 @@
       "category": "US",
       "signal": "看多",
       "pred_price": 354.0,
-      "today_price": null,
-      "return_pct": null,
-      "direction_correct": null,
-      "note": "no_data"
+      "today_price": 350.95,
+      "return_pct": -0.862,
+      "direction_correct": false,
+      "note": "ok"
     },
     {
       "ticker": "TSLA",
@@ -1263,10 +1268,10 @@
       "category": "US",
       "signal": "看多",
       "pred_price": 413.73,
-      "today_price": null,
-      "return_pct": null,
-      "direction_correct": null,
-      "note": "no_data"
+      "today_price": 424.59,
+      "return_pct": 2.625,
+      "direction_correct": true,
+      "note": "ok"
     },
     {
       "ticker": "IBM",
@@ -1274,10 +1279,10 @@
       "category": "US",
       "signal": "看多",
       "pred_price": 245.24,
-      "today_price": null,
-      "return_pct": null,
-      "direction_correct": null,
-      "note": "no_data"
+      "today_price": 252.66,
+      "return_pct": 3.026,
+      "direction_correct": true,
+      "note": "ok"
     },
     {
       "ticker": "V",
@@ -1285,10 +1290,10 @@
       "category": "US",
       "signal": "看多",
       "pred_price": 428.75,
-      "today_price": null,
-      "return_pct": null,
-      "direction_correct": null,
-      "note": "no_data"
+      "today_price": 433.11,
+      "return_pct": 1.017,
+      "direction_correct": true,
+      "note": "ok"
     },
     {
       "ticker": "MA",
@@ -1296,10 +1301,10 @@
       "category": "US",
       "signal": "看多",
       "pred_price": 663.77,
-      "today_price": null,
-      "return_pct": null,
-      "direction_correct": null,
-      "note": "no_data"
+      "today_price": 672.19,
+      "return_pct": 1.269,
+      "direction_correct": true,
+      "note": "ok"
     },
     {
       "ticker": "HD",
@@ -1307,10 +1312,10 @@
       "category": "US",
       "signal": "看多",
       "pred_price": 355.29,
-      "today_price": null,
-      "return_pct": null,
-      "direction_correct": null,
-      "note": "no_data"
+      "today_price": 354.0,
+      "return_pct": -0.363,
+      "direction_correct": false,
+      "note": "ok"
     },
     {
       "ticker": "LIN",
@@ -1318,10 +1323,10 @@
       "category": "US",
       "signal": "看多",
       "pred_price": 530.34,
-      "today_price": null,
-      "return_pct": null,
-      "direction_correct": null,
-      "note": "no_data"
+      "today_price": 521.56,
+      "return_pct": -1.656,
+      "direction_correct": false,
+      "note": "ok"
     },
     {
       "ticker": "DIS",
@@ -1329,10 +1334,10 @@
       "category": "US",
       "signal": "看多",
       "pred_price": 128.59,
-      "today_price": null,
-      "return_pct": null,
-      "direction_correct": null,
-      "note": "no_data"
+      "today_price": 131.35,
+      "return_pct": 2.146,
+      "direction_correct": true,
+      "note": "ok"
     },
     {
       "ticker": "PDD",
@@ -1340,10 +1345,10 @@
       "category": "US",
       "signal": "看多",
       "pred_price": 88.16,
-      "today_price": null,
-      "return_pct": null,
-      "direction_correct": null,
-      "note": "no_data"
+      "today_price": 86.88,
+      "return_pct": -1.452,
+      "direction_correct": false,
+      "note": "ok"
     },
     {
       "ticker": "159530",
@@ -1560,8 +1565,8 @@
       "category": "期货",
       "signal": "看多",
       "pred_price": 8576.0,
-      "today_price": 8768.0,
-      "return_pct": 2.239,
+      "today_price": 8723.0,
+      "return_pct": 1.714,
       "direction_correct": true,
       "note": "ok"
     },
@@ -1571,8 +1576,8 @@
       "category": "期货",
       "signal": "看多",
       "pred_price": 1743.0,
-      "today_price": 1725.0,
-      "return_pct": -1.033,
+      "today_price": 1705.0,
+      "return_pct": -2.18,
       "direction_correct": false,
       "note": "ok"
     },
@@ -1681,10 +1686,10 @@
       "category": "US",
       "signal": "看空",
       "pred_price": 273.6,
-      "today_price": null,
-      "return_pct": null,
-      "direction_correct": null,
-      "note": "no_data"
+      "today_price": 276.97,
+      "return_pct": 1.232,
+      "direction_correct": false,
+      "note": "ok"
     },
     {
       "ticker": "VTI",
@@ -1692,10 +1697,10 @@
       "category": "US",
       "signal": "看空",
       "pred_price": 359.04,
-      "today_price": null,
-      "return_pct": null,
-      "direction_correct": null,
-      "note": "no_data"
+      "today_price": 362.468,
+      "return_pct": 0.955,
+      "direction_correct": false,
+      "note": "ok"
     },
     {
       "ticker": "DIA",
@@ -1703,10 +1708,10 @@
       "category": "US",
       "signal": "看空",
       "pred_price": 507.43,
-      "today_price": null,
-      "return_pct": null,
-      "direction_correct": null,
-      "note": "no_data"
+      "today_price": 512.61,
+      "return_pct": 1.021,
+      "direction_correct": false,
+      "note": "ok"
     },
     {
       "ticker": "SPY",
@@ -1714,10 +1719,10 @@
       "category": "US",
       "signal": "看空",
       "pred_price": 732.92,
-      "today_price": null,
-      "return_pct": null,
-      "direction_correct": null,
-      "note": "no_data"
+      "today_price": 738.86,
+      "return_pct": 0.81,
+      "direction_correct": false,
+      "note": "ok"
     },
     {
       "ticker": "MSFT",
@@ -1725,10 +1730,10 @@
       "category": "US",
       "signal": "看空",
       "pred_price": 487.2,
-      "today_price": null,
-      "return_pct": null,
-      "direction_correct": null,
-      "note": "no_data"
+      "today_price": 476.54,
+      "return_pct": -2.188,
+      "direction_correct": true,
+      "note": "ok"
     },
     {
       "ticker": "AMD",
@@ -1736,10 +1741,10 @@
       "category": "US",
       "signal": "看空",
       "pred_price": 427.78,
-      "today_price": null,
-      "return_pct": null,
-      "direction_correct": null,
-      "note": "no_data"
+      "today_price": 457.75,
+      "return_pct": 7.006,
+      "direction_correct": false,
+      "note": "ok"
     },
     {
       "ticker": "INTC",
@@ -1747,10 +1752,10 @@
       "category": "US",
       "signal": "看空",
       "pred_price": 59.2,
-      "today_price": null,
-      "return_pct": null,
-      "direction_correct": null,
-      "note": "no_data"
+      "today_price": 60.5,
+      "return_pct": 2.196,
+      "direction_correct": false,
+      "note": "ok"
     },
     {
       "ticker": "ADBE",
@@ -1758,10 +1763,10 @@
       "category": "US",
       "signal": "看空",
       "pred_price": 113.21,
-      "today_price": null,
-      "return_pct": null,
-      "direction_correct": null,
-      "note": "no_data"
+      "today_price": 111.399,
+      "return_pct": -1.6,
+      "direction_correct": true,
+      "note": "ok"
     },
     {
       "ticker": "ORCL",
@@ -1769,10 +1774,10 @@
       "category": "US",
       "signal": "看空",
       "pred_price": 110.44,
-      "today_price": null,
-      "return_pct": null,
-      "direction_correct": null,
-      "note": "no_data"
+      "today_price": 107.19,
+      "return_pct": -2.943,
+      "direction_correct": true,
+      "note": "ok"
     },
     {
       "ticker": "UBER",
@@ -1780,10 +1785,10 @@
       "category": "US",
       "signal": "看空",
       "pred_price": 65.84,
-      "today_price": null,
-      "return_pct": null,
-      "direction_correct": null,
-      "note": "no_data"
+      "today_price": 66.13,
+      "return_pct": 0.44,
+      "direction_correct": false,
+      "note": "ok"
     },
     {
       "ticker": "CRM",
@@ -1791,10 +1796,10 @@
       "category": "US",
       "signal": "看空",
       "pred_price": 193.56,
-      "today_price": null,
-      "return_pct": null,
-      "direction_correct": null,
-      "note": "no_data"
+      "today_price": 192.37,
+      "return_pct": -0.615,
+      "direction_correct": true,
+      "note": "ok"
     },
     {
       "ticker": "WFC",
@@ -1802,10 +1807,10 @@
       "category": "US",
       "signal": "看空",
       "pred_price": 81.39,
-      "today_price": null,
-      "return_pct": null,
-      "direction_correct": null,
-      "note": "no_data"
+      "today_price": 81.86,
+      "return_pct": 0.577,
+      "direction_correct": false,
+      "note": "ok"
     },
     {
       "ticker": "GS",
@@ -1813,10 +1818,10 @@
       "category": "US",
       "signal": "看空",
       "pred_price": 830.53,
-      "today_price": null,
-      "return_pct": null,
-      "direction_correct": null,
-      "note": "no_data"
+      "today_price": 846.95,
+      "return_pct": 1.977,
+      "direction_correct": false,
+      "note": "ok"
     },
     {
       "ticker": "JPM",
@@ -1824,10 +1829,10 @@
       "category": "US",
       "signal": "看空",
       "pred_price": 322.31,
-      "today_price": null,
-      "return_pct": null,
-      "direction_correct": null,
-      "note": "no_data"
+      "today_price": 325.1,
+      "return_pct": 0.866,
+      "direction_correct": false,
+      "note": "ok"
     },
     {
       "ticker": "UNH",
@@ -1835,10 +1840,10 @@
       "category": "US",
       "signal": "看空",
       "pred_price": 355.13,
-      "today_price": null,
-      "return_pct": null,
-      "direction_correct": null,
-      "note": "no_data"
+      "today_price": 359.25,
+      "return_pct": 1.16,
+      "direction_correct": false,
+      "note": "ok"
     },
     {
       "ticker": "MRK",
@@ -1846,10 +1851,10 @@
       "category": "US",
       "signal": "看空",
       "pred_price": 142.16,
-      "today_price": null,
-      "return_pct": null,
-      "direction_correct": null,
-      "note": "no_data"
+      "today_price": 142.72,
+      "return_pct": 0.394,
+      "direction_correct": false,
+      "note": "ok"
     },
     {
       "ticker": "NKE",
@@ -1857,10 +1862,10 @@
       "category": "US",
       "signal": "看空",
       "pred_price": 36.27,
-      "today_price": null,
-      "return_pct": null,
-      "direction_correct": null,
-      "note": "no_data"
+      "today_price": 35.46,
+      "return_pct": -2.233,
+      "direction_correct": true,
+      "note": "ok"
     },
     {
       "ticker": "XOM",
@@ -1868,10 +1873,10 @@
       "category": "US",
       "signal": "看空",
       "pred_price": 161.5,
-      "today_price": null,
-      "return_pct": null,
-      "direction_correct": null,
-      "note": "no_data"
+      "today_price": 163.06,
+      "return_pct": 0.966,
+      "direction_correct": false,
+      "note": "ok"
     },
     {
       "ticker": "CVX",
@@ -1879,10 +1884,10 @@
       "category": "US",
       "signal": "看空",
       "pred_price": 211.99,
-      "today_price": null,
-      "return_pct": null,
-      "direction_correct": null,
-      "note": "no_data"
+      "today_price": 215.67,
+      "return_pct": 1.736,
+      "direction_correct": false,
+      "note": "ok"
     },
     {
       "ticker": "CAT",
@@ -1890,10 +1895,10 @@
       "category": "US",
       "signal": "看空",
       "pred_price": 572.28,
-      "today_price": null,
-      "return_pct": null,
-      "direction_correct": null,
-      "note": "no_data"
+      "today_price": 586.16,
+      "return_pct": 2.425,
+      "direction_correct": false,
+      "note": "ok"
     },
     {
       "ticker": "JD",
@@ -1901,10 +1906,10 @@
       "category": "US",
       "signal": "看空",
       "pred_price": 26.6,
-      "today_price": null,
-      "return_pct": null,
-      "direction_correct": null,
-      "note": "no_data"
+      "today_price": 25.57,
+      "return_pct": -3.872,
+      "direction_correct": true,
+      "note": "ok"
     },
     {
       "ticker": "BABA",
@@ -1912,10 +1917,10 @@
       "category": "US",
       "signal": "看空",
       "pred_price": 88.03,
-      "today_price": null,
-      "return_pct": null,
-      "direction_correct": null,
-      "note": "no_data"
+      "today_price": 88.24,
+      "return_pct": 0.239,
+      "direction_correct": false,
+      "note": "ok"
     },
     {
       "ticker": "NTES",
@@ -1923,10 +1928,10 @@
       "category": "US",
       "signal": "看空",
       "pred_price": 105.61,
-      "today_price": null,
-      "return_pct": null,
-      "direction_correct": null,
-      "note": "no_data"
+      "today_price": 105.03,
+      "return_pct": -0.549,
+      "direction_correct": true,
+      "note": "ok"
     },
     {
       "ticker": "TCEHY",
@@ -1934,10 +1939,10 @@
       "category": "US",
       "signal": "看空",
       "pred_price": 44.9,
-      "today_price": null,
-      "return_pct": null,
-      "direction_correct": null,
-      "note": "no_data"
+      "today_price": 43.93,
+      "return_pct": -2.16,
+      "direction_correct": true,
+      "note": "ok"
     },
     {
       "ticker": "BIDU",
@@ -1945,10 +1950,10 @@
       "category": "US",
       "signal": "看空",
       "pred_price": 64.54,
-      "today_price": null,
-      "return_pct": null,
-      "direction_correct": null,
-      "note": "no_data"
+      "today_price": 66.06,
+      "return_pct": 2.355,
+      "direction_correct": false,
+      "note": "ok"
     },
     {
       "ticker": "512170",
@@ -2165,8 +2170,8 @@
       "category": "期货",
       "signal": "看空",
       "pred_price": 888.0,
-      "today_price": 876.0,
-      "return_pct": -1.351,
+      "today_price": 872.0,
+      "return_pct": -1.802,
       "direction_correct": true,
       "note": "ok"
     },
@@ -2176,8 +2181,8 @@
       "category": "期货",
       "signal": "看空",
       "pred_price": 8453.0,
-      "today_price": 8747.0,
-      "return_pct": 3.478,
+      "today_price": 8522.0,
+      "return_pct": 0.816,
       "direction_correct": false,
       "note": "ok"
     },
@@ -2187,8 +2192,8 @@
       "category": "期货",
       "signal": "看空",
       "pred_price": 4600.0,
-      "today_price": 4890.0,
-      "return_pct": 6.304,
+      "today_price": 4696.0,
+      "return_pct": 2.087,
       "direction_correct": false,
       "note": "ok"
     },
@@ -2198,9 +2203,9 @@
       "category": "期货",
       "signal": "看空",
       "pred_price": 5293.0,
-      "today_price": 5292.0,
-      "return_pct": -0.019,
-      "direction_correct": true,
+      "today_price": 5305.0,
+      "return_pct": 0.227,
+      "direction_correct": false,
       "note": "ok"
     },
     {
@@ -2209,8 +2214,8 @@
       "category": "期货",
       "signal": "看空",
       "pred_price": 5559.0,
-      "today_price": 5878.0,
-      "return_pct": 5.738,
+      "today_price": 5758.0,
+      "return_pct": 3.58,
       "direction_correct": false,
       "note": "ok"
     },
@@ -2220,8 +2225,8 @@
       "category": "期货",
       "signal": "看空",
       "pred_price": 9049.0,
-      "today_price": 9311.0,
-      "return_pct": 2.895,
+      "today_price": 9208.0,
+      "return_pct": 1.757,
       "direction_correct": false,
       "note": "ok"
     },
@@ -2231,9 +2236,9 @@
       "category": "期货",
       "signal": "看空",
       "pred_price": 7892.0,
-      "today_price": 7964.0,
-      "return_pct": 0.912,
-      "direction_correct": false,
+      "today_price": 7862.0,
+      "return_pct": -0.38,
+      "direction_correct": true,
       "note": "ok"
     },
     {
@@ -2242,8 +2247,8 @@
       "category": "期货",
       "signal": "看空",
       "pred_price": 19085.0,
-      "today_price": 19555.0,
-      "return_pct": 2.463,
+      "today_price": 19220.0,
+      "return_pct": 0.707,
       "direction_correct": false,
       "note": "ok"
     },
@@ -2253,8 +2258,8 @@
       "category": "期货",
       "signal": "看空",
       "pred_price": 9550.0,
-      "today_price": 9465.0,
-      "return_pct": -0.89,
+      "today_price": 9220.0,
+      "return_pct": -3.455,
       "direction_correct": true,
       "note": "ok"
     },
@@ -2264,8 +2269,8 @@
       "category": "期货",
       "signal": "看空",
       "pred_price": 3199.0,
-      "today_price": 3139.0,
-      "return_pct": -1.876,
+      "today_price": 3138.0,
+      "return_pct": -1.907,
       "direction_correct": true,
       "note": "ok"
     },
@@ -2275,8 +2280,8 @@
       "category": "期货",
       "signal": "看空",
       "pred_price": 15470.0,
-      "today_price": 15435.0,
-      "return_pct": -0.226,
+      "today_price": 15340.0,
+      "return_pct": -0.84,
       "direction_correct": true,
       "note": "ok"
     },
@@ -2286,9 +2291,9 @@
       "category": "期货",
       "signal": "看空",
       "pred_price": 118920.0,
-      "today_price": 121500.0,
-      "return_pct": 2.17,
-      "direction_correct": false,
+      "today_price": 117380.0,
+      "return_pct": -1.295,
+      "direction_correct": true,
       "note": "ok"
     },
     {
@@ -2297,9 +2302,9 @@
       "category": "期货",
       "signal": "看空",
       "pred_price": 313360.0,
-      "today_price": 324010.0,
-      "return_pct": 3.399,
-      "direction_correct": false,
+      "today_price": 304960.0,
+      "return_pct": -2.681,
+      "direction_correct": true,
       "note": "ok"
     },
     {
@@ -2308,9 +2313,9 @@
       "category": "期货",
       "signal": "看空",
       "pred_price": 82750.0,
-      "today_price": 83570.0,
-      "return_pct": 0.991,
-      "direction_correct": false,
+      "today_price": 81720.0,
+      "return_pct": -1.245,
+      "direction_correct": true,
       "note": "ok"
     },
     {
@@ -2319,8 +2324,8 @@
       "category": "期货",
       "signal": "看空",
       "pred_price": 8480.0,
-      "today_price": 8535.0,
-      "return_pct": 0.649,
+      "today_price": 8480.0,
+      "return_pct": 0.0,
       "direction_correct": false,
       "note": "ok"
     },
@@ -2396,10 +2401,10 @@
       "category": "US",
       "signal": "观望",
       "pred_price": 633.47,
-      "today_price": null,
-      "return_pct": null,
-      "direction_correct": null,
-      "note": "no_data"
+      "today_price": 646.3,
+      "return_pct": 2.025,
+      "direction_correct": false,
+      "note": "ok"
     },
     {
       "ticker": "AMZN",
@@ -2407,10 +2412,10 @@
       "category": "US",
       "signal": "观望",
       "pred_price": 258.74,
-      "today_price": null,
-      "return_pct": null,
-      "direction_correct": null,
-      "note": "no_data"
+      "today_price": 262.47,
+      "return_pct": 1.442,
+      "direction_correct": true,
+      "note": "ok"
     },
     {
       "ticker": "GOOGL",
@@ -2418,10 +2423,10 @@
       "category": "US",
       "signal": "观望",
       "pred_price": 295.16,
-      "today_price": null,
-      "return_pct": null,
-      "direction_correct": null,
-      "note": "no_data"
+      "today_price": 291.63,
+      "return_pct": -1.196,
+      "direction_correct": true,
+      "note": "ok"
     },
     {
       "ticker": "BAC",
@@ -2429,10 +2434,10 @@
       "category": "US",
       "signal": "观望",
       "pred_price": 48.64,
-      "today_price": null,
-      "return_pct": null,
-      "direction_correct": null,
-      "note": "no_data"
+      "today_price": 48.18,
+      "return_pct": -0.946,
+      "direction_correct": true,
+      "note": "ok"
     },
     {
       "ticker": "LLY",
@@ -2440,10 +2445,10 @@
       "category": "US",
       "signal": "观望",
       "pred_price": 1394.32,
-      "today_price": null,
-      "return_pct": null,
-      "direction_correct": null,
-      "note": "no_data"
+      "today_price": 1410.55,
+      "return_pct": 1.164,
+      "direction_correct": true,
+      "note": "ok"
     },
     {
       "ticker": "COST",
@@ -2451,10 +2456,10 @@
       "category": "US",
       "signal": "观望",
       "pred_price": 1079.73,
-      "today_price": null,
-      "return_pct": null,
-      "direction_correct": null,
-      "note": "no_data"
+      "today_price": 1090.29,
+      "return_pct": 0.978,
+      "direction_correct": true,
+      "note": "ok"
     },
     {
       "ticker": "WMT",
@@ -2462,10 +2467,10 @@
       "category": "US",
       "signal": "观望",
       "pred_price": 130.03,
-      "today_price": null,
-      "return_pct": null,
-      "direction_correct": null,
-      "note": "no_data"
+      "today_price": 126.64,
+      "return_pct": -2.607,
+      "direction_correct": false,
+      "note": "ok"
     },
     {
       "ticker": "MCD",
@@ -2473,10 +2478,10 @@
       "category": "US",
       "signal": "观望",
       "pred_price": 278.42,
-      "today_price": null,
-      "return_pct": null,
-      "direction_correct": null,
-      "note": "no_data"
+      "today_price": 278.6,
+      "return_pct": 0.065,
+      "direction_correct": true,
+      "note": "ok"
     },
     {
       "ticker": "GE",
@@ -2484,10 +2489,10 @@
       "category": "US",
       "signal": "观望",
       "pred_price": 331.7,
-      "today_price": null,
-      "return_pct": null,
-      "direction_correct": null,
-      "note": "no_data"
+      "today_price": 338.16,
+      "return_pct": 1.948,
+      "direction_correct": false,
+      "note": "ok"
     },
     {
       "ticker": "BA",
@@ -2495,10 +2500,10 @@
       "category": "US",
       "signal": "观望",
       "pred_price": 171.02,
-      "today_price": null,
-      "return_pct": null,
-      "direction_correct": null,
-      "note": "no_data"
+      "today_price": 172.9,
+      "return_pct": 1.099,
+      "direction_correct": true,
+      "note": "ok"
     },
     {
       "ticker": "512800",
@@ -2704,9 +2709,9 @@
       "category": "期货",
       "signal": "观望",
       "pred_price": 4049.0,
-      "today_price": 4093.0,
-      "return_pct": 1.087,
-      "direction_correct": true,
+      "today_price": 3900.0,
+      "return_pct": -3.68,
+      "direction_correct": false,
       "note": "ok"
     },
     {
@@ -2715,8 +2720,8 @@
       "category": "期货",
       "signal": "观望",
       "pred_price": 4400.0,
-      "today_price": 4511.0,
-      "return_pct": 2.523,
+      "today_price": 4322.0,
+      "return_pct": -1.773,
       "direction_correct": false,
       "note": "ok"
     },
@@ -2726,8 +2731,8 @@
       "category": "期货",
       "signal": "观望",
       "pred_price": 5995.0,
-      "today_price": 5735.0,
-      "return_pct": -4.337,
+      "today_price": 5640.0,
+      "return_pct": -5.922,
       "direction_correct": false,
       "note": "ok"
     },
@@ -2737,8 +2742,8 @@
       "category": "期货",
       "signal": "观望",
       "pred_price": 20990.0,
-      "today_price": 21190.0,
-      "return_pct": 0.953,
+      "today_price": 21135.0,
+      "return_pct": 0.691,
       "direction_correct": true,
       "note": "ok"
     },
@@ -2748,8 +2753,8 @@
       "category": "个股",
       "signal": "观望",
       "pred_price": 6.36,
-      "today_price": 6.23,
-      "return_pct": -2.044,
+      "today_price": 5980.325,
+      "return_pct": 93930.267,
       "direction_correct": false,
       "note": "ok"
     }

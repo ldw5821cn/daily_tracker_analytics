@@ -64,25 +64,25 @@ tr:hover { background: #334155; }
 
     <div class="header">
         <h1>🧠 复盘 </h1>
-        <div class="sub">2026-12-01 预测验证后反思 · 生成于 2026-12-02T17:17:05</div>
+        <div class="sub">2026-12-01 预测验证后反思 · 生成于 2026-12-05T08:56:05</div>
     </div>
 
     <div class="header">
         <h1>🧠 每日预测反思 </h1>
-        <div class="sub">2026-12-01 预测 · 验证准确率 49.21% (94/191) · 错误 97 个</div>
+        <div class="sub">2026-12-01 预测 · 验证准确率 50.41% (124/246) · 错误 122 个</div>
     </div>
 
     <div class="stats-grid">
         <div class="stat-card">
-            <div class="num" style="color:#22c55e">49.21%</div>
+            <div class="num" style="color:#ef4444">50.41%</div>
             <div class="label">总体准确率</div>
         </div>
         <div class="stat-card">
-            <div class="num">94</div>
+            <div class="num">124</div>
             <div class="label">正确</div>
         </div>
         <div class="stat-card">
-            <div class="num">97</div>
+            <div class="num">122</div>
             <div class="label">错误</div>
         </div>
     </div>
@@ -92,10 +92,10 @@ tr:hover { background: #334155; }
     <table>
         <thead><tr><th>信号</th><th>总数</th><th>错误</th><th>错误率</th></tr></thead>
         <tbody>
-        <tr><td>中性</td><td>98</td><td>52</td><td>53.06%</td></tr>
-        <tr><td>看多</td><td>30</td><td>9</td><td>30.0%</td></tr>
-        <tr><td>看空</td><td>40</td><td>26</td><td>65.0%</td></tr>
-        <tr><td>观望</td><td>23</td><td>10</td><td>43.48%</td></tr></tbody>
+        <tr><td>中性</td><td>109</td><td>55</td><td>50.46%</td></tr>
+        <tr><td>看多</td><td>39</td><td>13</td><td>33.33%</td></tr>
+        <tr><td>看空</td><td>65</td><td>40</td><td>61.54%</td></tr>
+        <tr><td>观望</td><td>33</td><td>14</td><td>42.42%</td></tr></tbody>
     </table>
     </div>
 
@@ -104,9 +104,10 @@ tr:hover { background: #334155; }
     <table>
         <thead><tr><th>类别</th><th>总数</th><th>错误</th><th>错误率</th></tr></thead>
         <tbody>
+        <tr><td>US</td><td>55</td><td>27</td><td>49.09%</td></tr>
         <tr><td>ETF</td><td>23</td><td>12</td><td>52.17%</td></tr>
         <tr><td>个股</td><td>119</td><td>57</td><td>47.9%</td></tr>
-        <tr><td>期货</td><td>49</td><td>28</td><td>57.14%</td></tr></tbody>
+        <tr><td>期货</td><td>49</td><td>26</td><td>53.06%</td></tr></tbody>
     </table>
     </div>
 
@@ -115,8 +116,8 @@ tr:hover { background: #334155; }
     <table>
         <thead><tr><th>特征</th><th>正确样本平均</th><th>错误样本平均</th></tr></thead>
         <tbody>
-        <tr><td>weighted_score</td><td>50.58</td><td>46.13</td></tr>
-        <tr><td>confidence</td><td>0.65</td><td>0.67</td></tr></tbody>
+        <tr><td>weighted_score</td><td>50.32</td><td>46.43</td></tr>
+        <tr><td>confidence</td><td>0.67</td><td>0.68</td></tr></tbody>
     </table>
     </div>
 
@@ -125,10 +126,10 @@ tr:hover { background: #334155; }
     <table>
         <thead><tr><th>分项</th><th>正确样本平均</th><th>错误样本平均</th></tr></thead>
         <tbody>
-        <tr><td>技术面</td><td>56.46</td><td>52.84</td></tr>
-        <tr><td>新闻情绪</td><td>50.0</td><td>50.0</td></tr>
-        <tr><td>基本面</td><td>50.0</td><td>50.0</td></tr>
-        <tr><td>多空辩论净得分</td><td>-0.55</td><td>-0.86</td></tr></tbody>
+        <tr><td>技术面</td><td>55.85</td><td>52.72</td></tr>
+        <tr><td>新闻情绪</td><td>51.05</td><td>51.07</td></tr>
+        <tr><td>基本面</td><td>51.27</td><td>49.65</td></tr>
+        <tr><td>多空辩论净得分</td><td>-0.69</td><td>-0.9</td></tr></tbody>
     </table>
     </div>
 
@@ -137,11 +138,11 @@ tr:hover { background: #334155; }
     <table>
         <thead><tr><th>背离指标</th><th>正确样本平均</th><th>错误样本平均</th></tr></thead>
         <tbody>
-        <tr><td>fundamental_technical_divergence</td><td>-6.46</td><td>-2.84</td></tr>
-        <tr><td style='padding-left:24px;color:#94a3b8'>└ 看多错误样本</td><td>-17.11</td><td>n=9</td></tr>
-        <tr><td style='padding-left:24px;color:#94a3b8'>└ 看空错误样本</td><td>2.92</td><td>n=26</td></tr>
-        <tr><td style='padding-left:24px;color:#94a3b8'>└ 中性错误样本</td><td>-2.9</td><td>n=52</td></tr>
-        <tr><td style='padding-left:24px;color:#94a3b8'>└ 观望错误样本</td><td>-4.6</td><td>n=10</td></tr></tbody>
+        <tr><td>fundamental_technical_divergence</td><td>-4.58</td><td>-3.07</td></tr>
+        <tr><td style='padding-left:24px;color:#94a3b8'>└ 看多错误样本</td><td>-14.46</td><td>n=13</td></tr>
+        <tr><td style='padding-left:24px;color:#94a3b8'>└ 看空错误样本</td><td>0.36</td><td>n=40</td></tr>
+        <tr><td style='padding-left:24px;color:#94a3b8'>└ 中性错误样本</td><td>-2.82</td><td>n=55</td></tr>
+        <tr><td style='padding-left:24px;color:#94a3b8'>└ 观望错误样本</td><td>-3.32</td><td>n=14</td></tr></tbody>
     </table>
     </div>
 
@@ -154,7 +155,7 @@ tr:hover { background: #334155; }
     </div>
 
     <div class="section-title">🤖 LLM 深度反思</div>
-    <div class="note">data_factor_agent 未返回观点。</div>
+    <div class="note"><strong>量化预测复盘报告（数据/因子视角）｜2026-12-01<br><br>## 1. 一句话总结<br><br></strong></div>
 
     <div class="footer">
         数据由 Hermes Agent + 多Agent LLM 预测系统自动生成 · 研究辅助非投资建议 ·
