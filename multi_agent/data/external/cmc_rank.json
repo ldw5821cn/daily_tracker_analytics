@@ -1,12 +1,27 @@
 {
   "source": "alternative.me Fear and Greed Index",
-  "fetched_at": "2026-12-02T01:00:03.355208+00:00",
+  "fetched_at": "2026-12-05T08:23:38.454319+00:00",
   "data": [
+    {
+      "value": "9",
+      "value_classification": "Extreme Fear",
+      "timestamp": "1796428800",
+      "time_until_update": "56182"
+    },
+    {
+      "value": "6",
+      "value_classification": "Extreme Fear",
+      "timestamp": "1796342400"
+    },
+    {
+      "value": "13",
+      "value_classification": "Extreme Fear",
+      "timestamp": "1796256000"
+    },
     {
       "value": "12",
       "value_classification": "Extreme Fear",
-      "timestamp": "1796169600",
-      "time_until_update": "82797"
+      "timestamp": "1796169600"
     },
     {
       "value": "12",
@@ -437,21 +452,6 @@
       "value": "71",
       "value_classification": "Greed",
       "timestamp": "1788739200"
-    },
-    {
-      "value": "73",
-      "value_classification": "Greed",
-      "timestamp": "1788652800"
-    },
-    {
-      "value": "73",
-      "value_classification": "Greed",
-      "timestamp": "1788566400"
-    },
-    {
-      "value": "74",
-      "value_classification": "Greed",
-      "timestamp": "1788480000"
     }
   ]
 }
