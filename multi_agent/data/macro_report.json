@@ -1,100 +1,97 @@
 {
   "analyst": "宏观市场分析师",
-  "macro_score": 52.4,
+  "macro_score": 50.6,
   "macro_signal": "neutral",
   "risk_on_off": {
-    "state": "neutral",
-    "label": "中性（风险/避险平衡）",
-    "score": 1,
+    "state": "risk_on",
+    "label": "Risk-on（偏好风险资产）",
+    "score": 2,
     "reasons": [
       "中国LPR宽松(3.5%)",
-      "Shibor低位(1.4%)",
-      "PMI收缩(49.4)"
+      "Shibor低位(1.4%)"
     ]
   },
   "index_scores": [
     {
       "ticker": "000001.SH",
       "name": "上证指数",
-      "score": 66,
-      "trend": "bullish",
-      "close": 3653.22,
-      "ma20": 3609.09,
+      "score": 59,
+      "trend": "neutral",
+      "close": 3618.69,
+      "ma20": 3605.35,
       "ma60": NaN,
-      "return_1d": -0.58,
-      "return_5d": 2.95,
-      "return_20d": 1.25,
-      "vol_20d": 20.45
+      "return_1d": -1.24,
+      "return_5d": 0.34,
+      "return_20d": -0.84,
+      "vol_20d": 19.06
     },
     {
       "ticker": "000300.SH",
       "name": "沪深300",
-      "score": 66,
-      "trend": "bullish",
-      "close": 4082.27,
-      "ma20": 4019.01,
+      "score": 47,
+      "trend": "neutral",
+      "close": 4005.79,
+      "ma20": 4012.65,
       "ma60": NaN,
-      "return_1d": -0.78,
-      "return_5d": 2.99,
-      "return_20d": 1.83,
-      "vol_20d": 20.7
+      "return_1d": -1.33,
+      "return_5d": -1.41,
+      "return_20d": -1.2,
+      "vol_20d": 18.9
     },
     {
       "ticker": "000905.SH",
       "name": "中证500",
-      "score": 61,
+      "score": 57,
       "trend": "neutral",
-      "close": 6496.36,
-      "ma20": 6373.68,
+      "close": 6415.04,
+      "ma20": 6354.77,
       "ma60": NaN,
-      "return_1d": -1.16,
-      "return_5d": 6.28,
-      "return_20d": 2.68,
-      "vol_20d": 45.37
+      "return_1d": -2.72,
+      "return_5d": 1.61,
+      "return_20d": -2.76,
+      "vol_20d": 42.31
     },
     {
       "ticker": "399006.SZ",
       "name": "创业板指",
-      "score": 61,
+      "score": 45,
       "trend": "neutral",
-      "close": 2469.09,
-      "ma20": 2392.72,
+      "close": 2354.09,
+      "ma20": 2379.03,
       "ma60": NaN,
-      "return_1d": -2.88,
-      "return_5d": 8.34,
-      "return_20d": 3.24,
-      "vol_20d": 63.68
+      "return_1d": -4.48,
+      "return_5d": -3.68,
+      "return_20d": -4.51,
+      "vol_20d": 59.84
     },
     {
       "ticker": "399673.SZ",
       "name": "创业板50",
-      "score": 61,
+      "score": 45,
       "trend": "neutral",
-      "close": 2466.36,
-      "ma20": 2384.95,
+      "close": 2331.88,
+      "ma20": 2369.14,
       "ma60": NaN,
-      "return_1d": -3.05,
-      "return_5d": 9.07,
-      "return_20d": 2.64,
-      "vol_20d": 67.33
+      "return_1d": -4.92,
+      "return_5d": -4.92,
+      "return_20d": -4.96,
+      "vol_20d": 63.75
     }
   ],
   "market_breadth": {
     "advances": 0,
     "declines": 0,
     "score": 50,
-    "limit_up": 85,
+    "limit_up": 37,
     "limit_down": 0
   },
   "us_macro": {
-    "fed_rate": 4.5,
+    "fed_rate": null,
     "cpi_yoy": 3.7,
-    "unemployment": 4.2,
-    "initial_jobless": 23.7,
-    "fed_rate_date": "2025-07-31",
+    "unemployment": null,
+    "initial_jobless": null,
     "cpi_date": "2026-10-14",
-    "unemployment_date": "2025-08-01",
-    "initial_jobless_date": "2025-09-04"
+    "error": "HTTPSConnectionPool(host='datacenter-api.jin10.com', port=443): Max retries exceeded with url: /reports/list_v2?category=ec&attr_id=47&_=1796457245649&max_date=2024-02-01 (Caused by ConnectTimeoutError(<HTTPSConnection(host='datacenter-api.jin10.com', port=443) at 0x75efa2db6900>, 'Connection to datacenter-api.jin10.com timed out. (connect timeout=None)'))"
   },
   "china_macro": {
     "lpr_1y": 3.0,
@@ -103,154 +100,150 @@
     "rrr_small": 6.0,
     "shibor_1w": 1.381,
     "shibor_3m": 1.4,
-    "m2_yoy": 7.1,
-    "m1_yoy": 4.4,
-    "pmi": 49.4,
-    "cpi_yoy": 0.0,
-    "ppi_yoy": -3.6,
-    "gdp_yoy": 5.2,
+    "m2_yoy": null,
+    "m1_yoy": null,
+    "pmi": null,
+    "cpi_yoy": null,
+    "ppi_yoy": null,
+    "gdp_yoy": null,
     "lpr_date": "2026-11-20",
     "rrr_date": "2025年05月15日",
     "shibor_date": "2026-11-13",
-    "m2_date": "2026年10月份",
-    "pmi_date": "2025-08-31",
-    "china_cpi_date": "2025-08-09",
-    "ppi_date": "2025-08-09",
-    "gdp_date": "2025-07-15"
+    "error": "HTTPSConnectionPool(host='datacenter-web.eastmoney.com', port=443): Max retries exceeded with url: /api/data/v1/get?columns=REPORT_DATE%2CTIME%2CBASIC_CURRENCY%2CBASIC_CURRENCY_SAME%2CBASIC_CURRENCY_SEQUENTIAL%2CCURRENCY%2CCURRENCY_SAME%2CCURRENCY_SEQUENTIAL%2CFREE_CASH%2CFREE_CASH_SAME%2CFREE_CASH_SEQUENTIAL&pageNumber=1&pageSize=2000&sortColumns=REPORT_DATE&sortTypes=-1&source=WEB&client=WEB&reportName=RPT_ECONOMY_CURRENCY_SUPPLY&p=1&pageNo=1&pageNum=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='datacenter-web.eastmoney.com', port=443) at 0x75efa2dc7c80>, 'Connection to datacenter-web.eastmoney.com timed out. (connect timeout=None)'))"
   },
-  "china_macro_bias": 48.3,
+  "china_macro_bias": 50.6,
   "macro_indicators": {
-    "date": "2026-12-02",
-    "fetched_at": "2026-12-02T15:32:58.524591",
+    "date": "2026-12-05",
+    "fetched_at": "2026-12-05T08:50:16.564491",
     "northbound": {
-      "date": "2026-12-01",
+      "date": "2026-12-04",
       "net_buy": null,
       "buy_amount": null,
       "sell_amount": null,
       "cumulative_net_buy": null,
-      "hs300": 3653.22
+      "hs300": 3618.69
     },
     "margin": {
-      "date": "2026-12-02",
-      "sh_balance": 11709.31366416,
-      "sz_balance": 10472.3,
-      "total_balance": 22181.61366416
+      "date": "2026-12-05",
+      "sh_balance": 11394.47767407,
+      "sz_balance": 10591.25,
+      "total_balance": 21985.72767407
     },
     "option_pcr": {
-      "date": "2026-12-02",
+      "date": "2026-12-05",
       "pcr_records": [
         {
           "market": "SSE",
           "underlying_code": "510050",
           "underlying_name": "上证50ETF华夏",
-          "trade_date": "2026-12-01",
-          "call_volume": 319996,
-          "put_volume": 174451,
-          "pcr_volume": 54.52,
-          "call_oi": 583249,
-          "put_oi": 452449,
-          "total_oi": 1035698
+          "trade_date": "2026-12-04",
+          "call_volume": 313994,
+          "put_volume": 295771,
+          "pcr_volume": 94.2,
+          "call_oi": 648874,
+          "put_oi": 509080,
+          "total_oi": 1157954
         },
         {
           "market": "SSE",
           "underlying_code": "510300",
           "underlying_name": "沪深300ETF华泰柏瑞",
-          "trade_date": "2026-12-01",
-          "call_volume": 480003,
-          "put_volume": 215678,
-          "pcr_volume": 44.93,
-          "call_oi": 610577,
-          "put_oi": 526830,
-          "total_oi": 1137407
+          "trade_date": "2026-12-04",
+          "call_volume": 490729,
+          "put_volume": 414918,
+          "pcr_volume": 84.55,
+          "call_oi": 699899,
+          "put_oi": 531839,
+          "total_oi": 1231738
         },
         {
           "market": "SSE",
           "underlying_code": "510500",
           "underlying_name": "中证500ETF南方",
-          "trade_date": "2026-12-01",
-          "call_volume": 775841,
-          "put_volume": 626440,
-          "pcr_volume": 80.74,
-          "call_oi": 830569,
-          "put_oi": 601746,
-          "total_oi": 1432315
+          "trade_date": "2026-12-04",
+          "call_volume": 1037034,
+          "put_volume": 1154544,
+          "pcr_volume": 111.33,
+          "call_oi": 869985,
+          "put_oi": 628369,
+          "total_oi": 1498354
         },
         {
           "market": "SSE",
           "underlying_code": "588000",
           "underlying_name": "科创50ETF华夏",
-          "trade_date": "2026-12-01",
-          "call_volume": 1748412,
-          "put_volume": 1056223,
-          "pcr_volume": 60.41,
-          "call_oi": 1522721,
-          "put_oi": 1141423,
-          "total_oi": 2664144
+          "trade_date": "2026-12-04",
+          "call_volume": 1765138,
+          "put_volume": 1483388,
+          "pcr_volume": 84.04,
+          "call_oi": 1649308,
+          "put_oi": 1203862,
+          "total_oi": 2853170
         },
         {
           "market": "SSE",
           "underlying_code": "588080",
           "underlying_name": "科创50ETF易方达",
-          "trade_date": "2026-12-01",
-          "call_volume": 201362,
-          "put_volume": 117334,
-          "pcr_volume": 58.27,
-          "call_oi": 337559,
-          "put_oi": 206847,
-          "total_oi": 544406
+          "trade_date": "2026-12-04",
+          "call_volume": 240112,
+          "put_volume": 207689,
+          "pcr_volume": 86.5,
+          "call_oi": 373104,
+          "put_oi": 228500,
+          "total_oi": 601604
         },
         {
           "market": "SZSE",
           "underlying_code": "159901",
           "underlying_name": "深证100ETF",
-          "trade_date": "2026-12-01",
-          "call_volume": 60171,
-          "put_volume": 10754,
+          "trade_date": "2026-12-04",
+          "call_volume": 55025,
+          "put_volume": 19421,
           "pcr_volume": null,
-          "call_oi": 67228,
-          "put_oi": 22714,
-          "total_oi": 89942
+          "call_oi": 67167,
+          "put_oi": 25383,
+          "total_oi": 92550
         },
         {
           "market": "SZSE",
           "underlying_code": "159915",
           "underlying_name": "创业板ETF",
-          "trade_date": "2026-12-01",
-          "call_volume": 1282456,
-          "put_volume": 778162,
+          "trade_date": "2026-12-04",
+          "call_volume": 1790007,
+          "put_volume": 1583492,
           "pcr_volume": null,
-          "call_oi": 1166195,
-          "put_oi": 704454,
-          "total_oi": 1870649
+          "call_oi": 1323783,
+          "put_oi": 709938,
+          "total_oi": 2033721
         },
         {
           "market": "SZSE",
           "underlying_code": "159919",
           "underlying_name": "沪深300ETF",
-          "trade_date": "2026-12-01",
-          "call_volume": 51812,
-          "put_volume": 20044,
+          "trade_date": "2026-12-04",
+          "call_volume": 60055,
+          "put_volume": 52747,
           "pcr_volume": null,
-          "call_oi": 129725,
-          "put_oi": 75165,
-          "total_oi": 204890
+          "call_oi": 131300,
+          "put_oi": 75567,
+          "total_oi": 206867
         },
         {
           "market": "SZSE",
           "underlying_code": "159922",
           "underlying_name": "中证500ETF",
-          "trade_date": "2026-12-01",
-          "call_volume": 146191,
-          "put_volume": 48507,
+          "trade_date": "2026-12-04",
+          "call_volume": 136206,
+          "put_volume": 149827,
           "pcr_volume": null,
-          "call_oi": 245178,
-          "put_oi": 138943,
-          "total_oi": 384121
+          "call_oi": 250390,
+          "put_oi": 138739,
+          "total_oi": 389129
         }
       ]
     }
   },
-  "capital_flow_score": 56.0,
+  "capital_flow_score": 48.7,
   "fred_liquidity": {
     "date": "2026-12-02",
     "walcl": 6732.0,
@@ -267,14 +260,14 @@
     "DXY强123.9881 修正-2"
   ],
   "yield_curve": {
-    "china_10y": 1.5626,
-    "china_2y": 1.176,
-    "us_10y_proxy": 5.06,
-    "spread": 0.39,
-    "date": "2026-12-01"
+    "china_10y": null,
+    "china_2y": null,
+    "us_10y_proxy": null,
+    "spread": null,
+    "error": "HTTPSConnectionPool(host='datacenter.eastmoney.com', port=443): Max retries exceeded with url: /api/data/get?type=RPTA_WEB_TREASURYYIELD&sty=ALL&st=SOLAR_DATE&sr=-1&token=894050c76af8597a853f5b408b759f5d&p=16&ps=500&pageNo=16&pageNum=16 (Caused by ConnectTimeoutError(<HTTPSConnection(host='datacenter.eastmoney.com', port=443) at 0x75efa2dc5e80>, 'Connection to datacenter.eastmoney.com timed out. (connect timeout=None)'))"
   },
   "vix_proxy": {
-    "vix_proxy": 20.7,
+    "vix_proxy": 18.9,
     "level": "normal"
   },
   "sector_rotation": {
@@ -282,77 +275,298 @@
       {
         "ticker": "512480",
         "name": "半导体ETF",
-        "ret_5d": 20.48,
-        "ret_20d": 10.49
+        "ret_5d": 7.18,
+        "ret_20d": 5.94
       },
       {
         "ticker": "512760",
         "name": "芯片ETF",
-        "ret_5d": 19.61,
-        "ret_20d": 9.98
+        "ret_5d": 6.52,
+        "ret_20d": 6.39
       },
       {
         "ticker": "512200",
         "name": "房地产ETF",
-        "ret_5d": 8.43,
-        "ret_20d": -5.66
-      },
-      {
-        "ticker": "515790",
-        "name": "光伏ETF",
-        "ret_5d": 7.37,
-        "ret_20d": -7.71
-      },
-      {
-        "ticker": "515030",
-        "name": "新能源车ETF",
-        "ret_5d": 6.87,
-        "ret_20d": -8.33
-      },
-      {
-        "ticker": "512010",
-        "name": "医药ETF",
-        "ret_5d": 1.33,
-        "ret_20d": -2.31
-      },
-      {
-        "ticker": "510880",
-        "name": "红利ETF",
-        "ret_5d": 0.71,
-        "ret_20d": -0.93
+        "ret_5d": 1.36,
+        "ret_20d": -8.49
       },
       {
         "ticker": "512800",
         "name": "银行ETF",
-        "ret_5d": -1.95,
-        "ret_20d": 3.32
+        "ret_5d": -0.33,
+        "ret_20d": 3.76
+      },
+      {
+        "ticker": "510880",
+        "name": "红利ETF",
+        "ret_5d": -0.65,
+        "ret_20d": 0.06
+      },
+      {
+        "ticker": "512010",
+        "name": "医药ETF",
+        "ret_5d": -1.03,
+        "ret_20d": -2.29
+      },
+      {
+        "ticker": "515790",
+        "name": "光伏ETF",
+        "ret_5d": -2.27,
+        "ret_20d": -13.64
+      },
+      {
+        "ticker": "515030",
+        "name": "新能源车ETF",
+        "ret_5d": -2.6,
+        "ret_20d": -12.28
       }
     ],
     "top_sector": "半导体ETF"
   },
   "global_semi": {
     "us": {
-      "score": 50,
-      "ret_5d_avg": 0,
-      "ret_20d_avg": 0,
-      "count": 0
+      "score": 57.6,
+      "ret_5d_avg": 1.23,
+      "ret_20d_avg": 4.17,
+      "count": 11
     },
     "jp": {
-      "score": 50,
-      "ret_5d_avg": 0,
-      "ret_20d_avg": 0,
-      "count": 0
+      "score": 62.0,
+      "ret_5d_avg": 3.74,
+      "ret_20d_avg": 1.43,
+      "count": 5
     },
     "kr": {
-      "score": 50,
-      "ret_5d_avg": 0,
-      "ret_20d_avg": 0,
-      "count": 0
+      "score": 64.0,
+      "ret_5d_avg": 10.19,
+      "ret_20d_avg": 7.14,
+      "count": 4
     },
-    "composite_score": 50,
-    "composite_signal": "neutral",
-    "details": {},
-    "updated_at": "2026-12-02 15:36:12"
+    "composite_score": 60.3,
+    "composite_signal": "bullish",
+    "details": {
+      "SMH": {
+        "ticker": "SMH",
+        "name": "美国半导体ETF-VanEck",
+        "close": 440.79,
+        "date": "2026-12-04",
+        "ret_1d": -6.05,
+        "ret_5d": 0.17,
+        "ret_20d": -1.55,
+        "above_ma20": false,
+        "above_ma60": false
+      },
+      "SOXX": {
+        "ticker": "SOXX",
+        "name": "美国半导体ETF-iShares",
+        "close": 137.6,
+        "date": "2026-12-04",
+        "ret_1d": -6.59,
+        "ret_5d": 2.63,
+        "ret_20d": 4.32,
+        "above_ma20": false,
+        "above_ma60": false
+      },
+      "NVDA": {
+        "ticker": "NVDA",
+        "name": "英伟达",
+        "close": 138.81,
+        "date": "2026-12-04",
+        "ret_1d": -7.81,
+        "ret_5d": -7.61,
+        "ret_20d": -23.44,
+        "above_ma20": false,
+        "above_ma60": false
+      },
+      "AMD": {
+        "ticker": "AMD",
+        "name": "AMD",
+        "close": 451.14,
+        "date": "2026-12-04",
+        "ret_1d": -8.01,
+        "ret_5d": 6.27,
+        "ret_20d": 11.56,
+        "above_ma20": false,
+        "above_ma60": false
+      },
+      "INTC": {
+        "ticker": "INTC",
+        "name": "英特尔",
+        "close": 58.51,
+        "date": "2026-12-04",
+        "ret_1d": -7.22,
+        "ret_5d": 1.93,
+        "ret_20d": 11.98,
+        "above_ma20": true,
+        "above_ma60": false
+      },
+      "AVGO": {
+        "ticker": "AVGO",
+        "name": "博通",
+        "close": 317.18,
+        "date": "2026-12-04",
+        "ret_1d": -7.82,
+        "ret_5d": 1.55,
+        "ret_20d": 8.8,
+        "above_ma20": false,
+        "above_ma60": false
+      },
+      "QCOM": {
+        "ticker": "QCOM",
+        "name": "高通",
+        "close": 161.97,
+        "date": "2026-12-04",
+        "ret_1d": -4.18,
+        "ret_5d": -9.15,
+        "ret_20d": 3.9,
+        "above_ma20": false,
+        "above_ma60": false
+      },
+      "MU": {
+        "ticker": "MU",
+        "name": "美光科技",
+        "close": 727.08,
+        "date": "2026-12-04",
+        "ret_1d": -4.47,
+        "ret_5d": 12.39,
+        "ret_20d": 10.77,
+        "above_ma20": true,
+        "above_ma60": false
+      },
+      "LRCX": {
+        "ticker": "LRCX",
+        "name": "拉姆研究",
+        "close": 196.5,
+        "date": "2026-12-04",
+        "ret_1d": -6.85,
+        "ret_5d": 2.14,
+        "ret_20d": 6.27,
+        "above_ma20": false,
+        "above_ma60": false
+      },
+      "KLAC": {
+        "ticker": "KLAC",
+        "name": "科磊",
+        "close": 145.65,
+        "date": "2026-12-04",
+        "ret_1d": -5.6,
+        "ret_5d": 3.4,
+        "ret_20d": 12.38,
+        "above_ma20": false,
+        "above_ma60": false
+      },
+      "AMAT": {
+        "ticker": "AMAT",
+        "name": "应用材料",
+        "close": 321.6,
+        "date": "2026-12-04",
+        "ret_1d": -6.53,
+        "ret_5d": -0.14,
+        "ret_20d": 0.89,
+        "above_ma20": false,
+        "above_ma60": false
+      },
+      "8035.T": {
+        "ticker": "8035.T",
+        "name": "东京电子",
+        "close": 8536.0,
+        "date": "2026-12-04",
+        "ret_1d": -6.91,
+        "ret_5d": 3.84,
+        "ret_20d": -2.48,
+        "above_ma20": false,
+        "above_ma60": false
+      },
+      "6857.T": {
+        "ticker": "6857.T",
+        "name": "Advantest",
+        "close": 27950.0,
+        "date": "2026-12-04",
+        "ret_1d": -5.83,
+        "ret_5d": 5.13,
+        "ret_20d": -5.21,
+        "above_ma20": true,
+        "above_ma60": false
+      },
+      "4063.T": {
+        "ticker": "4063.T",
+        "name": "信越化学",
+        "close": 5979.0,
+        "date": "2026-12-04",
+        "ret_1d": -3.35,
+        "ret_5d": 6.01,
+        "ret_20d": 5.02,
+        "above_ma20": true,
+        "above_ma60": true
+      },
+      "7735.T": {
+        "ticker": "7735.T",
+        "name": "Screen Holdings",
+        "close": 7718.0,
+        "date": "2026-12-04",
+        "ret_1d": -8.11,
+        "ret_5d": 0.4,
+        "ret_20d": -0.58,
+        "above_ma20": false,
+        "above_ma60": false
+      },
+      "6146.T": {
+        "ticker": "6146.T",
+        "name": "DISCO",
+        "close": 45760.0,
+        "date": "2026-12-04",
+        "ret_1d": -6.42,
+        "ret_5d": 3.34,
+        "ret_20d": 10.4,
+        "above_ma20": true,
+        "above_ma60": false
+      },
+      "005930.KS": {
+        "ticker": "005930.KS",
+        "name": "三星电子",
+        "close": 188800.0,
+        "date": "2026-12-04",
+        "ret_1d": -6.07,
+        "ret_5d": 5.42,
+        "ret_20d": 0.05,
+        "above_ma20": false,
+        "above_ma60": false
+      },
+      "000660.KS": {
+        "ticker": "000660.KS",
+        "name": "SK海力士",
+        "close": 1253000.0,
+        "date": "2026-12-04",
+        "ret_1d": -6.28,
+        "ret_5d": 12.88,
+        "ret_20d": 12.83,
+        "above_ma20": true,
+        "above_ma60": false
+      },
+      "042700.KS": {
+        "ticker": "042700.KS",
+        "name": "韩华半导体",
+        "close": 169100.0,
+        "date": "2026-12-04",
+        "ret_1d": -7.7,
+        "ret_5d": 4.9,
+        "ret_20d": 4.77,
+        "above_ma20": true,
+        "above_ma60": false
+      },
+      "009150.KS": {
+        "ticker": "009150.KS",
+        "name": "三星电机",
+        "close": 965000.0,
+        "date": "2026-12-04",
+        "ret_1d": -8.96,
+        "ret_5d": 17.54,
+        "ret_20d": 10.92,
+        "above_ma20": true,
+        "above_ma60": false
+      }
+    },
+    "updated_at": "2026-12-05 16:02:05"
   },
-  "summary": "# 宏观市场分析报告 (2026-12-02)\n\n综合宏观评分: 52.4/100 | 信号: neutral | 状态: 中性（风险/避险平衡）\n\n## 大盘指数\n- 上证指数(000001.SH): 评分66, 趋势bullish, 1日-0.58%, 5日+2.95%, 20日+1.25%\n- 沪深300(000300.SH): 评分66, 趋势bullish, 1日-0.78%, 5日+2.99%, 20日+1.83%\n- 中证500(000905.SH): 评分61, 趋势neutral, 1日-1.16%, 5日+6.28%, 20日+2.68%\n- 创业板指(399006.SZ): 评分61, 趋势neutral, 1日-2.88%, 5日+8.34%, 20日+3.24%\n- 创业板50(399673.SZ): 评分61, 趋势neutral, 1日-3.05%, 5日+9.07%, 20日+2.64%\n\n## 市场广度\n- 指数上涨: 0 / 下跌: 0\n- 广度得分: 50\n- 涨停家数: 85\n\n## 中国宏观（akshare）\n- LPR 1Y: 3.0%, 5Y: 3.5% (日期: 2026-11-20)\n- 存款准备金率: 大型9.0%, 中小6.0% (日期: 2025年05月15日)\n- Shibor 1W: 1.381%, 3M: 1.4% (日期: 2026-11-13)\n- M2同比: 7.1%, M1同比: 4.4% (日期: 2026年10月份)\n- PMI: 49.4 (日期: 2025-08-31)\n- CPI同比: 0.0%, PPI同比: -3.6% (日期: 2025-08-09)\n- GDP同比: 5.2% (日期: 2025-07-15)\n\n## 美国宏观（akshare）\n- 联邦利率: 4.5% (日期: 2025-07-31)\n- CPI 同比: 3.7% (日期: 2026-10-14)\n- 失业率: 4.2% (日期: 2025-08-01)\n- 初请失业金: 23.7万 (日期: 2025-09-04)\n\n## 收益率曲线与波动率\n- 中国10Y: 1.5626%, 2Y: 1.176%, 利差: 0.39\n- 美国10Y代理: 5.06%\n- VIX 代理(A股波动率): 20.7, 状态: normal\n\n## 资金面指标（akshare）\n- 北向资金净买入: None 亿元 (日期: 2026-12-01)\n- 融资融券余额: 沪市 11709.31366416 亿元, 深市 10472.3 亿元, 合计 22181.61366416 亿元\n- 期权 PCR（上交所）: 上证50ETF华夏(510050) PCR=54.52, 沪深300ETF华泰柏瑞(510300) PCR=44.93, 中证500ETF南方(510500) PCR=80.74, 科创50ETF华夏(588000) PCR=60.41, 科创50ETF易方达(588080) PCR=58.27\n- 资金面情绪分: 56.0\n\n## 全球宏观流动性（FRED）\n- WALCL: 6732.0 十亿美元，周变化 -9.4B\n- SOFR: 4.03%, 10Y美债: 4.93%, 期限利差: 0.19%\n- DXY: 123.9881, VIX: 21.96\n- FRED流动性评分: 47.9/100 (WALCL周变化-9B 修正-0.1; DXY强123.9881 修正-2)\n\n## 全球半导体动量（美日韩）\n- 综合得分: 50 / 信号: neutral\n- 美股: 50 (5日 +0.00%, 20日 +0.00%)\n- 日本: 50 (5日 +0.00%, 20日 +0.00%)\n- 韩国: 50 (5日 +0.00%, 20日 +0.00%)\n\n## 板块轮动\n- 领涨板块: 半导体ETF\n  - 半导体ETF: 5日+20.48%, 20日+10.49%\n  - 芯片ETF: 5日+19.61%, 20日+9.98%\n  - 房地产ETF: 5日+8.43%, 20日-5.66%\n  - 光伏ETF: 5日+7.37%, 20日-7.71%\n  - 新能源车ETF: 5日+6.87%, 20日-8.33%"
+  "summary": "# 宏观市场分析报告 (2026-12-05)\n\n综合宏观评分: 50.6/100 | 信号: neutral | 状态: Risk-on（偏好风险资产）\n\n## 大盘指数\n- 上证指数(000001.SH): 评分59, 趋势neutral, 1日-1.24%, 5日+0.34%, 20日-0.84%\n- 沪深300(000300.SH): 评分47, 趋势neutral, 1日-1.33%, 5日-1.41%, 20日-1.20%\n- 中证500(000905.SH): 评分57, 趋势neutral, 1日-2.72%, 5日+1.61%, 20日-2.76%\n- 创业板指(399006.SZ): 评分45, 趋势neutral, 1日-4.48%, 5日-3.68%, 20日-4.51%\n- 创业板50(399673.SZ): 评分45, 趋势neutral, 1日-4.92%, 5日-4.92%, 20日-4.96%\n\n## 市场广度\n- 指数上涨: 0 / 下跌: 0\n- 广度得分: 50\n- 涨停家数: 37\n\n## 中国宏观（akshare）\n- LPR 1Y: 3.0%, 5Y: 3.5% (日期: 2026-11-20)\n- 存款准备金率: 大型9.0%, 中小6.0% (日期: 2025年05月15日)\n- Shibor 1W: 1.381%, 3M: 1.4% (日期: 2026-11-13)\n- M2同比: None%, M1同比: None% (日期: None)\n- PMI: None (日期: None)\n- CPI同比: None%, PPI同比: None% (日期: None)\n- GDP同比: None% (日期: None)\n\n## 美国宏观（akshare）\n- 联邦利率: None% (日期: None)\n- CPI 同比: 3.7% (日期: 2026-10-14)\n- 失业率: None% (日期: None)\n- 初请失业金: None万 (日期: None)\n\n## 收益率曲线与波动率\n- 中国10Y: None%, 2Y: None%, 利差: None\n- 美国10Y代理: None%\n- VIX 代理(A股波动率): 18.9, 状态: normal\n\n## 资金面指标（akshare）\n- 北向资金净买入: None 亿元 (日期: 2026-12-04)\n- 融资融券余额: 沪市 11394.47767407 亿元, 深市 10591.25 亿元, 合计 21985.72767407 亿元\n- 期权 PCR（上交所）: 上证50ETF华夏(510050) PCR=94.2, 沪深300ETF华泰柏瑞(510300) PCR=84.55, 中证500ETF南方(510500) PCR=111.33, 科创50ETF华夏(588000) PCR=84.04, 科创50ETF易方达(588080) PCR=86.5\n- 资金面情绪分: 48.7\n\n## 全球宏观流动性（FRED）\n- WALCL: 6732.0 十亿美元，周变化 -9.4B\n- SOFR: 4.03%, 10Y美债: 4.93%, 期限利差: 0.19%\n- DXY: 123.9881, VIX: 21.96\n- FRED流动性评分: 47.9/100 (WALCL周变化-9B 修正-0.1; DXY强123.9881 修正-2)\n\n## 全球半导体动量（美日韩）\n- 综合得分: 60.3 / 信号: bullish\n- 美股: 57.6 (5日 +1.23%, 20日 +4.17%)\n- 日本: 62.0 (5日 +3.74%, 20日 +1.43%)\n- 韩国: 64.0 (5日 +10.19%, 20日 +7.14%)\n\n## 板块轮动\n- 领涨板块: 半导体ETF\n  - 半导体ETF: 5日+7.18%, 20日+5.94%\n  - 芯片ETF: 5日+6.52%, 20日+6.39%\n  - 房地产ETF: 5日+1.36%, 20日-8.49%\n  - 银行ETF: 5日-0.33%, 20日+3.76%\n  - 红利ETF: 5日-0.65%, 20日+0.06%"
 }
