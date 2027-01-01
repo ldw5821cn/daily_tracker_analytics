@@ -1,95 +1,95 @@
 {
-  "date": "2026-12-02",
+  "date": "2027-01-01",
   "generated_by": "after_market_pipeline",
   "top10": [
     {
-      "code": "603283",
-      "name": "赛腾股份",
-      "composite_score": 89,
-      "changepercent": 3.56,
-      "price": 43.38,
-      "amount_yi": 10.51,
+      "code": "603876",
+      "name": "鼎胜新材",
+      "composite_score": 90,
+      "changepercent": 1.47,
+      "price": 12.45,
+      "amount_yi": 11.43,
       "reason": "6维评分Top10"
     },
     {
-      "code": "300438",
-      "name": "鹏辉能源",
-      "composite_score": 89,
-      "changepercent": 0.93,
-      "price": 35.9,
-      "amount_yi": 10.43,
+      "code": "600120",
+      "name": "浙江东方",
+      "composite_score": 90,
+      "changepercent": 1.81,
+      "price": 5.05,
+      "amount_yi": 12.16,
       "reason": "6维评分Top10"
     },
     {
-      "code": "300184",
-      "name": "力源信息",
-      "composite_score": 88,
-      "changepercent": 4.52,
-      "price": 10.18,
-      "amount_yi": 9.22,
-      "reason": "6维评分Top10"
-    },
-    {
-      "code": "000700",
-      "name": "模塑科技",
-      "composite_score": 88,
-      "changepercent": 1.55,
-      "price": 17.07,
-      "amount_yi": 13.59,
-      "reason": "6维评分Top10"
-    },
-    {
-      "code": "688308",
-      "name": "欧科亿",
+      "code": "000426",
+      "name": "兴业银锡",
       "composite_score": 87,
-      "changepercent": 2.79,
-      "price": 49.29,
-      "amount_yi": 5.15,
+      "changepercent": 3.44,
+      "price": 20.77,
+      "amount_yi": 11.06,
       "reason": "6维评分Top10"
     },
     {
-      "code": "603618",
-      "name": "杭电股份",
-      "composite_score": 87,
-      "changepercent": 2.88,
-      "price": 23.56,
-      "amount_yi": 11.99,
-      "reason": "6维评分Top10"
-    },
-    {
-      "code": "600664",
-      "name": "哈药股份",
-      "composite_score": 87,
-      "changepercent": 0.41,
-      "price": 4.94,
-      "amount_yi": 11.15,
-      "reason": "6维评分Top10"
-    },
-    {
-      "code": "300456",
-      "name": "赛微电子",
-      "composite_score": 87,
-      "changepercent": 3.64,
-      "price": 26.2,
-      "amount_yi": 9.48,
-      "reason": "6维评分Top10"
-    },
-    {
-      "code": "688388",
-      "name": "嘉元科技",
+      "code": "603026",
+      "name": "石大胜华",
       "composite_score": 86,
-      "changepercent": 1.58,
+      "changepercent": 1.22,
+      "price": 48.94,
+      "amount_yi": 12.88,
+      "reason": "6维评分Top10"
+    },
+    {
+      "code": "600392",
+      "name": "盛和资源",
+      "composite_score": 86,
+      "changepercent": 2.07,
+      "price": 17.77,
+      "amount_yi": 25.54,
+      "reason": "6维评分Top10"
+    },
+    {
+      "code": "002026",
+      "name": "山东威达",
+      "composite_score": 86,
+      "changepercent": 3.65,
+      "price": 12.49,
+      "amount_yi": 2.34,
+      "reason": "6维评分Top10"
+    },
+    {
+      "code": "000977",
+      "name": "浪潮信息",
+      "composite_score": 86,
+      "changepercent": 4.11,
+      "price": 46.58,
+      "amount_yi": 25.44,
+      "reason": "6维评分Top10"
+    },
+    {
+      "code": "000688",
+      "name": "国城矿业",
+      "composite_score": 86,
+      "changepercent": 1.27,
       "price": 19.95,
-      "amount_yi": 5.15,
+      "amount_yi": 10.92,
       "reason": "6维评分Top10"
     },
     {
-      "code": "600522",
-      "name": "中天科技",
-      "composite_score": 86,
-      "changepercent": 3.39,
-      "price": 24.69,
-      "amount_yi": 42.52,
+      "code": "603112",
+      "name": "华翔股份",
+      "composite_score": 85,
+      "changepercent": 6.83,
+      "price": 30.81,
+      "amount_yi": 11.43,
+      "reason": "6维评分Top10"
+    },
+    {
+      "code": "300450",
+      "name": "先导智能",
+      "composite_score": 85,
+      "changepercent": 4.34,
+      "price": 30.3,
+      "amount_yi": 14.14,
       "reason": "6维评分Top10"
     }
   ]
