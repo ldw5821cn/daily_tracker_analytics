@@ -1,68 +1,68 @@
 {
-  "generated_at": "2026-12-05T15:38:52",
-  "pred_date": "2026-12-05",
-  "ret_map_count": 119048,
+  "generated_at": "2027-01-01T19:43:59",
+  "pred_date": "2027-01-01",
+  "ret_map_count": 120906,
   "warehouse_max_dates": {
-    "个股": "2026-12-04",
-    "指数": "2026-12-04",
-    "ETF": "2026-12-04",
-    "US": "2026-12-04",
-    "futures": "2026-12-04",
-    "index": "2026-12-04",
-    "期货": "2026-12-04"
+    "个股": "2026-12-31",
+    "指数": "2026-12-07",
+    "ETF": "2026-12-31",
+    "US": "2026-12-31",
+    "futures": "2026-12-31",
+    "index": "2026-12-07",
+    "期货": "2026-12-31"
   },
   "categories": {
     "个股": {
       "status": "ok",
       "n": 9265,
-      "n_evaluable": 8557,
-      "skipped_no_forward": 708,
+      "n_evaluable": 8914,
+      "skipped_no_forward": 351,
       "n_bull": 1150,
-      "n_bear": 3147,
+      "n_bear": 3184,
       "bullish_mean": -0.59,
-      "bearish_mean": -0.16,
-      "direction_accuracy": 51.5,
-      "coverage": 50.2,
-      "warehouse_max_date": "2026-12-04"
+      "bearish_mean": -0.18,
+      "direction_accuracy": 51.6,
+      "coverage": 48.6,
+      "warehouse_max_date": "2026-12-31"
     },
     "ETF": {
       "status": "ok",
       "n": 1856,
-      "n_evaluable": 1718,
-      "skipped_no_forward": 138,
+      "n_evaluable": 1787,
+      "skipped_no_forward": 69,
       "n_bull": 276,
-      "n_bear": 584,
+      "n_bear": 591,
       "bullish_mean": -0.83,
-      "bearish_mean": -0.05,
-      "direction_accuracy": 47.8,
-      "coverage": 50.1,
-      "warehouse_max_date": "2026-12-04"
+      "bearish_mean": -0.07,
+      "direction_accuracy": 48.0,
+      "coverage": 48.5,
+      "warehouse_max_date": "2026-12-31"
     },
     "期货": {
       "status": "ok",
       "n": 3892,
-      "n_evaluable": 1554,
-      "skipped_no_forward": 2338,
-      "n_bull": 270,
-      "n_bear": 550,
-      "bullish_mean": 0.51,
+      "n_evaluable": 1617,
+      "skipped_no_forward": 2275,
+      "n_bull": 289,
+      "n_bear": 569,
+      "bullish_mean": 0.39,
       "bearish_mean": 0.06,
-      "direction_accuracy": 54.3,
-      "coverage": 52.8,
-      "warehouse_max_date": "2026-12-04"
+      "direction_accuracy": 53.3,
+      "coverage": 53.1,
+      "warehouse_max_date": "2026-12-31"
     },
     "US": {
       "status": "ok",
-      "n": 4024,
+      "n": 4027,
       "n_evaluable": 0,
-      "skipped_no_forward": 4024,
+      "skipped_no_forward": 4027,
       "n_bull": 0,
       "n_bear": 0,
       "bullish_mean": null,
       "bearish_mean": null,
       "direction_accuracy": 0,
       "coverage": 0,
-      "warehouse_max_date": "2026-12-04"
+      "warehouse_max_date": "2026-12-31"
     }
   }
 }
