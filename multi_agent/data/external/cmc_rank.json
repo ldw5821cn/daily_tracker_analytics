@@ -1,12 +1,142 @@
 {
   "source": "alternative.me Fear and Greed Index",
-  "fetched_at": "2026-12-06T01:00:45.837477+00:00",
+  "fetched_at": "2027-01-01T12:31:20.815426+00:00",
   "data": [
+    {
+      "value": "19",
+      "value_classification": "Extreme Fear",
+      "timestamp": "1798761600",
+      "time_until_update": "41320"
+    },
+    {
+      "value": "19",
+      "value_classification": "Extreme Fear",
+      "timestamp": "1798675200"
+    },
+    {
+      "value": "10",
+      "value_classification": "Extreme Fear",
+      "timestamp": "1798588800"
+    },
+    {
+      "value": "12",
+      "value_classification": "Extreme Fear",
+      "timestamp": "1798502400"
+    },
+    {
+      "value": "13",
+      "value_classification": "Extreme Fear",
+      "timestamp": "1798416000"
+    },
+    {
+      "value": "16",
+      "value_classification": "Extreme Fear",
+      "timestamp": "1798329600"
+    },
+    {
+      "value": "15",
+      "value_classification": "Extreme Fear",
+      "timestamp": "1798243200"
+    },
+    {
+      "value": "15",
+      "value_classification": "Extreme Fear",
+      "timestamp": "1798156800"
+    },
+    {
+      "value": "13",
+      "value_classification": "Extreme Fear",
+      "timestamp": "1798070400"
+    },
+    {
+      "value": "10",
+      "value_classification": "Extreme Fear",
+      "timestamp": "1797984000"
+    },
+    {
+      "value": "12",
+      "value_classification": "Extreme Fear",
+      "timestamp": "1797897600"
+    },
+    {
+      "value": "14",
+      "value_classification": "Extreme Fear",
+      "timestamp": "1797811200"
+    },
+    {
+      "value": "13",
+      "value_classification": "Extreme Fear",
+      "timestamp": "1797724800"
+    },
+    {
+      "value": "12",
+      "value_classification": "Extreme Fear",
+      "timestamp": "1797638400"
+    },
+    {
+      "value": "10",
+      "value_classification": "Extreme Fear",
+      "timestamp": "1797552000"
+    },
     {
       "value": "8",
       "value_classification": "Extreme Fear",
-      "timestamp": "1796515200",
-      "time_until_update": "82755"
+      "timestamp": "1797465600"
+    },
+    {
+      "value": "6",
+      "value_classification": "Extreme Fear",
+      "timestamp": "1797379200"
+    },
+    {
+      "value": "5",
+      "value_classification": "Extreme Fear",
+      "timestamp": "1797292800"
+    },
+    {
+      "value": "6",
+      "value_classification": "Extreme Fear",
+      "timestamp": "1797206400"
+    },
+    {
+      "value": "7",
+      "value_classification": "Extreme Fear",
+      "timestamp": "1797120000"
+    },
+    {
+      "value": "7",
+      "value_classification": "Extreme Fear",
+      "timestamp": "1797033600"
+    },
+    {
+      "value": "5",
+      "value_classification": "Extreme Fear",
+      "timestamp": "1796947200"
+    },
+    {
+      "value": "5",
+      "value_classification": "Extreme Fear",
+      "timestamp": "1796860800"
+    },
+    {
+      "value": "5",
+      "value_classification": "Extreme Fear",
+      "timestamp": "1796774400"
+    },
+    {
+      "value": "7",
+      "value_classification": "Extreme Fear",
+      "timestamp": "1796688000"
+    },
+    {
+      "value": "6",
+      "value_classification": "Extreme Fear",
+      "timestamp": "1796601600"
+    },
+    {
+      "value": "8",
+      "value_classification": "Extreme Fear",
+      "timestamp": "1796515200"
     },
     {
       "value": "9",
@@ -322,136 +452,6 @@
       "value": "65",
       "value_classification": "Greed",
       "timestamp": "1791072000"
-    },
-    {
-      "value": "67",
-      "value_classification": "Greed",
-      "timestamp": "1790985600"
-    },
-    {
-      "value": "72",
-      "value_classification": "Greed",
-      "timestamp": "1790899200"
-    },
-    {
-      "value": "74",
-      "value_classification": "Greed",
-      "timestamp": "1790812800"
-    },
-    {
-      "value": "71",
-      "value_classification": "Greed",
-      "timestamp": "1790726400"
-    },
-    {
-      "value": "73",
-      "value_classification": "Greed",
-      "timestamp": "1790640000"
-    },
-    {
-      "value": "74",
-      "value_classification": "Greed",
-      "timestamp": "1790553600"
-    },
-    {
-      "value": "70",
-      "value_classification": "Greed",
-      "timestamp": "1790467200"
-    },
-    {
-      "value": "74",
-      "value_classification": "Greed",
-      "timestamp": "1790380800"
-    },
-    {
-      "value": "71",
-      "value_classification": "Greed",
-      "timestamp": "1790294400"
-    },
-    {
-      "value": "71",
-      "value_classification": "Greed",
-      "timestamp": "1790208000"
-    },
-    {
-      "value": "71",
-      "value_classification": "Greed",
-      "timestamp": "1790121600"
-    },
-    {
-      "value": "78",
-      "value_classification": "Extreme Greed",
-      "timestamp": "1790035200"
-    },
-    {
-      "value": "70",
-      "value_classification": "Greed",
-      "timestamp": "1789948800"
-    },
-    {
-      "value": "71",
-      "value_classification": "Greed",
-      "timestamp": "1789862400"
-    },
-    {
-      "value": "71",
-      "value_classification": "Greed",
-      "timestamp": "1789776000"
-    },
-    {
-      "value": "56",
-      "value_classification": "Greed",
-      "timestamp": "1789689600"
-    },
-    {
-      "value": "50",
-      "value_classification": "Neutral",
-      "timestamp": "1789603200"
-    },
-    {
-      "value": "51",
-      "value_classification": "Neutral",
-      "timestamp": "1789516800"
-    },
-    {
-      "value": "69",
-      "value_classification": "Greed",
-      "timestamp": "1789430400"
-    },
-    {
-      "value": "57",
-      "value_classification": "Greed",
-      "timestamp": "1789344000"
-    },
-    {
-      "value": "61",
-      "value_classification": "Greed",
-      "timestamp": "1789257600"
-    },
-    {
-      "value": "63",
-      "value_classification": "Greed",
-      "timestamp": "1789171200"
-    },
-    {
-      "value": "56",
-      "value_classification": "Greed",
-      "timestamp": "1789084800"
-    },
-    {
-      "value": "69",
-      "value_classification": "Greed",
-      "timestamp": "1788998400"
-    },
-    {
-      "value": "66",
-      "value_classification": "Greed",
-      "timestamp": "1788912000"
-    },
-    {
-      "value": "69",
-      "value_classification": "Greed",
-      "timestamp": "1788825600"
     }
   ]
 }
